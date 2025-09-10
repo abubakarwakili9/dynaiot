@@ -1,0 +1,131 @@
+[
+  {
+    "scenario_id": "scenario_1_1757364782",
+    "cve_id": "CVE-2024-0001",
+    "attack_name": "Attack on smart_hub",
+    "target_devices": [
+      "smart_hub"
+    ],
+    "attack_vector": "network_exploit",
+    "complexity": "simple",
+    "impact_level": "high",
+    "timeline": [
+      {
+        "step": 1,
+        "action": "Initial reconnaissance and scanning",
+        "time": "0-5 minutes"
+      },
+      {
+        "step": 2,
+        "action": "Vulnerability exploitation attempt",
+        "time": "5-15 minutes"
+      },
+      {
+        "step": 3,
+        "action": "System compromise and payload execution",
+        "time": "15-30 minutes"
+      },
+      {
+        "step": 4,
+        "action": "Privilege escalation and persistence",
+        "time": "30-45 minutes"
+      },
+      {
+        "step": 5,
+        "action": "Data exfiltration or system disruption",
+        "time": "45-60 minutes"
+      }
+    ],
+    "quality_score": 0.78,
+    "description": "Buffer overflow in smart camera firmware allows remote code execution via crafted HTTP requests",
+    "created_at": "2025-09-08T22:53:02.836449",
+    "threat_source": "NVD",
+    "cvss_score": 8.5
+  },
+  {
+    "scenario_id": "scenario_2_1757364782",
+    "cve_id": "CVE-2024-0002",
+    "attack_name": "Attack on smart_hub",
+    "target_devices": [
+      "smart_hub"
+    ],
+    "attack_vector": "network_exploit",
+    "complexity": "simple",
+    "impact_level": "medium",
+    "timeline": [
+      {
+        "step": 1,
+        "action": "Initial reconnaissance and scanning",
+        "time": "0-5 minutes"
+      },
+      {
+        "step": 2,
+        "action": "Vulnerability exploitation attempt",
+        "time": "5-15 minutes"
+      },
+      {
+        "step": 3,
+        "action": "System compromise and payload execution",
+        "time": "15-30 minutes"
+      },
+      {
+        "step": 4,
+        "action": "Privilege escalation and persistence",
+        "time": "30-45 minutes"
+      },
+      {
+        "step": 5,
+        "action": "Data exfiltration or system disruption",
+        "time": "45-60 minutes"
+      }
+    ],
+    "quality_score": 0.85,
+    "description": "Authentication bypass in smart thermostat allows unauthorized temperature control",
+    "created_at": "2025-09-08T22:53:02.836467",
+    "threat_source": "NVD",
+    "cvss_score": 6.5
+  },
+  {
+    "scenario_id": "scenario_3_1757364782",
+    "cve_id": "CVE-2024-0003",
+    "attack_name": "Attack on smart_hub",
+    "target_devices": [
+      "smart_hub"
+    ],
+    "attack_vector": "network_exploit",
+    "complexity": "simple",
+    "impact_level": "critical",
+    "timeline": [
+      {
+        "step": 1,
+        "action": "Initial reconnaissance and scanning",
+        "time": "0-5 minutes"
+      },
+      {
+        "step": 2,
+        "action": "Vulnerability exploitation attempt",
+        "time": "5-15 minutes"
+      },
+      {
+        "step": 3,
+        "action": "System compromise and payload execution",
+        "time": "15-30 minutes"
+      },
+      {
+        "step": 4,
+        "action": "Privilege escalation and persistence",
+        "time": "30-45 minutes"
+      },
+      {
+        "step": 5,
+        "action": "Data exfiltration or system disruption",
+        "time": "45-60 minutes"
+      }
+    ],
+    "quality_score": 0.93,
+    "description": "SQL injection vulnerability in smart home hub web interface enables data theft",
+    "created_at": "2025-09-08T22:53:02.836477",
+    "threat_source": "NVD",
+    "cvss_score": 9.2
+  }
+]

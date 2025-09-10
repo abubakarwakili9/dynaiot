@@ -1,0 +1,929 @@
+{
+  "metadata": {
+    "timestamp": "20250908_182929",
+    "data_hash": "6c4537ca100206c90e3ff2c1fb6508b1",
+    "record_count": 15,
+    "total_results": 91,
+    "collector_version": "1.0.0"
+  },
+  "data": {
+    "resultsPerPage": 15,
+    "startIndex": 0,
+    "totalResults": 91,
+    "format": "NVD_CVE",
+    "version": "2.0",
+    "timestamp": "2025-09-08T16:29:28.537",
+    "vulnerabilities": [
+      {
+        "cve": {
+          "id": "CVE-2023-20516",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T17:15:29.963",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Improper handling of insufficiency privileges in the ASP could allow a privileged attacker to modify Translation Map Registers (TMRs) potentially resulting in loss of confidentiality or integrity."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:L/I:L/A:N",
+                  "baseScore": 3.3,
+                  "baseSeverity": "LOW",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "HIGH",
+                  "privilegesRequired": "HIGH",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "LOW",
+                  "integrityImpact": "LOW",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 0.7,
+                "impactScore": 2.5
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-274"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6018.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2023-31306",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T17:15:31.037",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Improper validation of an array index in the AMD graphics driver software could allow an attacker to pass malformed arguments to the dynamic power management (DPM) functions resulting in an out of bounds read and loss of availability."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+                  "baseScore": 3.3,
+                  "baseSeverity": "LOW",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "LOW",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "NONE",
+                  "availabilityImpact": "LOW"
+                },
+                "exploitabilityScore": 1.8,
+                "impactScore": 1.4
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-129"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6018.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2023-31322",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T17:15:31.207",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Type confusion in the ASP could allow an attacker to pass a malformed argument to the Reliability, Availability, and Serviceability trusted application (RAS TA) potentially leading to a read or write to shared memory resulting in loss of confidentiality, integrity, or availability."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L",
+                  "baseScore": 8.7,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "LOW",
+                  "userInteraction": "NONE",
+                  "scope": "CHANGED",
+                  "confidentialityImpact": "HIGH",
+                  "integrityImpact": "HIGH",
+                  "availabilityImpact": "LOW"
+                },
+                "exploitabilityScore": 2.0,
+                "impactScore": 6.0
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-843"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6018.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2023-31325",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T17:15:31.370",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Improper isolation of shared resources on System-on-a-chip (SOC) could a privileged attacker to tamper with the contents of the PSP reserved DRAM region potentially resulting in loss of confidentiality and integrity."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
+                  "baseScore": 7.2,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "HIGH",
+                  "privilegesRequired": "HIGH",
+                  "userInteraction": "NONE",
+                  "scope": "CHANGED",
+                  "confidentialityImpact": "HIGH",
+                  "integrityImpact": "HIGH",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 0.8,
+                "impactScore": 5.8
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-1189"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-4012.html",
+              "source": "psirt@amd.com"
+            },
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6018.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2023-31326",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T17:15:31.527",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Use of an uninitialized variable in the ASP could allow an attacker to access leftover data from a trusted execution environment (TEE) driver, potentially leading to loss of confidentiality."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:L/I:N/A:N",
+                  "baseScore": 2.8,
+                  "baseSeverity": "LOW",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "HIGH",
+                  "privilegesRequired": "LOW",
+                  "userInteraction": "NONE",
+                  "scope": "CHANGED",
+                  "confidentialityImpact": "LOW",
+                  "integrityImpact": "NONE",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 1.1,
+                "impactScore": 1.4
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-457"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-4012.html",
+              "source": "psirt@amd.com"
+            },
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-5007.html",
+              "source": "psirt@amd.com"
+            },
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6018.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2023-31330",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T17:15:31.700",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "An out-of-bounds read in the ASP could allow a privileged attacker with access to a malicious bootloader to potentially read sensitive memory resulting in loss of confidentiality."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:L/I:N/A:N",
+                  "baseScore": 2.5,
+                  "baseSeverity": "LOW",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "HIGH",
+                  "privilegesRequired": "HIGH",
+                  "userInteraction": "NONE",
+                  "scope": "CHANGED",
+                  "confidentialityImpact": "LOW",
+                  "integrityImpact": "NONE",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 0.8,
+                "impactScore": 1.4
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-125"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-4012.html",
+              "source": "psirt@amd.com"
+            },
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-5007.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2023-31351",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T17:15:31.867",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Improper restriction of operations in the IOMMU could allow a malicious hypervisor to access guest private memory resulting in loss of integrity."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:H/A:N",
+                  "baseScore": 5.3,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "HIGH",
+                  "privilegesRequired": "HIGH",
+                  "userInteraction": "NONE",
+                  "scope": "CHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "HIGH",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 0.8,
+                "impactScore": 4.0
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-119"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-3014.html",
+              "source": "psirt@amd.com"
+            },
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-5007.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2023-31365",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T17:15:32.023",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "An integer overflow in the SMU could allow a privileged attacker to potentially write memory beyond the end of the reserved dRAM area resulting in loss of integrity or availability."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:L/A:L",
+                  "baseScore": 3.9,
+                  "baseSeverity": "LOW",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "HIGH",
+                  "privilegesRequired": "HIGH",
+                  "userInteraction": "NONE",
+                  "scope": "CHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "LOW",
+                  "availabilityImpact": "LOW"
+                },
+                "exploitabilityScore": 0.8,
+                "impactScore": 2.7
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-190"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6018.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2024-21947",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T18:15:39.063",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Improper input validation in the system management mode (SMM) could allow a privileged attacker to overwrite arbitrary memory potentially resulting in arbitrary code execution at the SMM level."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+                  "baseScore": 7.5,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "HIGH",
+                  "privilegesRequired": "HIGH",
+                  "userInteraction": "NONE",
+                  "scope": "CHANGED",
+                  "confidentialityImpact": "HIGH",
+                  "integrityImpact": "HIGH",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 0.8,
+                "impactScore": 6.0
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-20"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-4012.html",
+              "source": "psirt@amd.com"
+            },
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-5007.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2024-21970",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T18:15:39.287",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Improper validation of an array index in the AND power Management Firmware could allow a privileged attacker to corrupt AGESA memory potentially leading to a loss of integrity."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N",
+                  "baseScore": 4.4,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "HIGH",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "HIGH",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 0.8,
+                "impactScore": 3.6
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-129"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-4012.html",
+              "source": "psirt@amd.com"
+            },
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-5007.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2024-36326",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T18:15:39.457",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Missing authorization in AMD RomArmor could allow an attacker to bypass ROMArmor protections during system resume from a standby state, potentially resulting in a loss of confidentiality and integrity."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+                  "baseScore": 8.4,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "LOW",
+                  "userInteraction": "NONE",
+                  "scope": "CHANGED",
+                  "confidentialityImpact": "HIGH",
+                  "integrityImpact": "HIGH",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 2.0,
+                "impactScore": 5.8
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-862"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-4012.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2024-36331",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T18:15:39.623",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Improper initialization of CPU cache memory could allow a privileged attacker with hypervisor access to overwrite SEV-SNP guest memory resulting in loss of data integrity."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:N/I:L/A:N",
+                  "baseScore": 3.2,
+                  "baseSeverity": "LOW",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "HIGH",
+                  "userInteraction": "NONE",
+                  "scope": "CHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "LOW",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 1.5,
+                "impactScore": 1.4
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-665"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-3014.html",
+              "source": "psirt@amd.com"
+            },
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-5007.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2024-36342",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T18:15:39.793",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Improper input validation in the GPU driver could allow an attacker to exploit a heap overflow potentially resulting in arbitrary code execution."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+                  "baseScore": 8.8,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "LOW",
+                  "userInteraction": "NONE",
+                  "scope": "CHANGED",
+                  "confidentialityImpact": "HIGH",
+                  "integrityImpact": "HIGH",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 2.0,
+                "impactScore": 6.0
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-20"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-5007.html",
+              "source": "psirt@amd.com"
+            },
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6018.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2024-36346",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T18:15:39.967",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Improper input validation in AMD Power Management Firmware (PMFW) could allow a privileged attacker from Guest VM to send arbitrary input data potentially causing a GPU Reset condition."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:N/I:N/A:H",
+                  "baseScore": 6.0,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "HIGH",
+                  "userInteraction": "NONE",
+                  "scope": "CHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "NONE",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 1.5,
+                "impactScore": 4.0
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-1284"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6018.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2024-36352",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T18:15:40.123",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Improper input validation in the AMD Graphics Driver could allow an attacker to supply a specially crafted pointer, potentially leading to arbitrary writes or denial of service."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:H",
+                  "baseScore": 8.4,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "LOW",
+                  "userInteraction": "NONE",
+                  "scope": "CHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "HIGH",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 2.0,
+                "impactScore": 5.8
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-822"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-5007.html",
+              "source": "psirt@amd.com"
+            },
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6018.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

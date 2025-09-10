@@ -1,0 +1,1470 @@
+{
+  "metadata": {
+    "timestamp": "20250908_211318",
+    "data_hash": "00acda943d7217cf1750ffe871043ee6",
+    "record_count": 15,
+    "total_results": 84,
+    "collector_version": "1.0.0"
+  },
+  "data": {
+    "resultsPerPage": 15,
+    "startIndex": 0,
+    "totalResults": 84,
+    "format": "NVD_CVE",
+    "version": "2.0",
+    "timestamp": "2025-09-08T19:13:19.127",
+    "vulnerabilities": [
+      {
+        "cve": {
+          "id": "CVE-2025-0009",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T19:15:37.690",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "A NULL pointer dereference in AMD Crash Defender could allow an attacker to write a NULL output to a log file potentially resulting in a system crash and loss of availability."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+                  "baseScore": 5.5,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "LOW",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "NONE",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 1.8,
+                "impactScore": 3.6
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-476"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6018.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-0010",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T19:15:37.880",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "An out of bounds write in the Linux graphics driver could allow an attacker to overflow the buffer potentially resulting in loss of confidentiality, integrity, or availability."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:H",
+                  "baseScore": 6.1,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "LOW",
+                  "userInteraction": "REQUIRED",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "LOW",
+                  "integrityImpact": "LOW",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 1.3,
+                "impactScore": 4.7
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-787"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6018.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-0011",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T19:15:38.053",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Improper removal of sensitive information before storage or transfer in AMD Crash Defender could allow an attacker to obtain kernel address information potentially resulting in loss of confidentiality."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+                  "baseScore": 3.3,
+                  "baseSeverity": "LOW",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "LOW",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "LOW",
+                  "integrityImpact": "NONE",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 1.8,
+                "impactScore": 1.4
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-212"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6018.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-0032",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T19:15:38.217",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Improper cleanup in AMD CPU microcode patch loading could allow an attacker with local administrator privilege to load malicious CPU microcode, potentially resulting in loss of integrity of x86 instruction execution."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
+                  "baseScore": 7.2,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "HIGH",
+                  "privilegesRequired": "HIGH",
+                  "userInteraction": "NONE",
+                  "scope": "CHANGED",
+                  "confidentialityImpact": "HIGH",
+                  "integrityImpact": "HIGH",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 0.8,
+                "impactScore": 5.8
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-459"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-3014.html",
+              "source": "psirt@amd.com"
+            },
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-4012.html",
+              "source": "psirt@amd.com"
+            },
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-5007.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-0034",
+          "sourceIdentifier": "psirt@amd.com",
+          "published": "2025-09-06T19:15:38.373",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Insufficient parameter sanitization in TEE SOC Driver could allow an attacker to issue a malformed DRV_SOC_CMD_ID_SRIOV_SPATIAL_PART and cause read or write past the end of allocated arrays, potentially resulting in a loss of platform integrity or denial of service."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@amd.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:L/A:H",
+                  "baseScore": 4.7,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "HIGH",
+                  "privilegesRequired": "HIGH",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "LOW",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 0.5,
+                "impactScore": 4.2
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@amd.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-787"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6018.html",
+              "source": "psirt@amd.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-58438",
+          "sourceIdentifier": "security-advisories@github.com",
+          "published": "2025-09-06T19:15:38.533",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "internetarchive is a Python and Command-Line Interface to Archive.org In versions 5.5.0 and below, there is a directory traversal (path traversal) vulnerability in the File.download() method of the internetarchive library. The file.download() method does not properly sanitize user-supplied filenames or validate the final download path. A maliciously crafted filename could contain path traversal sequences (e.g., ../../../../windows/system32/file.txt) or illegal characters that, when processed, would cause the file to be written outside of the intended target directory. An attacker could potentially overwrite critical system files or application configuration files, leading to a denial of service, privilege escalation, or remote code execution, depending on the context in which the library is used.  The vulnerability is particularly critical for users on Windows systems, but all operating systems are affected. This issue is fixed in version 5.5.1."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "security-advisories@github.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 9.4,
+                  "baseSeverity": "CRITICAL",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "PASSIVE",
+                  "vulnConfidentialityImpact": "HIGH",
+                  "vulnIntegrityImpact": "HIGH",
+                  "vulnAvailabilityImpact": "HIGH",
+                  "subConfidentialityImpact": "HIGH",
+                  "subIntegrityImpact": "HIGH",
+                  "subAvailabilityImpact": "HIGH",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "security-advisories@github.com",
+              "type": "Primary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-22"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/jjjake/internetarchive/commit/cba2d459e10a9489fb35caeba0b03e80f5f5d7c2",
+              "source": "security-advisories@github.com"
+            },
+            {
+              "url": "https://github.com/jjjake/internetarchive/releases/tag/v5.5.1",
+              "source": "security-advisories@github.com"
+            },
+            {
+              "url": "https://github.com/jjjake/internetarchive/security/advisories/GHSA-wx3r-v6h7-frjp",
+              "source": "security-advisories@github.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-58446",
+          "sourceIdentifier": "security-advisories@github.com",
+          "published": "2025-09-06T19:15:38.733",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "xgrammar is an open-source library for efficient, flexible, and portable structured generation. A grammar optimizer introduced in 0.1.23 processes large grammars (>100k characters) at very low rates, and can be used for DOS of model providers. This issue is fixed in version 0.1.24."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "security-advisories@github.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 6.9,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "NONE",
+                  "vulnIntegrityImpact": "NONE",
+                  "vulnAvailabilityImpact": "LOW",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "security-advisories@github.com",
+              "type": "Primary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-770"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/mlc-ai/xgrammar/commit/ced69c3ad2f8f61b516cc278a342e7c644383e27",
+              "source": "security-advisories@github.com"
+            },
+            {
+              "url": "https://github.com/mlc-ai/xgrammar/security/advisories/GHSA-9q5r-wfvf-rr7f",
+              "source": "security-advisories@github.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-58443",
+          "sourceIdentifier": "security-advisories@github.com",
+          "published": "2025-09-06T20:15:29.943",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "FOG is a free open-source cloning/imaging/rescue suite/inventory management system. Versions 1.5.10.1673 and below contain an authentication bypass vulnerability. It is possible for an attacker to perform an unauthenticated DB dump where they could pull a full SQL DB without credentials. A fix is expected to be released 9/15/2025. To address this vulnerability immediately, upgrade to the latest version of either the dev-branch or working-1.6 branch. This will patch the issue for users concerned about immediate exposure. See the FOG Project documentation for step-by-step upgrade instructions: https://docs.fogproject.org/en/latest/install-fog-server#choosing-a-fog-version."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "security-advisories@github.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 9.9,
+                  "baseSeverity": "CRITICAL",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "HIGH",
+                  "vulnIntegrityImpact": "HIGH",
+                  "vulnAvailabilityImpact": "NONE",
+                  "subConfidentialityImpact": "HIGH",
+                  "subIntegrityImpact": "HIGH",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "security-advisories@github.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-287"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-306"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/FOGProject/fogproject/security/advisories/GHSA-mvwm-9m2h-87p9",
+              "source": "security-advisories@github.com"
+            },
+            {
+              "url": "https://github.com/FOGProject/fogproject/security/advisories/GHSA-mvwm-9m2h-87p9",
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-58445",
+          "sourceIdentifier": "security-advisories@github.com",
+          "published": "2025-09-06T20:15:30.130",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Undergoing Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Atlantis is a self-hosted golang application that listens for Terraform pull request events via webhooks. All versions of Atlantis publicly expose detailed version information through its /status endpoint. This information disclosure could allow attackers to identify and target known vulnerabilities associated with the specific versions, potentially compromising the service's security posture. This issue does not currently have a fix."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "security-advisories@github.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 6.9,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "LOW",
+                  "vulnIntegrityImpact": "NONE",
+                  "vulnAvailabilityImpact": "NONE",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "security-advisories@github.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-200"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/runatlantis/atlantis/security/advisories/GHSA-xh7v-965r-23f7",
+              "source": "security-advisories@github.com"
+            },
+            {
+              "url": "https://github.com/runatlantis/atlantis/security/advisories/GHSA-xh7v-965r-23f7",
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-10062",
+          "sourceIdentifier": "cna@vuldb.com",
+          "published": "2025-09-06T23:15:30.173",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "A vulnerability was determined in itsourcecode Student Information Management System 1.0. This affects an unknown part of the file /admin/login.php. Executing manipulation of the argument uname can lead to sql injection. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 6.9,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "LOW",
+                  "vulnIntegrityImpact": "LOW",
+                  "vulnAvailabilityImpact": "LOW",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "PROOF_OF_CONCEPT",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ],
+            "cvssMetricV31": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+                  "baseScore": 7.3,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "LOW",
+                  "integrityImpact": "LOW",
+                  "availabilityImpact": "LOW"
+                },
+                "exploitabilityScore": 3.9,
+                "impactScore": 3.4
+              }
+            ],
+            "cvssMetricV2": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "2.0",
+                  "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+                  "baseScore": 7.5,
+                  "accessVector": "NETWORK",
+                  "accessComplexity": "LOW",
+                  "authentication": "NONE",
+                  "confidentialityImpact": "PARTIAL",
+                  "integrityImpact": "PARTIAL",
+                  "availabilityImpact": "PARTIAL"
+                },
+                "baseSeverity": "HIGH",
+                "exploitabilityScore": 10.0,
+                "impactScore": 6.4,
+                "acInsufInfo": false,
+                "obtainAllPrivilege": false,
+                "obtainUserPrivilege": false,
+                "obtainOtherPrivilege": false,
+                "userInteractionRequired": false
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "cna@vuldb.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-74"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-89"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/hjsjbsg/record-for-own/issues/3",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://itsourcecode.com/",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?ctiid.322985",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?id.322985",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?submit.641752",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://github.com/hjsjbsg/record-for-own/issues/3",
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-10063",
+          "sourceIdentifier": "cna@vuldb.com",
+          "published": "2025-09-06T23:15:31.037",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "A vulnerability was identified in itsourcecode POS Point of Sale System 1.0. This vulnerability affects unknown code of the file /inventory/main/vendors/datatables/unit_testing/templates/deferred_table.php. The manipulation of the argument scripts leads to cross site scripting. Remote exploitation of the attack is possible. The exploit is publicly available and might be used."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 5.3,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "PASSIVE",
+                  "vulnConfidentialityImpact": "NONE",
+                  "vulnIntegrityImpact": "LOW",
+                  "vulnAvailabilityImpact": "NONE",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "PROOF_OF_CONCEPT",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ],
+            "cvssMetricV31": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+                  "baseScore": 4.3,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "REQUIRED",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "LOW",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 2.8,
+                "impactScore": 1.4
+              }
+            ],
+            "cvssMetricV2": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "2.0",
+                  "vectorString": "AV:N/AC:L/Au:N/C:N/I:P/A:N",
+                  "baseScore": 5.0,
+                  "accessVector": "NETWORK",
+                  "accessComplexity": "LOW",
+                  "authentication": "NONE",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "PARTIAL",
+                  "availabilityImpact": "NONE"
+                },
+                "baseSeverity": "MEDIUM",
+                "exploitabilityScore": 10.0,
+                "impactScore": 2.9,
+                "acInsufInfo": false,
+                "obtainAllPrivilege": false,
+                "obtainUserPrivilege": false,
+                "obtainOtherPrivilege": false,
+                "userInteractionRequired": false
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "cna@vuldb.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-79"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-94"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/AlphabugX/CVE-Report/blob/main/CVE-007.md",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://itsourcecode.com/",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?ctiid.322986",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?id.322986",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?submit.643945",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://github.com/AlphabugX/CVE-Report/blob/main/CVE-007.md",
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-10064",
+          "sourceIdentifier": "cna@vuldb.com",
+          "published": "2025-09-07T01:15:31.693",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "A security flaw has been discovered in itsourcecode POS Point of Sale System 1.0. This issue affects some unknown processing of the file /inventory/main/vendors/datatables/unit_testing/templates/dom_data_two_headers.php. The manipulation of the argument scripts results in cross site scripting. The attack can be executed remotely. The exploit has been released to the public and may be exploited."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 5.3,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "PASSIVE",
+                  "vulnConfidentialityImpact": "NONE",
+                  "vulnIntegrityImpact": "LOW",
+                  "vulnAvailabilityImpact": "NONE",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "PROOF_OF_CONCEPT",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ],
+            "cvssMetricV31": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+                  "baseScore": 4.3,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "REQUIRED",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "LOW",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 2.8,
+                "impactScore": 1.4
+              }
+            ],
+            "cvssMetricV2": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "2.0",
+                  "vectorString": "AV:N/AC:L/Au:N/C:N/I:P/A:N",
+                  "baseScore": 5.0,
+                  "accessVector": "NETWORK",
+                  "accessComplexity": "LOW",
+                  "authentication": "NONE",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "PARTIAL",
+                  "availabilityImpact": "NONE"
+                },
+                "baseSeverity": "MEDIUM",
+                "exploitabilityScore": 10.0,
+                "impactScore": 2.9,
+                "acInsufInfo": false,
+                "obtainAllPrivilege": false,
+                "obtainUserPrivilege": false,
+                "obtainOtherPrivilege": false,
+                "userInteractionRequired": false
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "cna@vuldb.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-79"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-94"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/AlphabugX/CVE-Report/blob/main/CVE-008.md",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://itsourcecode.com/",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?ctiid.322987",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?id.322987",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?submit.643946",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://github.com/AlphabugX/CVE-Report/blob/main/CVE-008.md",
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-10065",
+          "sourceIdentifier": "cna@vuldb.com",
+          "published": "2025-09-07T01:15:31.917",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "A weakness has been identified in itsourcecode POS Point of Sale System 1.0. Impacted is an unknown function of the file /inventory/main/vendors/datatables/unit_testing/templates/dom_data_th.php. This manipulation of the argument scripts causes cross site scripting. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be exploited."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 5.3,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "PASSIVE",
+                  "vulnConfidentialityImpact": "NONE",
+                  "vulnIntegrityImpact": "LOW",
+                  "vulnAvailabilityImpact": "NONE",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "PROOF_OF_CONCEPT",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ],
+            "cvssMetricV31": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+                  "baseScore": 4.3,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "REQUIRED",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "LOW",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 2.8,
+                "impactScore": 1.4
+              }
+            ],
+            "cvssMetricV2": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "2.0",
+                  "vectorString": "AV:N/AC:L/Au:N/C:N/I:P/A:N",
+                  "baseScore": 5.0,
+                  "accessVector": "NETWORK",
+                  "accessComplexity": "LOW",
+                  "authentication": "NONE",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "PARTIAL",
+                  "availabilityImpact": "NONE"
+                },
+                "baseSeverity": "MEDIUM",
+                "exploitabilityScore": 10.0,
+                "impactScore": 2.9,
+                "acInsufInfo": false,
+                "obtainAllPrivilege": false,
+                "obtainUserPrivilege": false,
+                "obtainOtherPrivilege": false,
+                "userInteractionRequired": false
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "cna@vuldb.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-79"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-94"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/AlphabugX/CVE-Report/blob/main/CVE-009.md",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://itsourcecode.com/",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?ctiid.322988",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?id.322988",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?submit.643947",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://github.com/AlphabugX/CVE-Report/blob/main/CVE-009.md",
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-10066",
+          "sourceIdentifier": "cna@vuldb.com",
+          "published": "2025-09-07T01:15:32.143",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "A security vulnerability has been detected in itsourcecode POS Point of Sale System 1.0. The affected element is an unknown function of the file /inventory/main/vendors/datatables/unit_testing/templates/dymanic_table.php. Such manipulation of the argument scripts leads to cross site scripting. The attack may be performed from remote. The exploit has been disclosed publicly and may be used."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 5.3,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "PASSIVE",
+                  "vulnConfidentialityImpact": "NONE",
+                  "vulnIntegrityImpact": "LOW",
+                  "vulnAvailabilityImpact": "NONE",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "PROOF_OF_CONCEPT",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ],
+            "cvssMetricV31": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Primary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+                  "baseScore": 4.3,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "REQUIRED",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "LOW",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 2.8,
+                "impactScore": 1.4
+              }
+            ],
+            "cvssMetricV2": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "2.0",
+                  "vectorString": "AV:N/AC:L/Au:N/C:N/I:P/A:N",
+                  "baseScore": 5.0,
+                  "accessVector": "NETWORK",
+                  "accessComplexity": "LOW",
+                  "authentication": "NONE",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "PARTIAL",
+                  "availabilityImpact": "NONE"
+                },
+                "baseSeverity": "MEDIUM",
+                "exploitabilityScore": 10.0,
+                "impactScore": 2.9,
+                "acInsufInfo": false,
+                "obtainAllPrivilege": false,
+                "obtainUserPrivilege": false,
+                "obtainOtherPrivilege": false,
+                "userInteractionRequired": false
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "cna@vuldb.com",
+              "type": "Primary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-79"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-94"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/AlphabugX/CVE-Report/blob/main/CVE-010.md",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://itsourcecode.com/",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?ctiid.322989",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?id.322989",
+              "source": "cna@vuldb.com"
+            },
+            {
+              "url": "https://vuldb.com/?submit.643948",
+              "source": "cna@vuldb.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-36100",
+          "sourceIdentifier": "psirt@us.ibm.com",
+          "published": "2025-09-07T01:15:32.370",
+          "lastModified": "2025-09-08T16:25:38.810",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "IBM MQ LTS 9.1.0.0 through 9.1.0.29, 9.2.0.0 through 9.2.0.36, 9.3.0.0 through 9.3.0.30 and 9.4.0.0 through 9.4.0.12 and IBM MQ CD 9.3.0.0 through 9.3.5.1 and 9.4.0.0 through 9.4.3.0  Java and JMS stores a password in client configuration files when trace is enabled which can be read by a local user."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@us.ibm.com",
+                "type": "Primary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+                  "baseScore": 5.1,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "LOCAL",
+                  "attackComplexity": "HIGH",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "HIGH",
+                  "integrityImpact": "NONE",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 1.4,
+                "impactScore": 3.6
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@us.ibm.com",
+              "type": "Primary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-260"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://www.ibm.com/support/pages/node/7243544",
+              "source": "psirt@us.ibm.com"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

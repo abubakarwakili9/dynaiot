@@ -1,0 +1,2 @@
+CVE_ID,Description,Severity,Score,Published_Date,Collected_At,IoT_Devices,Attack_Types
+CVE-2024-36354,"Improper input validation for DIMM serial presence detect (SPD) metadata could allow an attacker with physical access, ring0 access on a system with a non-compliant DIMM, or control over the Root of Trust for BIOS update, to bypass SMM isolation potentially resulting in arbitrary code execution at the SMM level.",,,2025-09-06T18:15:40.297,2025-09-08T19:22:57.639966,,code_execution

@@ -1,0 +1,921 @@
+2025-09-08 11:40:06,040 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 12:01:47,519 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 12:29:53,292 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 12:32:58,967 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 12:32:58,968 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-08 12:32:58,968 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-08 12:32:58,980 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-08 12:32:58,980 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-08 12:32:58,981 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-08 12:32:58,982 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-08 12:32:58,982 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-08 12:32:58,983 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-08 12:32:58,984 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-08 12:32:58,984 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-08 12:32:58,985 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-08 12:32:58,985 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-08 12:33:08,783 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-08 12:33:15,705 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-08 12:33:16,876 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-08 16:05:08,925 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 16:10:00,465 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 16:34:51,522 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 16:34:51,523 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-08 16:34:51,523 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-08 16:34:51,524 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-08 16:34:51,524 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-08 16:34:51,525 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-08 16:34:51,526 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-08 16:34:51,526 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-08 16:34:51,526 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-08 16:34:51,527 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-08 16:34:51,527 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-08 16:34:51,527 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-08 16:34:51,527 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-08 16:35:01,084 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-08 16:35:07,726 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-08 16:35:08,458 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-08 16:35:55,472 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 16:35:55,473 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-08 16:35:55,473 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-08 16:35:55,473 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-08 16:35:55,474 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-08 16:35:55,474 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-08 16:35:55,475 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-08 16:35:55,476 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-08 16:35:55,476 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-08 16:35:55,477 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-08 16:35:55,477 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-08 16:35:55,478 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-08 16:35:55,478 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-08 16:36:04,439 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-08 16:36:09,634 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-08 16:36:10,340 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-08 16:37:43,445 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 16:48:02,538 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 16:48:02,539 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-08 16:48:02,539 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-08 16:48:02,540 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-08 16:48:02,540 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-08 16:48:02,541 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-08 16:48:02,542 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-08 16:48:02,542 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-08 16:48:02,543 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-08 16:48:02,543 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-08 16:48:02,544 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-08 16:48:02,545 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-08 16:48:02,545 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-08 16:48:12,161 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-08 16:48:17,053 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-08 16:48:17,718 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-08 16:53:49,690 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 16:55:07,142 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 16:55:07,143 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-08 16:55:07,143 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-08 16:55:07,143 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-08 16:55:07,143 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-08 16:55:07,144 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-08 16:55:07,144 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-08 16:55:07,145 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-08 16:55:07,145 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-08 16:55:07,146 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-08 16:55:07,147 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-08 16:55:07,147 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-08 16:55:07,148 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-08 16:55:16,192 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-08 16:55:21,270 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-08 16:55:21,938 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-08 17:24:53,512 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 17:24:53,513 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-08 17:24:53,513 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-08 17:24:53,513 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-08 17:24:53,514 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-08 17:24:53,514 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-08 17:24:53,515 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-08 17:24:53,515 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-08 17:24:53,516 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-08 17:24:53,517 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-08 17:24:53,517 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-08 17:24:53,518 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-08 17:24:53,518 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-08 17:25:03,060 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-08 17:25:08,299 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-08 17:25:08,910 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-08 17:25:38,403 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 17:43:13,019 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 17:43:13,019 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-08 17:43:13,019 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-08 17:43:13,020 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-08 17:43:13,020 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-08 17:43:13,020 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-08 17:43:13,021 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-08 17:43:13,021 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-08 17:43:13,021 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-08 17:43:13,021 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-08 17:43:13,022 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-08 17:43:13,022 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-08 17:43:13,022 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-08 17:43:21,702 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-08 17:43:26,710 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-08 17:43:27,360 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-08 17:46:53,442 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 17:46:53,442 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-08 17:46:53,442 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-08 17:46:53,442 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-08 17:46:53,442 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-08 17:46:53,443 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-08 17:46:53,443 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-08 17:46:53,443 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-08 17:46:53,444 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-08 17:46:53,444 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-08 17:46:53,444 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-08 17:46:53,444 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-08 17:46:53,444 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-08 17:47:05,317 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-08 17:47:11,132 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-08 17:47:11,741 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-08 17:49:48,501 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 18:22:41,583 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 18:56:12,124 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 19:19:26,404 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 20:15:52,024 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 21:10:48,453 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 21:30:52,958 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 21:32:54,414 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 21:35:16,252 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 21:46:31,434 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 21:47:40,103 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 21:50:00,917 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 21:51:06,043 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 21:51:56,368 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 22:03:00,229 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 22:03:58,419 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 22:25:48,156 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 22:50:25,260 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 23:24:53,748 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-08 23:41:56,232 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 00:09:33,761 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 00:09:33,762 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 00:09:33,762 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 00:09:33,762 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 00:09:33,762 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 00:09:33,763 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 00:09:33,764 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 00:09:33,764 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 00:09:33,765 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 00:09:33,766 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 00:09:33,766 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 00:09:33,767 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 00:09:33,767 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 00:09:52,328 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 00:10:02,845 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 00:10:03,549 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 00:10:35,420 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 00:14:15,143 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 00:14:15,144 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 00:14:15,144 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 00:14:15,145 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 00:14:15,145 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 00:14:15,146 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 00:14:15,146 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 00:14:15,147 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 00:14:15,147 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 00:14:15,148 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 00:14:15,149 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 00:14:15,149 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 00:14:15,149 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 00:14:32,561 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 00:14:42,209 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 00:14:42,847 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 00:38:02,031 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 00:38:02,032 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 00:38:02,033 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 00:38:02,033 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 00:38:02,034 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 00:38:02,035 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 00:38:02,036 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 00:38:02,036 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 00:38:02,037 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 00:38:02,037 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 00:38:02,038 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 00:38:02,038 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 00:38:02,038 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 00:38:12,053 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 00:38:17,657 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 00:38:18,510 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 00:38:25,826 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 00:51:42,597 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 00:51:42,597 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 00:51:42,598 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 00:51:42,599 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 00:51:42,599 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 00:51:42,600 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 00:51:42,600 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 00:51:42,601 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 00:51:42,602 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 00:51:42,602 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 00:51:42,603 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 00:51:42,603 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 00:51:42,604 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 00:51:52,716 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 00:51:57,918 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 00:51:58,562 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 00:52:26,269 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 01:10:36,145 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 01:10:36,146 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 01:10:36,146 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 01:10:36,147 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 01:10:36,147 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 01:10:36,148 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 01:10:36,149 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 01:10:36,149 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 01:10:36,150 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 01:10:36,150 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 01:10:36,151 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 01:10:36,151 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 01:10:36,152 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 01:10:45,274 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 01:10:51,907 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 01:10:52,557 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 01:10:57,957 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 01:11:44,034 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 01:12:20,450 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 01:18:04,471 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 01:18:04,472 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 01:18:04,472 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 01:18:04,472 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 01:18:04,473 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 01:18:04,473 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 01:18:04,474 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 01:18:04,474 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 01:18:04,475 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 01:18:04,475 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 01:18:04,476 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 01:18:04,476 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 01:18:04,477 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 01:18:24,002 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 01:18:33,812 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 01:18:33,868 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 01:18:34,474 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 01:59:45,378 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 08:46:04,348 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 08:48:55,379 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 08:50:53,113 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 08:50:53,114 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 08:50:53,114 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 08:50:53,115 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 08:50:53,115 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 08:50:53,116 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 08:50:53,116 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 08:50:53,117 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 08:50:53,118 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 08:50:53,118 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 08:50:53,119 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 08:50:53,119 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 08:50:53,120 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 08:51:02,726 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 08:51:08,751 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 08:51:09,766 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 08:51:47,530 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 08:51:47,531 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 08:51:47,531 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 08:51:47,531 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 08:51:47,531 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 08:51:47,532 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 08:51:47,532 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 08:51:47,533 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 08:51:47,533 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 08:51:47,534 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 08:51:47,534 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 08:51:47,534 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 08:51:47,534 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 08:51:56,617 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 08:52:03,706 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 08:52:04,879 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 09:03:20,580 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 09:06:27,425 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 09:12:16,545 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 09:12:16,546 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 09:12:16,546 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 09:12:16,547 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 09:12:16,547 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 09:12:16,547 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 09:12:16,548 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 09:12:16,548 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 09:12:16,548 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 09:12:16,549 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 09:12:16,549 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 09:12:16,549 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 09:12:16,550 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 09:12:26,028 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 09:12:32,013 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 09:12:33,287 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 09:27:55,795 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 09:27:55,795 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 09:27:55,795 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 09:27:55,795 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 09:27:55,796 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 09:27:55,796 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 09:27:55,796 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 09:27:55,796 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 09:27:55,797 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 09:27:55,797 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 09:27:55,798 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 09:27:55,798 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 09:27:55,798 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 09:28:05,906 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 09:28:21,227 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 09:28:22,474 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 09:29:58,104 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 09:29:58,104 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 09:29:58,105 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 09:29:58,105 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 09:29:58,105 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 09:29:58,106 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 09:29:58,106 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 09:29:58,107 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 09:29:58,107 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 09:29:58,108 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 09:29:58,108 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 09:29:58,109 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 09:29:58,109 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 09:30:07,256 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 09:30:13,668 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 09:30:14,506 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 09:45:04,699 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 09:45:04,699 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 09:45:04,699 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 09:45:04,699 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 09:45:04,700 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 09:45:04,700 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 09:45:04,701 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 09:45:04,701 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 09:45:04,702 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 09:45:04,702 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 09:45:04,702 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 09:45:04,703 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 09:45:04,703 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 09:45:14,363 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 09:45:21,195 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 09:45:22,411 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 09:58:59,768 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 09:58:59,769 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 09:58:59,769 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 09:58:59,769 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 09:58:59,769 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 09:58:59,770 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 09:58:59,770 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 09:58:59,770 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 09:58:59,771 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 09:58:59,771 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 09:58:59,772 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 09:58:59,772 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 09:58:59,772 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 09:59:09,156 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 09:59:16,704 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 09:59:17,953 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 10:07:03,112 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 10:07:03,113 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 10:07:03,113 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 10:07:03,114 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 10:07:03,114 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 10:07:03,115 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 10:07:03,115 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 10:07:03,116 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 10:07:03,117 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 10:07:03,117 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 10:07:03,118 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 10:07:03,118 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 10:07:03,118 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 10:07:12,718 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 10:07:21,268 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 10:07:22,251 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 10:52:58,785 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 10:52:58,786 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 10:52:58,786 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 10:52:58,786 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 10:52:58,787 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 10:52:58,788 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 10:52:58,788 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 10:52:58,789 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 10:52:58,790 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 10:52:58,790 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 10:52:58,791 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 10:52:58,792 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 10:52:58,792 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 10:53:54,118 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 10:54:00,906 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 10:54:01,985 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 10:59:11,145 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 10:59:11,145 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 10:59:11,146 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 10:59:11,146 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 10:59:11,146 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 10:59:11,147 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 10:59:11,147 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 10:59:11,148 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 10:59:11,149 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 10:59:11,150 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 10:59:11,151 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 10:59:11,151 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 10:59:11,151 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 10:59:22,644 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 10:59:30,820 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 10:59:32,092 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 11:01:12,920 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 11:01:12,921 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 11:01:12,921 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 11:01:12,922 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 11:01:12,922 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 11:01:12,923 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 11:01:12,924 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 11:01:12,924 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 11:01:12,925 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 11:01:12,925 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 11:01:12,926 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 11:01:12,926 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 11:01:12,927 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 11:01:22,008 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 11:01:27,886 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 11:01:28,835 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 11:15:32,430 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 11:15:32,431 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 11:15:32,431 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 11:15:32,431 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 11:15:32,432 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 11:15:32,432 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 11:15:32,433 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 11:15:32,433 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 11:15:32,434 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 11:15:32,435 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 11:15:32,435 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 11:15:32,435 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 11:15:32,436 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 11:15:43,586 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 11:16:02,585 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 11:16:05,110 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 11:23:33,765 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 11:23:33,767 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 11:23:33,767 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 11:23:33,768 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 11:23:33,769 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 11:23:33,769 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 11:23:33,770 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 11:23:33,771 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 11:23:33,771 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 11:23:33,772 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 11:23:33,772 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 11:23:33,773 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 11:23:33,773 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 11:23:42,548 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 11:24:02,231 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 11:24:04,176 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 11:28:33,126 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 11:28:33,127 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 11:28:33,127 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 11:28:33,127 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 11:28:33,128 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 11:28:33,128 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 11:28:33,129 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 11:28:33,130 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 11:28:33,130 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 11:28:33,131 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 11:28:33,131 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 11:28:33,132 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 11:28:33,132 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 11:28:43,498 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 11:29:26,963 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 11:29:27,995 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 12:07:21,391 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 12:07:21,392 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 12:07:21,393 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 12:07:21,393 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 12:07:21,393 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 12:07:21,394 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 12:07:21,395 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 12:07:21,395 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 12:07:21,396 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 12:07:21,396 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 12:07:21,397 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 12:07:21,398 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 12:07:21,398 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 12:07:30,893 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 12:07:36,913 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 12:07:37,989 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 12:11:52,284 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 12:11:52,284 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 12:11:52,285 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 12:11:52,285 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 12:11:52,285 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 12:11:52,286 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 12:11:52,287 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 12:11:52,287 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 12:11:52,288 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 12:11:52,288 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 12:11:52,289 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 12:11:52,289 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 12:11:52,290 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 12:12:03,163 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 12:12:09,853 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 12:12:10,646 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 14:30:32,477 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 14:30:32,477 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 14:30:32,478 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 14:30:32,478 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 14:30:32,478 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 14:30:32,479 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 14:30:32,479 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 14:30:32,480 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 14:30:32,480 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 14:30:32,481 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 14:30:32,481 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 14:30:32,482 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 14:30:32,482 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 14:30:44,847 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 14:30:50,361 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 14:30:51,038 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 14:33:00,023 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 14:33:00,024 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 14:33:00,024 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 14:33:00,024 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 14:33:00,024 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 14:33:00,025 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 14:33:00,026 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 14:33:00,026 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 14:33:00,027 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 14:33:00,027 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 14:33:00,027 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 14:33:00,028 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 14:33:00,028 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 14:33:11,285 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 14:33:16,270 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 14:33:17,362 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 15:48:36,369 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 15:48:36,370 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 15:48:36,370 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 15:48:36,371 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 15:48:36,371 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 15:48:36,372 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 15:48:36,373 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 15:48:36,374 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 15:48:36,374 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 15:48:36,374 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 15:48:36,375 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 15:48:36,375 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 15:48:36,375 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 15:48:48,781 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 15:48:54,302 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 15:48:54,970 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 16:00:20,327 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 16:00:20,327 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 16:00:20,328 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 16:00:20,328 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 16:00:20,329 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 16:00:20,330 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 16:00:20,330 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 16:00:20,331 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 16:00:20,332 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 16:00:20,333 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 16:00:20,333 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 16:00:20,334 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 16:00:20,334 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 16:00:29,909 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 16:00:34,857 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 16:00:35,518 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 16:02:17,766 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 16:02:17,766 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 16:02:17,767 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 16:02:17,768 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 16:02:17,768 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 16:02:17,769 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 16:02:17,770 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 16:02:17,771 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 16:02:17,771 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 16:02:17,772 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 16:02:17,773 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 16:02:17,773 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 16:02:17,774 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 16:02:28,047 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 16:02:33,158 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 16:02:34,812 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 16:12:38,556 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 16:12:38,556 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 16:12:38,557 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 16:12:38,557 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 16:12:38,557 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 16:12:38,558 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 16:12:38,559 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 16:12:38,560 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 16:12:38,560 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 16:12:38,561 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 16:12:38,561 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 16:12:38,561 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 16:12:38,561 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 16:12:48,201 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 16:12:53,057 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 16:12:53,674 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 17:13:32,148 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 17:13:32,150 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 17:13:32,150 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 17:13:32,151 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 17:13:32,152 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 17:13:32,153 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 17:13:32,154 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 17:13:32,155 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 17:13:32,156 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 17:13:32,156 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 17:13:32,157 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 17:13:32,158 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 17:13:32,158 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 17:13:43,648 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 17:13:49,154 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 17:13:49,848 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 17:31:13,465 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 17:31:13,465 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 17:31:13,465 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 17:31:13,466 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 17:31:13,466 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 17:31:13,466 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 17:31:13,466 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 17:31:13,467 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 17:31:13,468 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 17:31:13,468 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 17:31:13,469 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 17:31:13,469 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 17:31:13,469 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 17:31:25,313 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 17:31:31,094 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 17:31:31,748 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 17:34:05,658 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 17:34:05,658 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 17:34:05,659 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 17:34:05,659 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 17:34:05,659 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 17:34:05,660 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 17:34:05,660 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 17:34:05,661 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 17:34:05,661 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 17:34:05,662 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 17:34:05,663 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 17:34:05,663 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 17:34:05,664 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 17:34:15,434 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 17:34:20,143 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 17:34:20,801 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 17:44:15,993 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 17:44:15,994 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 17:44:15,995 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 17:44:15,995 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 17:44:15,996 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 17:44:15,996 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 17:44:15,997 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 17:44:15,998 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 17:44:15,998 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 17:44:15,999 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 17:44:16,000 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 17:44:16,000 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 17:44:16,001 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 17:44:26,347 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 17:44:31,690 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 17:44:32,381 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 18:05:09,597 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 18:05:09,598 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 18:05:09,599 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 18:05:09,599 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 18:05:09,600 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 18:05:09,600 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 18:05:09,601 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 18:05:09,602 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 18:05:09,602 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 18:05:09,603 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 18:05:09,603 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 18:05:09,604 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 18:05:09,604 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 18:05:19,336 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 18:05:24,411 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 18:05:25,371 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 18:21:26,233 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 18:21:26,233 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 18:21:26,234 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 18:21:26,234 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 18:21:26,235 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 18:21:26,236 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 18:21:26,237 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 18:21:26,238 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 18:21:26,238 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 18:21:26,239 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 18:21:26,240 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 18:21:26,241 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 18:21:26,241 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 18:21:38,084 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 18:21:43,265 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 18:21:44,096 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 18:23:20,593 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 18:23:20,593 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 18:23:20,594 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 18:23:20,594 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 18:23:20,595 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 18:23:20,596 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 18:23:20,596 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 18:23:20,597 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 18:23:20,597 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 18:23:20,598 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 18:23:20,599 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 18:23:20,599 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 18:23:20,599 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 18:23:30,432 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 18:23:35,515 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 18:23:36,136 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 19:14:24,966 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 19:14:24,968 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 19:14:24,968 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 19:14:24,969 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 19:14:24,969 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 19:14:24,970 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 19:14:24,971 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 19:14:24,971 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 19:14:24,972 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 19:14:24,973 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 19:14:24,973 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 19:14:24,974 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 19:14:24,974 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 19:14:35,198 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 19:14:41,893 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 19:14:42,504 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 19:16:40,027 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 19:16:40,028 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 19:16:40,028 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 19:16:40,028 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 19:16:40,028 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 19:16:40,029 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 19:16:40,030 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 19:16:40,031 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 19:16:40,032 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 19:16:40,032 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 19:16:40,033 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 19:16:40,033 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 19:16:40,034 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 19:16:49,287 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 19:16:54,521 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 19:16:55,124 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 19:18:35,836 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 19:18:35,836 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 19:18:35,836 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 19:18:35,836 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 19:18:35,836 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 19:18:35,837 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 19:18:35,837 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 19:18:35,837 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 19:18:35,837 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 19:18:35,838 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 19:18:35,838 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 19:18:35,839 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 19:18:35,839 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 19:18:47,714 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 19:18:52,963 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 19:18:53,571 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 19:22:50,519 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 19:22:50,521 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 19:22:50,521 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 19:22:50,522 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 19:22:50,522 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 19:22:50,523 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 19:22:50,524 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 19:22:50,524 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 19:22:50,525 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 19:22:50,526 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 19:22:50,526 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 19:22:50,527 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 19:22:50,527 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 19:23:00,578 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 19:23:06,201 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 19:23:06,849 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 19:26:51,958 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 19:26:51,959 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 19:26:51,960 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 19:26:51,960 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 19:26:51,961 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 19:26:51,962 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 19:26:51,963 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 19:26:51,963 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 19:26:51,965 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 19:26:51,965 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 19:26:51,966 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 19:26:51,966 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 19:26:51,967 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 19:27:09,202 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 19:27:17,835 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 19:27:18,447 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 19:29:23,796 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 19:29:23,797 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 19:29:23,797 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 19:29:23,798 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 19:29:23,798 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 19:29:23,799 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 19:29:23,800 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 19:29:23,801 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 19:29:23,801 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 19:29:23,802 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 19:29:23,803 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 19:29:23,803 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 19:29:23,804 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 19:29:24,927 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-09 19:29:24,927 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-09 19:29:24,928 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-09 19:29:24,928 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-09 19:29:24,929 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-09 19:29:24,929 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-09 19:29:24,930 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-09 19:29:24,931 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-09 19:29:24,931 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-09 19:29:24,932 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-09 19:29:24,932 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-09 19:29:24,933 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-09 19:29:24,933 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-09 19:29:43,409 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 19:29:43,655 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-09 19:29:52,703 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 19:29:53,111 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-09 19:29:53,331 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-09 19:29:53,727 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-10 07:54:02,547 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-10 07:54:02,549 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-10 07:54:02,550 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-10 07:54:02,550 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-10 07:54:02,551 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-10 07:54:02,552 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-10 07:54:02,552 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-10 07:54:02,553 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-10 07:54:02,553 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-10 07:54:02,554 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-10 07:54:02,555 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-10 07:54:02,555 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-10 07:54:02,556 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-10 07:55:01,645 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-10 07:55:09,933 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-10 07:55:10,920 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-10 08:34:14,192 - dynohome.main - INFO - __init__:35 - DynaHome logging system initialized
+2025-09-10 08:34:14,193 - dynohome.main - INFO - initialize_core_systems:52 - === DynoHome Project Starting ===
+2025-09-10 08:34:14,194 - dynohome.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-10 08:34:14,194 - dynohome.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-10 08:34:14,195 - dynohome.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-10 08:34:14,195 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-10 08:34:14,196 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-10 08:34:14,197 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-10 08:34:14,198 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-10 08:34:14,199 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-10 08:34:14,200 - dynohome.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-10 08:34:14,200 - dynohome.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-10 08:34:14,201 - dynohome.main - INFO - import_pipeline_modules:90 - Importing DynoHome pipeline modules...
+2025-09-10 08:34:25,424 - dynohome.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-10 08:34:33,151 - dynohome.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-10 08:34:35,033 - dynohome.main - INFO - run_web_mode:331 - Starting DynoHome web application...
+2025-09-10 10:46:49,876 - dynaiot.main - INFO - __init__:35 - DynaIoT logging system initialized
+2025-09-10 10:46:49,877 - dynaiot.main - INFO - initialize_core_systems:52 - === dynaiot Project Starting ===
+2025-09-10 10:46:49,878 - dynaiot.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-10 10:46:49,878 - dynaiot.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-10 10:46:49,879 - dynaiot.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-10 10:46:49,879 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-10 10:46:49,880 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-10 10:46:49,881 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-10 10:46:49,881 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-10 10:46:49,882 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-10 10:46:49,882 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-10 10:46:49,883 - dynaiot.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-10 10:46:49,883 - dynaiot.main - INFO - import_pipeline_modules:90 - Importing dynaiot pipeline modules...
+2025-09-10 10:47:48,741 - dynaiot.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-10 10:47:57,234 - dynaiot.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-10 10:47:58,483 - dynaiot.main - INFO - run_web_mode:331 - Starting dynaiot web application...
+2025-09-10 16:44:47,578 - dynaiot.main - INFO - __init__:35 - DynaIoT logging system initialized
+2025-09-10 16:56:54,237 - dynaiot.main - INFO - __init__:35 - DynaIoT logging system initialized
+2025-09-10 16:56:54,238 - dynaiot.main - INFO - initialize_core_systems:52 - === dynaiot Project Starting ===
+2025-09-10 16:56:54,238 - dynaiot.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-10 16:56:54,239 - dynaiot.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-10 16:56:54,239 - dynaiot.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-10 16:56:54,240 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-10 16:56:54,241 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-10 16:56:54,241 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-10 16:56:54,242 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-10 16:56:54,243 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-10 16:56:54,244 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-10 16:56:54,244 - dynaiot.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-10 16:56:54,245 - dynaiot.main - INFO - import_pipeline_modules:90 - Importing dynaiot pipeline modules...
+2025-09-10 16:57:06,542 - dynaiot.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-10 16:57:12,486 - dynaiot.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-10 16:57:13,189 - dynaiot.main - INFO - run_web_mode:331 - Starting dynaiot web application...
+2025-09-10 18:30:02,281 - dynaiot.main - INFO - __init__:35 - DynaIoT logging system initialized
+2025-09-10 18:30:02,282 - dynaiot.main - INFO - initialize_core_systems:52 - === dynaiot Project Starting ===
+2025-09-10 18:30:02,283 - dynaiot.main - INFO - initialize_core_systems:53 - Project root: C:\Users\pc\DynaHome
+2025-09-10 18:30:02,283 - dynaiot.main - INFO - initialize_core_systems:54 - Environment: development
+2025-09-10 18:30:02,283 - dynaiot.main - INFO - initialize_core_systems:55 - Core systems initialized successfully
+2025-09-10 18:30:02,284 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data
+2025-09-10 18:30:02,286 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\processed
+2025-09-10 18:30:02,286 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\reports
+2025-09-10 18:30:02,287 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\logs
+2025-09-10 18:30:02,288 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\data\backups
+2025-09-10 18:30:02,289 - dynaiot.main - DEBUG - ensure_directories:79 - Ensured directory exists: C:\Users\pc\DynaHome\config
+2025-09-10 18:30:02,289 - dynaiot.main - INFO - ensure_directories:81 - All required directories verified/created
+2025-09-10 18:30:02,290 - dynaiot.main - INFO - import_pipeline_modules:90 - Importing dynaiot pipeline modules...
+2025-09-10 18:30:26,237 - dynaiot.main - INFO - initialize_pipeline_components:122 - Initializing AI pipeline components...
+2025-09-10 18:30:36,427 - dynaiot.main - INFO - initialize_pipeline_components:159 - Running pipeline health check...
+2025-09-10 18:30:37,164 - dynaiot.main - INFO - run_web_mode:331 - Starting dynaiot web application...

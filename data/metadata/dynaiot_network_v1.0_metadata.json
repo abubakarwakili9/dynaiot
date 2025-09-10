@@ -1,0 +1,8 @@
+{
+  "dataset_name": "DynaIoT Network Traffic Dataset",
+  "version": "1.0",
+  "samples_total": 3000,
+  "samples_normal": 2441,
+  "samples_attack": 559,
+  "description": "Network traffic analysis dataset for IoT security research"
+}

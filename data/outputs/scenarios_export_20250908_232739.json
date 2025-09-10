@@ -1,0 +1,432 @@
+[
+  {
+    "scenario_id": "scenario_1_1757366837",
+    "cve_id": "CVE-2025-58178",
+    "attack_name": "Attack on smart_hub",
+    "target_devices": [
+      "smart_hub"
+    ],
+    "attack_vector": "network_exploit",
+    "complexity": "simple",
+    "impact_level": "high",
+    "timeline": [
+      {
+        "step": 1,
+        "action": "Initial reconnaissance and scanning",
+        "time": "0-5 minutes"
+      },
+      {
+        "step": 2,
+        "action": "Vulnerability exploitation attempt",
+        "time": "5-15 minutes"
+      },
+      {
+        "step": 3,
+        "action": "System compromise and payload execution",
+        "time": "15-30 minutes"
+      },
+      {
+        "step": 4,
+        "action": "Privilege escalation and persistence",
+        "time": "30-45 minutes"
+      },
+      {
+        "step": 5,
+        "action": "Data exfiltration or system disruption",
+        "time": "45-60 minutes"
+      }
+    ],
+    "quality_score": 0.95,
+    "description": "SonarQube Server and Cloud is a static analysis solution for continuous code quality and security inspection. In versions 4 to 5.3.0, a command injection vulnerability was discovered in the SonarQube ",
+    "created_at": "2025-09-08T23:27:17.602668",
+    "threat_source": "NVD",
+    "cvss_score": 7.8
+  },
+  {
+    "scenario_id": "scenario_2_1757366837",
+    "cve_id": "CVE-2025-41690",
+    "attack_name": "Attack on smart_hub",
+    "target_devices": [
+      "smart_hub"
+    ],
+    "attack_vector": "network_exploit",
+    "complexity": "simple",
+    "impact_level": "high",
+    "timeline": [
+      {
+        "step": 1,
+        "action": "Initial reconnaissance and scanning",
+        "time": "0-5 minutes"
+      },
+      {
+        "step": 2,
+        "action": "Vulnerability exploitation attempt",
+        "time": "5-15 minutes"
+      },
+      {
+        "step": 3,
+        "action": "System compromise and payload execution",
+        "time": "15-30 minutes"
+      },
+      {
+        "step": 4,
+        "action": "Privilege escalation and persistence",
+        "time": "30-45 minutes"
+      },
+      {
+        "step": 5,
+        "action": "Data exfiltration or system disruption",
+        "time": "45-60 minutes"
+      }
+    ],
+    "quality_score": 0.81,
+    "description": "A low-privileged attacker in bluetooth range may be able to access the password of a higher-privilege user (Maintenance) by viewing the device\u2019s event log. This vulnerability could allow the Operator ",
+    "created_at": "2025-09-08T23:27:17.602701",
+    "threat_source": "NVD",
+    "cvss_score": 7.4
+  },
+  {
+    "scenario_id": "scenario_3_1757366837",
+    "cve_id": "CVE-2025-52543",
+    "attack_name": "Attack on smart_hub",
+    "target_devices": [
+      "smart_hub"
+    ],
+    "attack_vector": "network_exploit",
+    "complexity": "simple",
+    "impact_level": "medium",
+    "timeline": [
+      {
+        "step": 1,
+        "action": "Initial reconnaissance and scanning",
+        "time": "0-5 minutes"
+      },
+      {
+        "step": 2,
+        "action": "Vulnerability exploitation attempt",
+        "time": "5-15 minutes"
+      },
+      {
+        "step": 3,
+        "action": "System compromise and payload execution",
+        "time": "15-30 minutes"
+      },
+      {
+        "step": 4,
+        "action": "Privilege escalation and persistence",
+        "time": "30-45 minutes"
+      },
+      {
+        "step": 5,
+        "action": "Data exfiltration or system disruption",
+        "time": "45-60 minutes"
+      }
+    ],
+    "quality_score": 0.75,
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) application services (MGW and RCI) uses client side hashing for authentication. An attacker can authenticate by obtaining only the password hash",
+    "created_at": "2025-09-08T23:27:17.602754",
+    "threat_source": "NVD",
+    "cvss_score": "N/A"
+  },
+  {
+    "scenario_id": "scenario_4_1757366837",
+    "cve_id": "CVE-2025-52544",
+    "attack_name": "Attack on smart_hub",
+    "target_devices": [
+      "smart_hub"
+    ],
+    "attack_vector": "network_exploit",
+    "complexity": "simple",
+    "impact_level": "medium",
+    "timeline": [
+      {
+        "step": 1,
+        "action": "Initial reconnaissance and scanning",
+        "time": "0-5 minutes"
+      },
+      {
+        "step": 2,
+        "action": "Vulnerability exploitation attempt",
+        "time": "5-15 minutes"
+      },
+      {
+        "step": 3,
+        "action": "System compromise and payload execution",
+        "time": "15-30 minutes"
+      },
+      {
+        "step": 4,
+        "action": "Privilege escalation and persistence",
+        "time": "30-45 minutes"
+      },
+      {
+        "step": 5,
+        "action": "Data exfiltration or system disruption",
+        "time": "45-60 minutes"
+      }
+    ],
+    "quality_score": 0.93,
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) has a floor plan feature that allows for an unauthenticated attacker to upload floor plan files. By uploading a specially crafted floor plan fil",
+    "created_at": "2025-09-08T23:27:17.602772",
+    "threat_source": "NVD",
+    "cvss_score": "N/A"
+  },
+  {
+    "scenario_id": "scenario_5_1757366837",
+    "cve_id": "CVE-2025-52545",
+    "attack_name": "Attack on smart_hub",
+    "target_devices": [
+      "smart_hub"
+    ],
+    "attack_vector": "network_exploit",
+    "complexity": "simple",
+    "impact_level": "medium",
+    "timeline": [
+      {
+        "step": 1,
+        "action": "Initial reconnaissance and scanning",
+        "time": "0-5 minutes"
+      },
+      {
+        "step": 2,
+        "action": "Vulnerability exploitation attempt",
+        "time": "5-15 minutes"
+      },
+      {
+        "step": 3,
+        "action": "System compromise and payload execution",
+        "time": "15-30 minutes"
+      },
+      {
+        "step": 4,
+        "action": "Privilege escalation and persistence",
+        "time": "30-45 minutes"
+      },
+      {
+        "step": 5,
+        "action": "Data exfiltration or system disruption",
+        "time": "45-60 minutes"
+      }
+    ],
+    "quality_score": 0.85,
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) RCI service contains an API call to read users info, which returns all usernames and password hashes for the application services.",
+    "created_at": "2025-09-08T23:27:17.602788",
+    "threat_source": "NVD",
+    "cvss_score": "N/A"
+  },
+  {
+    "scenario_id": "scenario_6_1757366837",
+    "cve_id": "CVE-2025-52546",
+    "attack_name": "Attack on smart_hub",
+    "target_devices": [
+      "smart_hub"
+    ],
+    "attack_vector": "network_exploit",
+    "complexity": "simple",
+    "impact_level": "medium",
+    "timeline": [
+      {
+        "step": 1,
+        "action": "Initial reconnaissance and scanning",
+        "time": "0-5 minutes"
+      },
+      {
+        "step": 2,
+        "action": "Vulnerability exploitation attempt",
+        "time": "5-15 minutes"
+      },
+      {
+        "step": 3,
+        "action": "System compromise and payload execution",
+        "time": "15-30 minutes"
+      },
+      {
+        "step": 4,
+        "action": "Privilege escalation and persistence",
+        "time": "30-45 minutes"
+      },
+      {
+        "step": 5,
+        "action": "Data exfiltration or system disruption",
+        "time": "45-60 minutes"
+      }
+    ],
+    "quality_score": 0.78,
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) has a floor plan feature that allows for an unauthenticated attacker to upload floor plan files. By uploading a specially crafted floor plan fil",
+    "created_at": "2025-09-08T23:27:17.602804",
+    "threat_source": "NVD",
+    "cvss_score": "N/A"
+  },
+  {
+    "scenario_id": "scenario_7_1757366837",
+    "cve_id": "CVE-2025-52547",
+    "attack_name": "Attack on smart_hub",
+    "target_devices": [
+      "smart_hub"
+    ],
+    "attack_vector": "network_exploit",
+    "complexity": "simple",
+    "impact_level": "medium",
+    "timeline": [
+      {
+        "step": 1,
+        "action": "Initial reconnaissance and scanning",
+        "time": "0-5 minutes"
+      },
+      {
+        "step": 2,
+        "action": "Vulnerability exploitation attempt",
+        "time": "5-15 minutes"
+      },
+      {
+        "step": 3,
+        "action": "System compromise and payload execution",
+        "time": "15-30 minutes"
+      },
+      {
+        "step": 4,
+        "action": "Privilege escalation and persistence",
+        "time": "30-45 minutes"
+      },
+      {
+        "step": 5,
+        "action": "Data exfiltration or system disruption",
+        "time": "45-60 minutes"
+      }
+    ],
+    "quality_score": 0.87,
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) MGW contains an API call that lacks input validation. An attacker can use this command to continuously crash the application services.",
+    "created_at": "2025-09-08T23:27:17.602818",
+    "threat_source": "NVD",
+    "cvss_score": "N/A"
+  },
+  {
+    "scenario_id": "scenario_8_1757366837",
+    "cve_id": "CVE-2025-52548",
+    "attack_name": "Attack on smart_hub",
+    "target_devices": [
+      "smart_hub"
+    ],
+    "attack_vector": "network_exploit",
+    "complexity": "simple",
+    "impact_level": "medium",
+    "timeline": [
+      {
+        "step": 1,
+        "action": "Initial reconnaissance and scanning",
+        "time": "0-5 minutes"
+      },
+      {
+        "step": 2,
+        "action": "Vulnerability exploitation attempt",
+        "time": "5-15 minutes"
+      },
+      {
+        "step": 3,
+        "action": "System compromise and payload execution",
+        "time": "15-30 minutes"
+      },
+      {
+        "step": 4,
+        "action": "Privilege escalation and persistence",
+        "time": "30-45 minutes"
+      },
+      {
+        "step": 5,
+        "action": "Data exfiltration or system disruption",
+        "time": "45-60 minutes"
+      }
+    ],
+    "quality_score": 0.92,
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) contains a hidden API call in the application services that enables SSH and Shellinabox, which exist but are disabled by default. An attacker wi",
+    "created_at": "2025-09-08T23:27:17.602832",
+    "threat_source": "NVD",
+    "cvss_score": "N/A"
+  },
+  {
+    "scenario_id": "scenario_9_1757366837",
+    "cve_id": "CVE-2025-52549",
+    "attack_name": "Attack on smart_hub",
+    "target_devices": [
+      "smart_hub"
+    ],
+    "attack_vector": "network_exploit",
+    "complexity": "simple",
+    "impact_level": "medium",
+    "timeline": [
+      {
+        "step": 1,
+        "action": "Initial reconnaissance and scanning",
+        "time": "0-5 minutes"
+      },
+      {
+        "step": 2,
+        "action": "Vulnerability exploitation attempt",
+        "time": "5-15 minutes"
+      },
+      {
+        "step": 3,
+        "action": "System compromise and payload execution",
+        "time": "15-30 minutes"
+      },
+      {
+        "step": 4,
+        "action": "Privilege escalation and persistence",
+        "time": "30-45 minutes"
+      },
+      {
+        "step": 5,
+        "action": "Data exfiltration or system disruption",
+        "time": "45-60 minutes"
+      }
+    ],
+    "quality_score": 0.91,
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) generates the root linux password on each boot. An attacker can generate the root linux password for a vulnerable device based on known or easy ",
+    "created_at": "2025-09-08T23:27:17.602845",
+    "threat_source": "NVD",
+    "cvss_score": "N/A"
+  },
+  {
+    "scenario_id": "scenario_10_1757366837",
+    "cve_id": "CVE-2025-52550",
+    "attack_name": "Attack on smart_hub",
+    "target_devices": [
+      "smart_hub"
+    ],
+    "attack_vector": "network_exploit",
+    "complexity": "simple",
+    "impact_level": "medium",
+    "timeline": [
+      {
+        "step": 1,
+        "action": "Initial reconnaissance and scanning",
+        "time": "0-5 minutes"
+      },
+      {
+        "step": 2,
+        "action": "Vulnerability exploitation attempt",
+        "time": "5-15 minutes"
+      },
+      {
+        "step": 3,
+        "action": "System compromise and payload execution",
+        "time": "15-30 minutes"
+      },
+      {
+        "step": 4,
+        "action": "Privilege escalation and persistence",
+        "time": "30-45 minutes"
+      },
+      {
+        "step": 5,
+        "action": "Data exfiltration or system disruption",
+        "time": "45-60 minutes"
+      }
+    ],
+    "quality_score": 0.77,
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) firmware upgrade packages are unsigned. An attacker can forge malicious firmware upgrade packages. An attacker with admin access to the applicat",
+    "created_at": "2025-09-08T23:27:17.602859",
+    "threat_source": "NVD",
+    "cvss_score": "N/A"
+  }
+]

@@ -1,0 +1,2299 @@
+{
+  "metadata": {
+    "timestamp": "20250908_212043",
+    "data_hash": "fe917f97dfe2431233ba47f26c10d3e4",
+    "record_count": 20,
+    "total_results": 7242,
+    "collector_version": "1.0.0"
+  },
+  "data": {
+    "resultsPerPage": 20,
+    "startIndex": 0,
+    "totalResults": 7242,
+    "format": "NVD_CVE",
+    "version": "2.0",
+    "timestamp": "2025-09-08T19:20:43.577",
+    "vulnerabilities": [
+      {
+        "cve": {
+          "id": "CVE-2025-2520",
+          "sourceIdentifier": "psirt@honeywell.com",
+          "published": "2025-07-10T20:15:24.127",
+          "lastModified": "2025-07-15T13:14:49.980",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "The Honeywell Experion PKS contains an Uninitialized Variable in the common Epic Platform Analyzer (EPA) communications. An attacker could potentially exploit this vulnerability, leading to a Communication Channel Manipulation, which results in a dereferencing of an uninitialized pointer leading to a denial of service.\n\n\n\nHoneywell recommends updating to the most recent version of \n\nHoneywell Experion PKS: 520.2 TCU9 HF1and 530.1 TCU3 HF1. The affected Experion PKS products are \n\nC300 PCNT02, EHB, EHPM, ELMM, Classic ENIM, ETN, FIM4, FIM8, PGM, and RFIM.  The Experion PKS versions affected are from 520.1 through 520.2 TCU9 and from 530 through 530 TCU3."
+            },
+            {
+              "lang": "es",
+              "value": "Honeywell Experion PKS contiene una variable no inicializada en las comunicaciones comunes del Analizador de Plataforma Épica (EPA). Un atacante podría explotar esta vulnerabilidad, lo que provocaría una manipulación del canal de comunicación, lo que resultaría en la desreferenciación de un puntero no inicializado, lo que provocaría una denegación de servicio. Honeywell recomienda actualizar a la versión más reciente de Honeywell Experion PKS: 520.2 TCU9 HF1 y 530.1 TCU3 HF1. Los productos Experion PKS afectados son C300 PCNT02, EHB, EHPM, ELMM, ENIM Clásico, ETN, FIM4, FIM8, PGM y RFIM. Las versiones de Experion PKS afectadas son de la 520.1 a la 520.2 TCU9 y de la 530 a la 530 TCU3."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "psirt@honeywell.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                  "baseScore": 7.5,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "NONE",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 3.9,
+                "impactScore": 3.6
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "psirt@honeywell.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-457"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://process.honeywell.com/",
+              "source": "psirt@honeywell.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-34093",
+          "sourceIdentifier": "disclosure@vulncheck.com",
+          "published": "2025-07-10T20:15:24.790",
+          "lastModified": "2025-07-15T13:14:49.980",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "An authenticated command injection vulnerability exists in the Polycom HDX Series command shell interface accessible over Telnet. The lan traceroute command in the devcmds console accepts unsanitized input, allowing attackers to execute arbitrary system commands. By injecting shell metacharacters through the traceroute interface, an attacker can achieve remote code execution under the context of the root user. This flaw affects systems where Telnet access is enabled and either unauthenticated access is allowed or credentials are known."
+            },
+            {
+              "lang": "es",
+              "value": "Existe una vulnerabilidad de inyección de comandos autenticados en la interfaz de shell de comandos de la serie Polycom HDX, accesible a través de Telnet. El comando lan traceroute de la consola devcmds acepta entradas no autorizadas, lo que permite a los atacantes ejecutar comandos arbitrarios del sistema. Al inyectar metacaracteres de shell a través de la interfaz traceroute, un atacante puede ejecutar código remoto bajo el contexto del usuario root. Esta falla afecta a sistemas con acceso a Telnet habilitado y acceso no autenticado permitido o con credenciales conocidas."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "disclosure@vulncheck.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 7.5,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "PRESENT",
+                  "privilegesRequired": "HIGH",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "HIGH",
+                  "vulnIntegrityImpact": "HIGH",
+                  "vulnAvailabilityImpact": "HIGH",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-78"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/unix/misc/polycom_hdx_traceroute_exec.rb",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://staaldraad.github.io/2017/11/12/polycom-hdx-rce/",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://vulncheck.com/advisories/polycom-hdx-series-telnet-rce",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://web.archive.org/web/20200312205144/http://support.polycom.com/content/dam/polycom-support/global/documentation/securityadvisory-remotecodeexecutionon-hdx-v0.3-hotfix-release.pdf",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://www.exploit-db.com/exploits/24494",
+              "source": "disclosure@vulncheck.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-34095",
+          "sourceIdentifier": "disclosure@vulncheck.com",
+          "published": "2025-07-10T20:15:24.953",
+          "lastModified": "2025-07-15T13:14:49.980",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "An OS command injection vulnerability exists in Mako Server versions 2.5 and 2.6, specifically within the tutorial interface provided by the examples/save.lsp endpoint. An unauthenticated attacker can send a crafted PUT request containing arbitrary Lua os.execute() code, which is then persisted on disk and triggered via a subsequent GET request to examples/manage.lsp. This allows remote command execution on the underlying operating system, impacting both Windows and Unix-based deployments."
+            },
+            {
+              "lang": "es",
+              "value": "Existe una vulnerabilidad de inyección de comandos del sistema operativo en las versiones 2.5 y 2.6 de Mako Server, específicamente en la interfaz del tutorial proporcionada por el endpoint examples/save.lsp. Un atacante no autenticado puede enviar una solicitud PUT manipulada que contenga código Lua os.execute() arbitrario, que posteriormente se almacena en el disco y se activa mediante una solicitud GET posterior a examples/manage.lsp. Esto permite la ejecución remota de comandos en el sistema operativo subyacente, lo que afecta tanto a las implementaciones basadas en Windows como en Unix."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "disclosure@vulncheck.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 9.3,
+                  "baseSeverity": "CRITICAL",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "HIGH",
+                  "vulnIntegrityImpact": "HIGH",
+                  "vulnAvailabilityImpact": "HIGH",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-78"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/multi/http/makoserver_cmd_exec.rb",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://vulncheck/advisories/mako-server-rce",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://www.exploit-db.com/exploits/43132",
+              "source": "disclosure@vulncheck.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-34096",
+          "sourceIdentifier": "disclosure@vulncheck.com",
+          "published": "2025-07-10T20:15:25.110",
+          "lastModified": "2025-07-15T13:14:49.980",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "A stack-based buffer overflow vulnerability exists in Easy File Sharing HTTP Server version 7.2. The flaw is triggered when a crafted POST request is sent to the /sendemail.ghp endpoint containing an overly long Email parameter. The application fails to properly validate the length of this field, resulting in a memory corruption condition. An unauthenticated remote attacker can exploit this to execute arbitrary code with the privileges of the server process."
+            },
+            {
+              "lang": "es",
+              "value": "Existe una vulnerabilidad de desbordamiento de búfer en la pila en Easy File Sharing HTTP Server versión 7.2. La falla se activa cuando se envía una solicitud POST manipulada al endpoint /sendemail.ghp que contiene un parámetro de correo electrónico demasiado largo. La aplicación no valida correctamente la longitud de este campo, lo que provoca una corrupción de memoria. Un atacante remoto no autenticado puede aprovechar esto para ejecutar código arbitrario con los privilegios del proceso del servidor."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "disclosure@vulncheck.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 9.3,
+                  "baseSeverity": "CRITICAL",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "HIGH",
+                  "vulnIntegrityImpact": "HIGH",
+                  "vulnAvailabilityImpact": "HIGH",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-119"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/http/easyfilesharing_post.rb",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://vulncheck/advisories/easy-file-sharing-http-server-buffer-overflow",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://www.exploit-db.com/exploits/42186",
+              "source": "disclosure@vulncheck.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-34097",
+          "sourceIdentifier": "disclosure@vulncheck.com",
+          "published": "2025-07-10T20:15:25.260",
+          "lastModified": "2025-07-15T13:14:49.980",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "An unrestricted file upload vulnerability exists in ProcessMaker versions prior to 3.5.4 due to improper handling of uploaded plugin archives. An attacker with administrative privileges can upload a malicious .tar plugin file containing arbitrary PHP code. Upon installation, the plugin’s install() method is invoked, resulting in execution of attacker-supplied PHP code on the server with the privileges of the web server user. This vulnerability can be chained with CVE-2022-38577 — a privilege escalation flaw in the user profile page — to achieve full remote code execution from a low-privileged account."
+            },
+            {
+              "lang": "es",
+              "value": "Existe una vulnerabilidad de carga de archivos sin restricciones en versiones de ProcessMaker anteriores a la 3.5.4 debido a la gestión incorrecta de los archivos de complementos cargados. Un atacante con privilegios administrativos puede cargar un archivo .tar de complemento malicioso que contenga código PHP arbitrario. Tras la instalación, se invoca el método install() del complemento, lo que provoca la ejecución del código PHP proporcionado por el atacante en el servidor con los privilegios del usuario del servidor web. Esta vulnerabilidad puede vincularse con CVE-2022-38577 (una falla de escalada de privilegios en la página de perfil de usuario) para lograr la ejecución remota completa de código desde una cuenta con pocos privilegios."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "disclosure@vulncheck.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 8.6,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "HIGH",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "HIGH",
+                  "vulnIntegrityImpact": "HIGH",
+                  "vulnAvailabilityImpact": "HIGH",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-434"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://process-maker-authenticated-plugin-upload-rce",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/multi/http/processmaker_plugin_upload.rb",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://vulncheck.com/advisories/process-maker-authenticated-plugin-upload-rce",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://wiki.processmaker.net/3.0/Plugin_Development",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://www.exploit-db.com/exploits/44399",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://www.fortiguard.com/encyclopedia/ips/45757",
+              "source": "disclosure@vulncheck.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-34098",
+          "sourceIdentifier": "disclosure@vulncheck.com",
+          "published": "2025-07-10T20:15:25.413",
+          "lastModified": "2025-07-15T13:14:49.980",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "A path traversal vulnerability exists in Riverbed SteelHead VCX appliances (confirmed in VCX255U 9.6.0a) due to improper input validation in the log filtering functionality exposed via the management web interface. An authenticated attacker can exploit this flaw by submitting crafted filter expressions to the log_filter endpoint using the filterStr parameter. This input is processed by a backend parser that permits execution of file expansion syntax, allowing the attacker to retrieve arbitrary system files via the log viewing interface."
+            },
+            {
+              "lang": "es",
+              "value": "Existe una vulnerabilidad de path traversal en los dispositivos Riverbed SteelHead VCX (confirmada en VCX255U 9.6.0a) debido a una validación de entrada incorrecta en la funcionalidad de filtrado de registros, expuesta a través de la interfaz web de administración. Un atacante autenticado puede explotar esta vulnerabilidad enviando expresiones de filtro manipuladas al endpoint log_filter mediante el parámetro filterStr. Esta entrada es procesada por un analizador backend que permite la ejecución de la sintaxis de expansión de archivos, lo que permite al atacante recuperar archivos arbitrarios del sistema a través de la interfaz de visualización de registros."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "disclosure@vulncheck.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 7.1,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "LOW",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "HIGH",
+                  "vulnIntegrityImpact": "NONE",
+                  "vulnAvailabilityImpact": "NONE",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-200"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/auxiliary/scanner/http/riverbed_steelhead_vcx_file_read.rb",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://vulncheck.com/advisories/riverbed-steel-head-vcx-authenticated-arbitrary-file-read",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://www.exploit-db.com/exploits/42101",
+              "source": "disclosure@vulncheck.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-34099",
+          "sourceIdentifier": "disclosure@vulncheck.com",
+          "published": "2025-07-10T20:15:25.563",
+          "lastModified": "2025-08-07T14:15:41.387",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "An unauthenticated command injection vulnerability exists in VICIdial versions 2.9 RC1 through 2.13 RC1, within the vicidial_sales_viewer.php component when password encryption is enabled (a non-default configuration). The application improperly passes the HTTP Basic Authentication password directly to a call to exec() without adequate sanitation. This allows remote attackers to inject and execute arbitrary operating system commands as the web server user. NOTE: This vulnerability was mitigated in 2017."
+            },
+            {
+              "lang": "es",
+              "value": "Existe una vulnerabilidad de inyección de comandos no autenticados en las versiones 2.9 RC1 a 2.13 RC1 de VICIdial, dentro del componente vicidial_sales_viewer.php cuando el cifrado de contraseña está habilitado (una configuración no predeterminada). La aplicación pasa incorrectamente la contraseña de autenticación básica HTTP directamente a una llamada a exec() sin la debida autorización. Esto permite a atacantes remotos inyectar y ejecutar comandos arbitrarios del sistema operativo como si fueran el usuario del servidor web."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "disclosure@vulncheck.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 9.3,
+                  "baseSeverity": "CRITICAL",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "HIGH",
+                  "vulnIntegrityImpact": "HIGH",
+                  "vulnAvailabilityImpact": "HIGH",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-20"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-78"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/unix/webapp/vicidial_user_authorization_unauth_cmd_exec.rb",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://vulncheck.com/advisories/vicidial-unauth-command-injection",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://www.exploit-db.com/exploits/42370",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://www.vicidial.org/VICIDIALmantis/view.php?id=1016",
+              "source": "af854a3a-2127-422b-91ae-364da2661108"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-34100",
+          "sourceIdentifier": "disclosure@vulncheck.com",
+          "published": "2025-07-10T20:15:25.710",
+          "lastModified": "2025-07-15T13:14:49.980",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [
+            {
+              "sourceIdentifier": "disclosure@vulncheck.com",
+              "tags": [
+                "unsupported-when-assigned"
+              ]
+            }
+          ],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "An unrestricted file upload vulnerability exists in BuilderEngine 3.5.0 via the integration of the elFinder 2.0 file manager and its use of the jQuery File Upload plugin. The plugin fails to properly validate or restrict file types or locations during upload operations, allowing an attacker to upload a malicious .php file and subsequently execute arbitrary PHP code on the server under the context of the web server process. While the root vulnerability lies within the jQuery File Upload component, BuilderEngine’s improper integration and lack of access controls expose this functionality to unauthenticated users, resulting in full remote code execution."
+            },
+            {
+              "lang": "es",
+              "value": "Existe una vulnerabilidad de carga de archivos sin restricciones en BuilderEngine 3.5.0 debido a la integración del gestor de archivos elFinder 2.0 y su uso del complemento jQuery File Upload. El complemento no valida ni restringe correctamente los tipos o ubicaciones de los archivos durante las operaciones de carga, lo que permite a un atacante cargar un archivo .php malicioso y, posteriormente, ejecutar código PHP arbitrario en el servidor, en el contexto del proceso del servidor web. Si bien la vulnerabilidad principal reside en el componente jQuery File Upload, la integración incorrecta de BuilderEngine y la falta de controles de acceso exponen esta funcionalidad a usuarios no autenticados, lo que resulta en la ejecución remota completa de código."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "disclosure@vulncheck.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 9.3,
+                  "baseSeverity": "CRITICAL",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "HIGH",
+                  "vulnIntegrityImpact": "HIGH",
+                  "vulnAvailabilityImpact": "HIGH",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-20"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-306"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-434"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/multi/http/builderengine_upload_exec.rb",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://support.alertlogic.com/hc/en-us/articles/115004703183-BuilderEngine-Content-Management-System-CMS-elFinder-2-0-Arbitrary-File-Upload",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://vulncheck.com/advisories/builder-engine-unauthenticated-arbitrary-file-upload",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://www.exploit-db.com/exploits/40390",
+              "source": "disclosure@vulncheck.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-34101",
+          "sourceIdentifier": "disclosure@vulncheck.com",
+          "published": "2025-07-10T20:15:25.877",
+          "lastModified": "2025-07-15T13:14:49.980",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "An unauthenticated command injection vulnerability exists in Serviio Media Server versions 1.4 through 1.8 on Windows, in the /rest/action API endpoint exposed by the console component (default port 23423). The checkStreamUrl method accepts a VIDEO parameter that is passed unsanitized to a call to cmd.exe, enabling arbitrary command execution under the privileges of the web server. No authentication is required to exploit this issue, as the REST API is exposed by default and lacks access controls."
+            },
+            {
+              "lang": "es",
+              "value": "Existe una vulnerabilidad de inyección de comandos no autenticados en Serviio Media Server, versiones 1.4 a 1.8, en Windows, en el endpoint de la API /rest/action expuesto por el componente de consola (puerto predeterminado 23423). El método checkStreamUrl acepta un parámetro VIDEO que se pasa sin depurar a una llamada a cmd.exe, lo que permite la ejecución arbitraria de comandos con los privilegios del servidor web. No se requiere autenticación para explotar este problema, ya que la API REST está expuesta por defecto y carece de controles de acceso."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "disclosure@vulncheck.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 9.3,
+                  "baseSeverity": "CRITICAL",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "HIGH",
+                  "vulnIntegrityImpact": "HIGH",
+                  "vulnAvailabilityImpact": "HIGH",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-20"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-78"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-306"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://fortiguard.fortinet.com/encyclopedia/ips/44042",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://packetstorm.news/files/id/142387",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/http/serviio_checkstreamurl_cmd_exec.rb",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://vulncheck.com/advisories/serviio-media-server-unauthenticated-command-injection",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://www.exploit-db.com/exploits/42023",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://www.zeroscience.mk/en/vulnerabilities/ZSL-2017-5408.php",
+              "source": "disclosure@vulncheck.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-34102",
+          "sourceIdentifier": "disclosure@vulncheck.com",
+          "published": "2025-07-10T20:15:26.030",
+          "lastModified": "2025-07-15T13:14:49.980",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [
+            {
+              "sourceIdentifier": "disclosure@vulncheck.com",
+              "tags": [
+                "unsupported-when-assigned"
+              ]
+            }
+          ],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "A remote code execution vulnerability exists in CryptoLog (PHP version, discontinued since 2009) due to a chained exploitation of SQL injection and command injection vulnerabilities. An unauthenticated attacker can gain shell access as the web server user by first exploiting a SQL injection flaw in login.php to bypass authentication, followed by command injection in logshares_ajax.php to execute arbitrary operating system commands.\n\n\nThe login bypass is achieved by submitting crafted SQL via the user POST parameter. Once authenticated, the attacker can abuse the lsid POST parameter in the logshares_ajax.php endpoint to inject and execute a command using $(...) syntax, resulting in code execution under the web context.\n\n\nThis exploitation path does not exist in the ASP.NET version of CryptoLog released since 2009."
+            },
+            {
+              "lang": "es",
+              "value": "Existe una vulnerabilidad de ejecución remota de código en CryptoLog (versión PHP, descontinuada desde 2009) debido a la explotación encadenada de vulnerabilidades de inyección SQL e inyección de comandos. Un atacante no autenticado puede obtener acceso al shell como usuario del servidor web explotando primero una falla de inyección SQL en login.php para eludir la autenticación, y luego inyectando comandos en logshares_ajax.php para ejecutar comandos arbitrarios del sistema operativo. La omisión del inicio de sesión se logra enviando SQL manipulado mediante el parámetro POST del usuario. Una vez autenticado, el atacante puede abusar del parámetro POST lsid en el endpoint logshares_ajax.php para inyectar y ejecutar un comando con la sintaxis $(...), lo que resulta en la ejecución de código en el contexto web. Esta forma de explotación no existe en la versión ASP.NET de CryptoLog publicada desde 2009."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "disclosure@vulncheck.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 9.3,
+                  "baseSeverity": "CRITICAL",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "HIGH",
+                  "vulnIntegrityImpact": "HIGH",
+                  "vulnAvailabilityImpact": "HIGH",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-20"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-78"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-89"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-306"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://pentest.blog/advisory-cryptolog-unauthenticated-remote-code-execution/",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/linux/http/crypttech_cryptolog_login_exec.rb",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://vulncheck/advisories/cryptolog-unauthenticated-rce",
+              "source": "disclosure@vulncheck.com"
+            },
+            {
+              "url": "https://www.exploit-db.com/exploits/41980",
+              "source": "disclosure@vulncheck.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-45662",
+          "sourceIdentifier": "cve@mitre.org",
+          "published": "2025-07-10T20:15:26.183",
+          "lastModified": "2025-07-15T13:14:49.980",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "A cross-site scripting (XSS) vulnerability in the component /master/login.php of mpgram-web commit 94baadb allows attackers to execute arbitrary Javascript in the context of a user's browser via a crafted payload."
+            },
+            {
+              "lang": "es",
+              "value": "Una vulnerabilidad de cross-site scripting (XSS) en el componente /master/login.php del commit 94baadb de mpgram-web permite a los atacantes ejecutar Javascript arbitrario en el contexto del navegador de un usuario a través de un payload manipulado."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+                  "baseScore": 6.1,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "REQUIRED",
+                  "scope": "CHANGED",
+                  "confidentialityImpact": "LOW",
+                  "integrityImpact": "LOW",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 2.8,
+                "impactScore": 2.7
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-79"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/J4cky1028/vulnerability-research/tree/main/CVE-2025-45662",
+              "source": "cve@mitre.org"
+            },
+            {
+              "url": "https://github.com/shinovon/mpgram-web",
+              "source": "cve@mitre.org"
+            },
+            {
+              "url": "https://mp.nnchan.ru/login.php",
+              "source": "cve@mitre.org"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-53506",
+          "sourceIdentifier": "security@apache.org",
+          "published": "2025-07-10T20:15:26.970",
+          "lastModified": "2025-08-08T13:15:29.780",
+          "vulnStatus": "Modified",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Uncontrolled Resource Consumption vulnerability in Apache Tomcat if an HTTP/2 client did not acknowledge the initial settings frame that reduces the maximum permitted concurrent streams.\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.8, from 10.1.0-M1 through 10.1.42, from 9.0.0.M1 through 9.0.106.\nThe following versions were EOL at the time the CVE was created but are \nknown to be affected: 8.5.0 through 8.5.100.\n\n\nUsers are recommended to upgrade to version 11.0.9, 10.1.43 or 9.0.107, which fix the issue."
+            },
+            {
+              "lang": "es",
+              "value": "Vulnerabilidad de consumo incontrolado de recursos en Apache Tomcat si un cliente HTTP/2 no reconoce el marco de configuración inicial que reduce el máximo de transmisiones simultáneas permitidas. Este problema afecta a Apache Tomcat: de 11.0.0-M1 a 11.0.8, de 10.1.0-M1 a 10.1.42, y de 9.0.0.M1 a 9.0.106. Se recomienda actualizar a las versiones 11.0.9, 10.1.43 o 9.0.107, que solucionan el problema."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                  "baseScore": 7.5,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "NONE",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 3.9,
+                "impactScore": 3.6
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "security@apache.org",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-400"
+                }
+              ]
+            }
+          ],
+          "configurations": [
+            {
+              "nodes": [
+                {
+                  "operator": "OR",
+                  "negate": false,
+                  "cpeMatch": [
+                    {
+                      "vulnerable": true,
+                      "criteria": "cpe:2.3:a:apache:tomcat:*:*:*:*:*:*:*:*",
+                      "versionStartIncluding": "9.0.0",
+                      "versionEndIncluding": "9.0.106",
+                      "matchCriteriaId": "5D1D5DA0-D03A-4A7A-B0F8-78FBC3229322"
+                    },
+                    {
+                      "vulnerable": true,
+                      "criteria": "cpe:2.3:a:apache:tomcat:*:*:*:*:*:*:*:*",
+                      "versionStartIncluding": "10.1.0",
+                      "versionEndIncluding": "10.1.42",
+                      "matchCriteriaId": "641541D9-6F81-4357-B535-D83D25217A14"
+                    },
+                    {
+                      "vulnerable": true,
+                      "criteria": "cpe:2.3:a:apache:tomcat:*:*:*:*:*:*:*:*",
+                      "versionStartIncluding": "11.0.0",
+                      "versionEndIncluding": "11.0.8",
+                      "matchCriteriaId": "C16A32B5-DB24-48E2-BABE-6F60360786DF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://lists.apache.org/thread/p09775q0rd185m6zz98krg0fp45j8kr0",
+              "source": "security@apache.org",
+              "tags": [
+                "Issue Tracking",
+                "Mailing List",
+                "Vendor Advisory"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-53628",
+          "sourceIdentifier": "security-advisories@github.com",
+          "published": "2025-07-10T20:15:27.220",
+          "lastModified": "2025-08-06T18:08:15.360",
+          "vulnStatus": "Analyzed",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "cpp-httplib is a C++11 single-file header-only cross platform HTTP/HTTPS library. Prior to 0.20.1, cpp-httplib does not have a limit for a unique line, permitting an attacker to explore this to allocate memory arbitrarily. This vulnerability is fixed in 0.20.1. NOTE: This vulnerability is related to CVE-2025-53629."
+            },
+            {
+              "lang": "es",
+              "value": "cpp-httplib es una librería HTTP/HTTPS multiplataforma de C++11 con un solo archivo de encabezado. En versiones anteriores a la 0.20.1, cpp-httplib no tenía límite de línea única, lo que permitía a un atacante aprovecharlo para asignar memoria arbitrariamente. Esta vulnerabilidad se corrigió en la 0.20.1. NOTA: Esta vulnerabilidad está relacionada con CVE-2025-53629."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "security-advisories@github.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 6.3,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "PRESENT",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "LOW",
+                  "vulnIntegrityImpact": "LOW",
+                  "vulnAvailabilityImpact": "LOW",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ],
+            "cvssMetricV31": [
+              {
+                "source": "nvd@nist.gov",
+                "type": "Primary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+                  "baseScore": 8.8,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "REQUIRED",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "HIGH",
+                  "integrityImpact": "HIGH",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 2.8,
+                "impactScore": 5.9
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "security-advisories@github.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-770"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-835"
+                }
+              ]
+            },
+            {
+              "source": "nvd@nist.gov",
+              "type": "Primary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-444"
+                }
+              ]
+            }
+          ],
+          "configurations": [
+            {
+              "nodes": [
+                {
+                  "operator": "OR",
+                  "negate": false,
+                  "cpeMatch": [
+                    {
+                      "vulnerable": true,
+                      "criteria": "cpe:2.3:a:yhirose:cpp-httplib:*:*:*:*:*:*:*:*",
+                      "versionEndExcluding": "0.20.1",
+                      "matchCriteriaId": "85F98B6A-C1FB-4E4C-8C44-BD7ACB9C7073"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/yhirose/cpp-httplib/commit/7b752106ac42bd5b907793950d9125a0972c8e8e",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Patch"
+              ]
+            },
+            {
+              "url": "https://github.com/yhirose/cpp-httplib/security/advisories/GHSA-j6p8-779x-p5pw",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Vendor Advisory",
+                "Exploit"
+              ]
+            },
+            {
+              "url": "https://github.com/yhirose/cpp-httplib/security/advisories/GHSA-qjmq-h3cc-qv6w",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Not Applicable"
+              ]
+            },
+            {
+              "url": "https://github.com/yhirose/cpp-httplib/security/advisories/GHSA-j6p8-779x-p5pw",
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "tags": [
+                "Vendor Advisory",
+                "Exploit"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-53629",
+          "sourceIdentifier": "security-advisories@github.com",
+          "published": "2025-07-10T20:15:27.370",
+          "lastModified": "2025-08-06T18:09:49.790",
+          "vulnStatus": "Analyzed",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "cpp-httplib is a C++11 single-file header-only cross platform HTTP/HTTPS library. Prior to 0.23.0, incoming requests using Transfer-Encoding: chunked in the header can allocate memory arbitrarily in the server, potentially leading to its exhaustion. This vulnerability is fixed in 0.23.0. NOTE: This vulnerability is related to CVE-2025-53628."
+            },
+            {
+              "lang": "es",
+              "value": "cpp-httplib es una librería HTTP/HTTPS multiplataforma de un solo archivo de encabezado para C++11. Antes de la versión 0.23.0, las solicitudes entrantes que usaban Transfer-Encoding: fragmentadas en el encabezado podían asignar memoria arbitrariamente en el servidor, lo que podría provocar su agotamiento. Esta vulnerabilidad se corrigió en la versión 0.23.0. NOTA: Esta vulnerabilidad está relacionada con CVE-2025-53628."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "security-advisories@github.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                  "baseScore": 7.5,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "NONE",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 3.9,
+                "impactScore": 3.6
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "security-advisories@github.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-770"
+                }
+              ]
+            }
+          ],
+          "configurations": [
+            {
+              "nodes": [
+                {
+                  "operator": "OR",
+                  "negate": false,
+                  "cpeMatch": [
+                    {
+                      "vulnerable": true,
+                      "criteria": "cpe:2.3:a:yhirose:cpp-httplib:*:*:*:*:*:*:*:*",
+                      "versionEndExcluding": "0.23.0",
+                      "matchCriteriaId": "31F7D084-B63B-47CE-B4C6-D358ED013A4D"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/yhirose/cpp-httplib/commit/17ba303889b8d4d719be3879a70639ab653efb99",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Patch"
+              ]
+            },
+            {
+              "url": "https://github.com/yhirose/cpp-httplib/security/advisories/GHSA-j6p8-779x-p5pw",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Not Applicable"
+              ]
+            },
+            {
+              "url": "https://github.com/yhirose/cpp-httplib/security/advisories/GHSA-qjmq-h3cc-qv6w",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Exploit",
+                "Vendor Advisory"
+              ]
+            },
+            {
+              "url": "https://github.com/yhirose/cpp-httplib/security/advisories/GHSA-qjmq-h3cc-qv6w",
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "tags": [
+                "Exploit",
+                "Vendor Advisory"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-53630",
+          "sourceIdentifier": "security-advisories@github.com",
+          "published": "2025-07-10T20:15:27.523",
+          "lastModified": "2025-07-15T13:14:49.980",
+          "vulnStatus": "Awaiting Analysis",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "llama.cpp is an inference of several LLM models in C/C++. Integer Overflow in the gguf_init_from_file_impl function in ggml/src/gguf.cpp can lead to Heap Out-of-Bounds Read/Write. This vulnerability is fixed in commit 26a48ad699d50b6268900062661bd22f3e792579."
+            },
+            {
+              "lang": "es",
+              "value": "llama.cpp es una inferencia de varios modelos LLM en C/C++. Un desbordamiento de enteros en la función gguf_init_from_file_impl de ggml/src/gguf.cpp puede provocar lecturas/escrituras fuera de los límites en el montón. Esta vulnerabilidad se corrigió en el commit 26a48ad699d50b6268900062661bd22f3e792579."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "security-advisories@github.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 8.9,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "HIGH",
+                  "vulnIntegrityImpact": "HIGH",
+                  "vulnAvailabilityImpact": "HIGH",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "PROOF_OF_CONCEPT",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "security-advisories@github.com",
+              "type": "Primary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-122"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-680"
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/ggml-org/llama.cpp/commit/26a48ad699d50b6268900062661bd22f3e792579",
+              "source": "security-advisories@github.com"
+            },
+            {
+              "url": "https://github.com/ggml-org/llama.cpp/security/advisories/GHSA-vgg9-87g3-85w8",
+              "source": "security-advisories@github.com"
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-53632",
+          "sourceIdentifier": "security-advisories@github.com",
+          "published": "2025-07-10T20:15:27.673",
+          "lastModified": "2025-08-14T20:49:48.747",
+          "vulnStatus": "Analyzed",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Chall-Manager is a platform-agnostic system able to start Challenges on Demand of a player. When decoding a scenario (i.e. a zip archive), the path of the file to write is not checked, potentially leading to zip slips. Exploitation does not require authentication nor authorization, so anyone can exploit it. It should nonetheless not be exploitable as it is highly recommended to bury Chall-Manager deep within the infrastructure due to its large capabilities, so no users could reach the system. Patch has been implemented by commit 47d188f and shipped in v0.1.4."
+            },
+            {
+              "lang": "es",
+              "value": "Chall-Manager es un sistema independiente de la plataforma, capaz de iniciar Desafíos a petición del jugador. Al decodificar un escenario (por ejemplo, un archivo zip), no se verifica la ruta del archivo a escribir, lo que podría provocar errores de zip. Su explotación no requiere autenticación ni autorización, por lo que cualquiera puede hacerlo. Sin embargo, no debería ser explotable, ya que se recomienda encarecidamente integrar Chall-Manager en la infraestructura debido a sus amplias capacidades, de modo que ningún usuario pueda acceder al sistema. El parche se implementó mediante el commit 47d188f y se publicó en la versión v0.1.4."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "security-advisories@github.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 8.8,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "NONE",
+                  "vulnIntegrityImpact": "HIGH",
+                  "vulnAvailabilityImpact": "HIGH",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ],
+            "cvssMetricV31": [
+              {
+                "source": "nvd@nist.gov",
+                "type": "Primary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+                  "baseScore": 9.1,
+                  "baseSeverity": "CRITICAL",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "HIGH",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 3.9,
+                "impactScore": 5.2
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "security-advisories@github.com",
+              "type": "Primary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-22"
+                }
+              ]
+            }
+          ],
+          "configurations": [
+            {
+              "nodes": [
+                {
+                  "operator": "OR",
+                  "negate": false,
+                  "cpeMatch": [
+                    {
+                      "vulnerable": true,
+                      "criteria": "cpe:2.3:a:ctfer-io:chall-manager:*:*:*:*:*:*:*:*",
+                      "versionEndExcluding": "0.1.4",
+                      "matchCriteriaId": "DBDB4931-8DA4-4B6B-9B86-5BF3A661B9CA"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/ctfer-io/chall-manager/commit/47d188fda5e3f86285e820f12ad9fb6f9930662c",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Patch"
+              ]
+            },
+            {
+              "url": "https://github.com/ctfer-io/chall-manager/releases/tag/v0.1.4",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Release Notes"
+              ]
+            },
+            {
+              "url": "https://github.com/ctfer-io/chall-manager/security/advisories/GHSA-3gv2-v3jx-r9fh",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Vendor Advisory"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-53633",
+          "sourceIdentifier": "security-advisories@github.com",
+          "published": "2025-07-10T20:15:27.823",
+          "lastModified": "2025-08-14T20:44:46.470",
+          "vulnStatus": "Analyzed",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Chall-Manager is a platform-agnostic system able to start Challenges on Demand of a player. When decoding a scenario (i.e. a zip archive), the size of the decoded content is not checked, potentially leading to zip bombs decompression. Exploitation does not require authentication nor authorization, so anyone can exploit it. It should nonetheless not be exploitable as it is highly recommended to bury Chall-Manager deep within the infrastructure due to its large capabilities, so no users could reach the system. Patch has been implemented by commit 14042aa and shipped in v0.1.4."
+            },
+            {
+              "lang": "es",
+              "value": "Chall-Manager es un sistema independiente de la plataforma, capaz de iniciar Desafíos a petición del jugador. Al decodificar un escenario (por ejemplo, un archivo zip), no se verifica el tamaño del contenido decodificado, lo que podría provocar la descompresión de bombas zip. Su explotación no requiere autenticación ni autorización, por lo que cualquiera puede hacerlo. Sin embargo, no debería ser explotable, ya que se recomienda encarecidamente integrar Chall-Manager en la infraestructura debido a sus amplias capacidades, de modo que ningún usuario pueda acceder al sistema. El parche se implementó mediante el commit 14042aa y se publicó en la versión v0.1.4."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "security-advisories@github.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 8.7,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "NONE",
+                  "vulnIntegrityImpact": "NONE",
+                  "vulnAvailabilityImpact": "HIGH",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ],
+            "cvssMetricV31": [
+              {
+                "source": "nvd@nist.gov",
+                "type": "Primary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                  "baseScore": 9.8,
+                  "baseSeverity": "CRITICAL",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "HIGH",
+                  "integrityImpact": "HIGH",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 3.9,
+                "impactScore": 5.9
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "security-advisories@github.com",
+              "type": "Primary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-405"
+                }
+              ]
+            }
+          ],
+          "configurations": [
+            {
+              "nodes": [
+                {
+                  "operator": "OR",
+                  "negate": false,
+                  "cpeMatch": [
+                    {
+                      "vulnerable": true,
+                      "criteria": "cpe:2.3:a:ctfer-io:chall-manager:*:*:*:*:*:*:*:*",
+                      "versionEndExcluding": "0.1.4",
+                      "matchCriteriaId": "DBDB4931-8DA4-4B6B-9B86-5BF3A661B9CA"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/ctfer-io/chall-manager/commit/14042aa66a577caee777e10fe09adcf2587d20dd",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Patch"
+              ]
+            },
+            {
+              "url": "https://github.com/ctfer-io/chall-manager/releases/tag/v0.1.4",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Release Notes"
+              ]
+            },
+            {
+              "url": "https://github.com/ctfer-io/chall-manager/security/advisories/GHSA-r7fm-3pqm-ww5w",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Vendor Advisory"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-53634",
+          "sourceIdentifier": "security-advisories@github.com",
+          "published": "2025-07-10T20:15:27.987",
+          "lastModified": "2025-08-14T20:41:40.660",
+          "vulnStatus": "Analyzed",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Chall-Manager is a platform-agnostic system able to start Challenges on Demand of a player. The HTTP Gateway processes headers, but with no timeout set. With a slow loris attack, an attacker could cause Denial of Service (DoS). Exploitation does not require authentication nor authorization, so anyone can exploit it. It should nonetheless not be exploitable as it is highly recommended to bury Chall-Manager deep within the infrastructure due to its large capabilities, so no users could reach the system. Patch has been implemented by commit 1385bd8 and shipped in v0.1.4."
+            },
+            {
+              "lang": "es",
+              "value": "Chall-Manager es un sistema independiente de la plataforma, capaz de iniciar desafíos a petición de un jugador. La puerta de enlace HTTP procesa los encabezados, pero sin tiempo de espera establecido. Con un ataque lento de Loris, un atacante podría causar una denegación de servicio (DoS). Su explotación no requiere autenticación ni autorización, por lo que cualquiera puede hacerlo. Sin embargo, no debería ser explotable, ya que se recomienda encarecidamente integrar Chall-Manager en la infraestructura debido a sus amplias capacidades, de modo que ningún usuario pueda acceder al sistema. El parche se implementó mediante el commit 1385bd8 y se publicó en la versión v0.1.4."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "security-advisories@github.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 8.7,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "NONE",
+                  "vulnIntegrityImpact": "NONE",
+                  "vulnAvailabilityImpact": "HIGH",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ],
+            "cvssMetricV31": [
+              {
+                "source": "nvd@nist.gov",
+                "type": "Primary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                  "baseScore": 7.5,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "NONE",
+                  "integrityImpact": "NONE",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 3.9,
+                "impactScore": 3.6
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "security-advisories@github.com",
+              "type": "Primary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-770"
+                }
+              ]
+            }
+          ],
+          "configurations": [
+            {
+              "nodes": [
+                {
+                  "operator": "OR",
+                  "negate": false,
+                  "cpeMatch": [
+                    {
+                      "vulnerable": true,
+                      "criteria": "cpe:2.3:a:ctfer-io:chall-manager:*:*:*:*:*:*:*:*",
+                      "versionEndExcluding": "0.1.4",
+                      "matchCriteriaId": "DBDB4931-8DA4-4B6B-9B86-5BF3A661B9CA"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/ctfer-io/chall-manager/commit/1385bd869142651146cd0b123085f91cec698636",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Patch"
+              ]
+            },
+            {
+              "url": "https://github.com/ctfer-io/chall-manager/releases/tag/v0.1.4",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Release Notes"
+              ]
+            },
+            {
+              "url": "https://github.com/ctfer-io/chall-manager/security/advisories/GHSA-ggmv-j932-q89q",
+              "source": "security-advisories@github.com",
+              "tags": [
+                "Vendor Advisory"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-7021",
+          "sourceIdentifier": "cve-coordination@google.com",
+          "published": "2025-07-10T20:15:28.380",
+          "lastModified": "2025-07-24T19:13:23.363",
+          "vulnStatus": "Analyzed",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "Fullscreen API Spoofing and UI Redressing in the handling of Fullscreen API and UI rendering in OpenAI Operator SaaS on Web allows a remote attacker to capture sensitive user input (e.g., login credentials, email addresses) via displaying a deceptive fullscreen interface with overlaid fake browser controls and a distracting element (like a cookie consent screen) to obscure fullscreen notifications, tricking the user into interacting with the malicious site."
+            },
+            {
+              "lang": "es",
+              "value": "La suplantación de API de pantalla completa y la reparación de la interfaz de usuario en el manejo de la API de pantalla completa y la representación de la interfaz de usuario en OpenAI Operator SaaS en la Web permite a un atacante remoto capturar información confidencial del usuario (por ejemplo, credenciales de inicio de sesión, direcciones de correo electrónico) al mostrar una interfaz de pantalla completa engañosa con controles de navegador falsos superpuestos y un elemento que distrae (como una pantalla de consentimiento de cookies) para ocultar las notificaciones de pantalla completa, engañando al usuario para que interactúe con el sitio malicioso."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "cve-coordination@google.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:P/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 6.9,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "HIGH",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "LOW",
+                  "userInteraction": "PASSIVE",
+                  "vulnConfidentialityImpact": "HIGH",
+                  "vulnIntegrityImpact": "NONE",
+                  "vulnAvailabilityImpact": "NONE",
+                  "subConfidentialityImpact": "HIGH",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "NOT_DEFINED",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ],
+            "cvssMetricV31": [
+              {
+                "source": "nvd@nist.gov",
+                "type": "Primary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+                  "baseScore": 6.5,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "NONE",
+                  "userInteraction": "REQUIRED",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "HIGH",
+                  "integrityImpact": "NONE",
+                  "availabilityImpact": "NONE"
+                },
+                "exploitabilityScore": 2.8,
+                "impactScore": 3.6
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "cve-coordination@google.com",
+              "type": "Secondary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-451"
+                }
+              ]
+            },
+            {
+              "source": "nvd@nist.gov",
+              "type": "Primary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "NVD-CWE-Other"
+                }
+              ]
+            }
+          ],
+          "configurations": [
+            {
+              "nodes": [
+                {
+                  "operator": "OR",
+                  "negate": false,
+                  "cpeMatch": [
+                    {
+                      "vulnerable": true,
+                      "criteria": "cpe:2.3:a:openai:operator:-:*:*:*:saas:*:*:*",
+                      "matchCriteriaId": "0ADD328F-863D-4C09-8DAE-5713E4904C6B"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://github.com/google/security-research/security/advisories/GHSA-mmgx-755h-wr74",
+              "source": "cve-coordination@google.com",
+              "tags": [
+                "Exploit",
+                "Third Party Advisory"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "cve": {
+          "id": "CVE-2025-7412",
+          "sourceIdentifier": "cna@vuldb.com",
+          "published": "2025-07-10T20:15:28.543",
+          "lastModified": "2025-07-16T15:02:38.730",
+          "vulnStatus": "Analyzed",
+          "cveTags": [],
+          "descriptions": [
+            {
+              "lang": "en",
+              "value": "A vulnerability was found in code-projects Library System 1.0. It has been rated as critical. Affected by this issue is some unknown functionality of the file /user/student/profile.php. The manipulation of the argument image leads to unrestricted upload. The attack may be launched remotely. The exploit has been disclosed to the public and may be used."
+            },
+            {
+              "lang": "es",
+              "value": "Se encontró una vulnerabilidad en code-projects Library System 1.0. Se ha clasificado como crítica. Este problema afecta a una funcionalidad desconocida del archivo /user/student/profile.php. La manipulación del argumento \"image\" permite la carga sin restricciones. El ataque puede ejecutarse en remoto. Se ha hecho público el exploit y puede que sea utilizado."
+            }
+          ],
+          "metrics": {
+            "cvssMetricV40": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "4.0",
+                  "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                  "baseScore": 5.3,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "attackRequirements": "NONE",
+                  "privilegesRequired": "LOW",
+                  "userInteraction": "NONE",
+                  "vulnConfidentialityImpact": "LOW",
+                  "vulnIntegrityImpact": "LOW",
+                  "vulnAvailabilityImpact": "LOW",
+                  "subConfidentialityImpact": "NONE",
+                  "subIntegrityImpact": "NONE",
+                  "subAvailabilityImpact": "NONE",
+                  "exploitMaturity": "PROOF_OF_CONCEPT",
+                  "confidentialityRequirement": "NOT_DEFINED",
+                  "integrityRequirement": "NOT_DEFINED",
+                  "availabilityRequirement": "NOT_DEFINED",
+                  "modifiedAttackVector": "NOT_DEFINED",
+                  "modifiedAttackComplexity": "NOT_DEFINED",
+                  "modifiedAttackRequirements": "NOT_DEFINED",
+                  "modifiedPrivilegesRequired": "NOT_DEFINED",
+                  "modifiedUserInteraction": "NOT_DEFINED",
+                  "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+                  "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+                  "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+                  "modifiedSubIntegrityImpact": "NOT_DEFINED",
+                  "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+                  "Safety": "NOT_DEFINED",
+                  "Automatable": "NOT_DEFINED",
+                  "Recovery": "NOT_DEFINED",
+                  "valueDensity": "NOT_DEFINED",
+                  "vulnerabilityResponseEffort": "NOT_DEFINED",
+                  "providerUrgency": "NOT_DEFINED"
+                }
+              }
+            ],
+            "cvssMetricV31": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+                  "baseScore": 6.3,
+                  "baseSeverity": "MEDIUM",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "LOW",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "LOW",
+                  "integrityImpact": "LOW",
+                  "availabilityImpact": "LOW"
+                },
+                "exploitabilityScore": 2.8,
+                "impactScore": 3.4
+              },
+              {
+                "source": "nvd@nist.gov",
+                "type": "Primary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+                  "baseScore": 8.8,
+                  "baseSeverity": "HIGH",
+                  "attackVector": "NETWORK",
+                  "attackComplexity": "LOW",
+                  "privilegesRequired": "LOW",
+                  "userInteraction": "NONE",
+                  "scope": "UNCHANGED",
+                  "confidentialityImpact": "HIGH",
+                  "integrityImpact": "HIGH",
+                  "availabilityImpact": "HIGH"
+                },
+                "exploitabilityScore": 2.8,
+                "impactScore": 5.9
+              }
+            ],
+            "cvssMetricV2": [
+              {
+                "source": "cna@vuldb.com",
+                "type": "Secondary",
+                "cvssData": {
+                  "version": "2.0",
+                  "vectorString": "AV:N/AC:L/Au:S/C:P/I:P/A:P",
+                  "baseScore": 6.5,
+                  "accessVector": "NETWORK",
+                  "accessComplexity": "LOW",
+                  "authentication": "SINGLE",
+                  "confidentialityImpact": "PARTIAL",
+                  "integrityImpact": "PARTIAL",
+                  "availabilityImpact": "PARTIAL"
+                },
+                "baseSeverity": "MEDIUM",
+                "exploitabilityScore": 8.0,
+                "impactScore": 6.4,
+                "acInsufInfo": false,
+                "obtainAllPrivilege": false,
+                "obtainUserPrivilege": false,
+                "obtainOtherPrivilege": false,
+                "userInteractionRequired": false
+              }
+            ]
+          },
+          "weaknesses": [
+            {
+              "source": "cna@vuldb.com",
+              "type": "Primary",
+              "description": [
+                {
+                  "lang": "en",
+                  "value": "CWE-284"
+                },
+                {
+                  "lang": "en",
+                  "value": "CWE-434"
+                }
+              ]
+            }
+          ],
+          "configurations": [
+            {
+              "nodes": [
+                {
+                  "operator": "OR",
+                  "negate": false,
+                  "cpeMatch": [
+                    {
+                      "vulnerable": true,
+                      "criteria": "cpe:2.3:a:code-projects:library_system:1.0:*:*:*:*:*:*:*",
+                      "matchCriteriaId": "2963659D-BEA7-4DDF-A0A6-65B8B8CCE54C"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "references": [
+            {
+              "url": "https://code-projects.org/",
+              "source": "cna@vuldb.com",
+              "tags": [
+                "Product"
+              ]
+            },
+            {
+              "url": "https://github.com/rom4j/cve/issues/17",
+              "source": "cna@vuldb.com",
+              "tags": [
+                "Exploit",
+                "Issue Tracking",
+                "Third Party Advisory"
+              ]
+            },
+            {
+              "url": "https://vuldb.com/?ctiid.315872",
+              "source": "cna@vuldb.com",
+              "tags": [
+                "Permissions Required",
+                "VDB Entry"
+              ]
+            },
+            {
+              "url": "https://vuldb.com/?id.315872",
+              "source": "cna@vuldb.com",
+              "tags": [
+                "Third Party Advisory",
+                "VDB Entry"
+              ]
+            },
+            {
+              "url": "https://vuldb.com/?submit.608532",
+              "source": "cna@vuldb.com",
+              "tags": [
+                "Third Party Advisory",
+                "VDB Entry"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

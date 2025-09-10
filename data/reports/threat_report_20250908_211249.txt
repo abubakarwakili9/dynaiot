@@ -1,0 +1,13 @@
+IoT Threat Intelligence Report
+==================================================
+Generated: 2025-09-08 21:12:49
+Pipeline Version: 1.1.0
+
+SUMMARY STATISTICS
+--------------------
+Total vulnerabilities analyzed: 10
+IoT-related threats found: 0
+Successfully processed: 0
+Processing errors: 0
+Processing time: 0.0 seconds
+

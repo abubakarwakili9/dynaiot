@@ -1,0 +1,143 @@
+[
+  {
+    "cve_id": "CVE-2025-58178",
+    "description": "SonarQube Server and Cloud is a static analysis solution for continuous code quality and security inspection. In versions 4 to 5.3.0, a command injection vulnerability was discovered in the SonarQube Scan GitHub Action that allows untrusted input arguments to be processed without proper sanitization. Arguments sent to the action are treated as shell expressions, allowing potential execution of arbitrary commands. A fix has been released in SonarQube Scan GitHub Action 5.3.1.",
+    "published_date": "2025-09-02T01:15:30.543",
+    "last_modified_date": "2025-09-02T15:55:25.420",
+    "severity": {
+      "cvss_v3_score": 7.8,
+      "cvss_v3_severity": "HIGH"
+    },
+    "collected_at": "2025-09-08T23:26:12.078987",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": [
+        "injection",
+        "execution"
+      ]
+    }
+  },
+  {
+    "cve_id": "CVE-2025-41690",
+    "description": "A low-privileged attacker in bluetooth range may be able to access the password of a higher-privilege user (Maintenance) by viewing the device\u2019s event log. This vulnerability could allow the Operator to authenticate as the Maintenance user, thereby gaining unauthorized access to sensitive configuration settings and the ability to modify device parameters.",
+    "published_date": "2025-09-02T08:15:30.583",
+    "last_modified_date": "2025-09-02T15:55:25.420",
+    "severity": {
+      "cvss_v3_score": 7.4,
+      "cvss_v3_severity": "HIGH"
+    },
+    "collected_at": "2025-09-08T23:26:12.079043",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-52543",
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) application services (MGW and RCI) uses client side hashing for authentication. An attacker can authenticate by obtaining only the password hash.",
+    "published_date": "2025-09-02T12:15:36.453",
+    "last_modified_date": "2025-09-02T15:55:25.420",
+    "severity": {},
+    "collected_at": "2025-09-08T23:26:12.079073",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-52544",
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) has a floor plan feature that allows for an unauthenticated attacker to upload floor plan files. By uploading a specially crafted floor plan file, an attacker can access any file from the E3 file system.",
+    "published_date": "2025-09-02T12:15:36.677",
+    "last_modified_date": "2025-09-02T15:55:25.420",
+    "severity": {},
+    "collected_at": "2025-09-08T23:26:12.079076",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-52545",
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) RCI service contains an API call to read users info, which returns all usernames and password hashes for the application services.",
+    "published_date": "2025-09-02T12:15:36.860",
+    "last_modified_date": "2025-09-02T15:55:25.420",
+    "severity": {},
+    "collected_at": "2025-09-08T23:26:12.079078",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-52546",
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) has a floor plan feature that allows for an unauthenticated attacker to upload floor plan files. By uploading a specially crafted floor plan file, an attacker can inject a stored XSS to the floorplan web page.",
+    "published_date": "2025-09-02T12:15:37.057",
+    "last_modified_date": "2025-09-02T15:55:25.420",
+    "severity": {},
+    "collected_at": "2025-09-08T23:26:12.079080",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-52547",
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) MGW contains an API call that lacks input validation. An attacker can use this command to continuously crash the application services.",
+    "published_date": "2025-09-02T12:15:37.227",
+    "last_modified_date": "2025-09-02T15:55:25.420",
+    "severity": {},
+    "collected_at": "2025-09-08T23:26:12.079083",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-52548",
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) contains a hidden API call in the application services that enables SSH and Shellinabox, which exist but are disabled by default. An attacker with admin access to the application services can utilize this API to enable remote access to the underlying OS.",
+    "published_date": "2025-09-02T12:15:37.393",
+    "last_modified_date": "2025-09-02T15:55:25.420",
+    "severity": {},
+    "collected_at": "2025-09-08T23:26:12.079085",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-52549",
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) generates the root linux password on each boot. An attacker can generate the root linux password for a vulnerable device based on known or easy to fetch parameters.",
+    "published_date": "2025-09-02T12:15:37.563",
+    "last_modified_date": "2025-09-02T15:55:25.420",
+    "severity": {},
+    "collected_at": "2025-09-08T23:26:12.079087",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-52550",
+    "description": "E3 Site Supervisor Control (firmware version < 2.31F01) firmware upgrade packages are unsigned. An attacker can forge malicious firmware upgrade packages. An attacker with admin access to the application services can install a malicious firmware upgrade.",
+    "published_date": "2025-09-02T12:15:37.747",
+    "last_modified_date": "2025-09-02T15:55:25.420",
+    "severity": {},
+    "collected_at": "2025-09-08T23:26:12.079090",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-6519",
+    "description": "E3 Site Supervisor (firmware version < 2.31F01) has a default admin user \"ONEDAY\" with a daily generated password. An attacker can predictably generate the password for ONEDAY. The oneday user cannot be deleted or modified by any user.",
+    "published_date": "2025-09-02T12:15:38.607",
+    "last_modified_date": "2025-09-02T15:55:25.420",
+    "severity": {},
+    "collected_at": "2025-09-08T23:26:12.079102",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  }
+]

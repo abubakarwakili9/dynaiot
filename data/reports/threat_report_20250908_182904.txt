@@ -1,0 +1,35 @@
+IoT Threat Intelligence Report
+==================================================
+Generated: 2025-09-08 18:29:04
+Pipeline Version: 1.1.0
+
+SUMMARY STATISTICS
+--------------------
+Total vulnerabilities analyzed: 10
+IoT-related threats found: 1
+Successfully processed: 1
+Processing errors: 0
+Processing time: 71.2 seconds
+
+DEVICE ANALYSIS
+---------------
+
+ATTACK TYPE ANALYSIS
+--------------------
+remote_access: 1
+
+PROTOCOL ANALYSIS
+-----------------
+bluetooth: 1
+
+SEVERITY DISTRIBUTION
+---------------------
+None: 1
+
+RECENT THREATS (TOP 5)
+----------------------
+1. CVE-2025-41690
+   Severity: None
+   Devices: Unknown
+   Description: A low-privileged attacker in bluetooth range may be able to access the password of a higher-privileg...
+

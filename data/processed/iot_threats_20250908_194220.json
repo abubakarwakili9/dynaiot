@@ -1,0 +1,112 @@
+{
+  "metadata": {
+    "generation_timestamp": "2025-09-08T19:42:20.091705",
+    "pipeline_version": "1.1.0",
+    "processing_stats": {
+      "total_vulnerabilities": 10,
+      "iot_relevant": 1,
+      "processed_successfully": 1,
+      "errors": 0,
+      "processing_time": 0,
+      "last_run": "2025-09-08T19:41:17.471823"
+    },
+    "configuration": {
+      "component_timeout": 120,
+      "max_processing_errors": 0.1,
+      "enable_fallback": true,
+      "batch_size": 10,
+      "memory_limit_mb": 2048
+    }
+  },
+  "threats": [
+    {
+      "cve_id": "CVE-2025-7908",
+      "description": "A vulnerability was found in D-Link DI-8100 1.0. It has been declared as critical. Affected by this vulnerability is the function sprintf of the file /ddns.asp?opt=add of the component jhttpd. The manipulation of the argument mx leads to stack-based buffer overflow. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.",
+      "published_date": "2025-07-20T21:15:23.477",
+      "severity": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": 9.0,
+        "cvss_v2_severity": null
+      },
+      "references": [
+        {
+          "url": "https://github.com/buobo/bo-s-CVE/blob/main/DI-8100/wp.md",
+          "source": "cna@vuldb.com",
+          "tags": [
+            "Exploit",
+            "Third Party Advisory"
+          ]
+        },
+        {
+          "url": "https://vuldb.com/?ctiid.317023",
+          "source": "cna@vuldb.com",
+          "tags": [
+            "Permissions Required",
+            "VDB Entry"
+          ]
+        },
+        {
+          "url": "https://vuldb.com/?id.317023",
+          "source": "cna@vuldb.com",
+          "tags": [
+            "Third Party Advisory",
+            "VDB Entry"
+          ]
+        },
+        {
+          "url": "https://vuldb.com/?submit.618582",
+          "source": "cna@vuldb.com",
+          "tags": [
+            "Third Party Advisory",
+            "VDB Entry"
+          ]
+        },
+        {
+          "url": "https://www.dlink.com/",
+          "source": "cna@vuldb.com",
+          "tags": [
+            "Product"
+          ]
+        }
+      ],
+      "iot_classification": {
+        "confidence": 0.7150231748819351,
+        "method": "high_confidence",
+        "device_info": {
+          "device_types": [],
+          "manufacturers": [],
+          "protocols": [],
+          "models": [
+            "DI-8100"
+          ]
+        },
+        "entities": {
+          "organizations": [],
+          "products": [],
+          "versions": [],
+          "locations": []
+        }
+      },
+      "nlp_analysis": {
+        "devices": [],
+        "attack_types": [
+          "code_execution"
+        ],
+        "protocols": [
+          "http"
+        ],
+        "entities": {
+          "organizations": [],
+          "products": [],
+          "versions": []
+        },
+        "severity_indicators": "high",
+        "processing_method": "full_nlp",
+        "analysis_timestamp": "2025-09-08T19:42:20.089963"
+      },
+      "processing_date": "2025-09-08T19:42:20.090942",
+      "pipeline_version": "1.1.0"
+    }
+  ]
+}

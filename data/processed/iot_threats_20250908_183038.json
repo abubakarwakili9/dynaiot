@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "generation_timestamp": "2025-09-08T18:30:38.622954",
+    "pipeline_version": "1.1.0",
+    "processing_stats": {
+      "total_vulnerabilities": 15,
+      "iot_relevant": 1,
+      "processed_successfully": 1,
+      "errors": 0,
+      "processing_time": 0,
+      "last_run": "2025-09-08T18:29:28.858801"
+    },
+    "configuration": {
+      "component_timeout": 120,
+      "max_processing_errors": 0.1,
+      "enable_fallback": true,
+      "batch_size": 10,
+      "memory_limit_mb": 2048
+    }
+  },
+  "threats": [
+    {
+      "cve_id": "CVE-2023-31325",
+      "description": "Improper isolation of shared resources on System-on-a-chip (SOC) could a privileged attacker to tamper with the contents of the PSP reserved DRAM region potentially resulting in loss of confidentiality and integrity.",
+      "published_date": "2025-09-06T17:15:31.370",
+      "severity": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null
+      },
+      "references": [
+        {
+          "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-4012.html",
+          "source": "psirt@amd.com",
+          "tags": []
+        },
+        {
+          "url": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6018.html",
+          "source": "psirt@amd.com",
+          "tags": []
+        }
+      ],
+      "iot_classification": {
+        "confidence": 0.8687109146267176,
+        "method": "high_confidence",
+        "device_info": {
+          "device_types": [],
+          "manufacturers": [],
+          "protocols": [],
+          "models": []
+        },
+        "entities": {
+          "organizations": [
+            "SOC"
+          ],
+          "products": [],
+          "versions": [],
+          "locations": [
+            "DRAM"
+          ]
+        }
+      },
+      "nlp_analysis": {
+        "devices": [],
+        "attack_types": [
+          "remote_access"
+        ],
+        "protocols": [],
+        "entities": {
+          "organizations": [
+            "SOC"
+          ],
+          "products": [],
+          "versions": []
+        },
+        "severity_indicators": "high",
+        "processing_method": "full_nlp",
+        "analysis_timestamp": "2025-09-08T18:30:38.621684"
+      },
+      "processing_date": "2025-09-08T18:30:38.622395",
+      "pipeline_version": "1.1.0"
+    }
+  ]
+}

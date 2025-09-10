@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "generation_timestamp": "2025-09-08T21:25:25.437414",
+    "pipeline_version": "1.1.0",
+    "processing_stats": {
+      "total_vulnerabilities": 20,
+      "iot_relevant": 0,
+      "processed_successfully": 0,
+      "errors": 0,
+      "processing_time": 0,
+      "last_run": "2025-09-08T21:23:22.168217"
+    },
+    "configuration": {
+      "component_timeout": 120,
+      "max_processing_errors": 0.1,
+      "enable_fallback": true,
+      "batch_size": 10,
+      "memory_limit_mb": 2048
+    }
+  },
+  "threats": []
+}

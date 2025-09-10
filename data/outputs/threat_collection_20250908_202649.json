@@ -1,0 +1,54 @@
+[
+  {
+    "cve_id": "CVE-2025-41682",
+    "description": "An authenticated, low-privileged attacker can obtain credentials stored on the charge controller including the manufacturer password.",
+    "published_date": "2025-09-08T07:15:36.263",
+    "severity": {
+      "cvss_v3_score": null,
+      "cvss_v3_severity": null,
+      "cvss_v2_score": null,
+      "cvss_v2_severity": null
+    },
+    "references": [
+      {
+        "url": "https://certvde.com/de/advisories/VDE-2025-061",
+        "source": "info@cert.vde.com",
+        "tags": []
+      }
+    ],
+    "iot_classification": {
+      "confidence": 0.8499371819198132,
+      "method": "high_confidence",
+      "device_info": {
+        "device_types": [],
+        "manufacturers": [],
+        "protocols": [],
+        "models": []
+      },
+      "entities": {
+        "organizations": [],
+        "products": [],
+        "versions": [],
+        "locations": []
+      }
+    },
+    "nlp_analysis": {
+      "devices": [
+        "hub"
+      ],
+      "attack_types": [],
+      "protocols": [],
+      "entities": {
+        "organizations": [],
+        "products": [],
+        "versions": []
+      },
+      "severity_indicators": "low",
+      "processing_method": "full_nlp",
+      "analysis_timestamp": "2025-09-08T20:26:25.558499"
+    },
+    "processing_date": "2025-09-08T20:26:25.559854",
+    "pipeline_version": "1.1.0",
+    "collected_at": "2025-09-08T20:26:25.582788"
+  }
+]

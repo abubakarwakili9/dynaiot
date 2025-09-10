@@ -1,0 +1,82 @@
+[
+  {
+    "cve_id": "CVE-2025-36896",
+    "description": "WLAN in Android before 2025-09-05 on Google Pixel devices allows elevation of privilege, aka A-394765106.",
+    "published_date": "2025-09-04T10:42:29.990",
+    "last_modified_date": "2025-09-05T16:38:40.553",
+    "severity": {
+      "cvss_v3_score": 9.8,
+      "cvss_v3_severity": "CRITICAL"
+    },
+    "collected_at": "2025-09-09T09:08:37.022681",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-36900",
+    "description": "In lwis_test_register_io of lwis_device_test.c, there is a possible OOB Write due to an integer overflow. This could lead to local escalation of privilege with System execution privileges needed. User interaction is not needed for exploitation.",
+    "published_date": "2025-09-04T10:42:30.460",
+    "last_modified_date": "2025-09-05T16:38:11.317",
+    "severity": {
+      "cvss_v3_score": 6.7,
+      "cvss_v3_severity": "MEDIUM"
+    },
+    "collected_at": "2025-09-09T09:08:37.022692",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": [
+        "overflow",
+        "execution"
+      ]
+    }
+  },
+  {
+    "cve_id": "CVE-2025-36901",
+    "description": "WLAN in Android before 2025-09-05 on Google Pixel devices allows elevation of privilege, aka A-396462223.",
+    "published_date": "2025-09-04T10:42:30.577",
+    "last_modified_date": "2025-09-05T16:38:04.860",
+    "severity": {
+      "cvss_v3_score": 8.8,
+      "cvss_v3_severity": "HIGH"
+    },
+    "collected_at": "2025-09-09T09:08:37.022695",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-36904",
+    "description": "WLAN in Android before 2025-09-05 on Google Pixel devices allows elevation of privilege, aka A-396458384.",
+    "published_date": "2025-09-04T10:42:30.937",
+    "last_modified_date": "2025-09-05T16:37:36.547",
+    "severity": {
+      "cvss_v3_score": 9.8,
+      "cvss_v3_severity": "CRITICAL"
+    },
+    "collected_at": "2025-09-09T09:08:37.022706",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-36908",
+    "description": "In lwis_top_register_io of lwis_device_top.c, there is a possible out of bounds write due to an incorrect bounds check. This could lead to local escalation of privilege with System execution privileges needed. User interaction is not needed for exploitation.",
+    "published_date": "2025-09-04T10:42:31.417",
+    "last_modified_date": "2025-09-05T16:37:18.477",
+    "severity": {
+      "cvss_v3_score": 6.7,
+      "cvss_v3_severity": "MEDIUM"
+    },
+    "collected_at": "2025-09-09T09:08:37.022719",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": [
+        "execution"
+      ]
+    }
+  }
+]

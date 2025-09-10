@@ -1,0 +1,8 @@
+{
+  "dataset_name": "DynaIoT Device Behavior Dataset",
+  "version": "1.0",
+  "samples_total": 2000,
+  "samples_normal": 1691,
+  "samples_attack": 309,
+  "description": "Device behavior analysis dataset for IoT security research"
+}

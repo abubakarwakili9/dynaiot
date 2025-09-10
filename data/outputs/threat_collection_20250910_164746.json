@@ -1,0 +1,101 @@
+[
+  {
+    "cve_id": "CVE-2025-51482",
+    "description": "Remote Code Execution in letta.server.rest_api.routers.v1.tools.run_tool_from_source in letta-ai Letta 0.7.12 allows remote attackers to execute arbitrary Python code and system commands via crafted payloads to the /v1/tools/run endpoint, bypassing intended sandbox restrictions.",
+    "published_date": "2025-07-22T17:15:33.750",
+    "last_modified_date": "2025-07-25T15:29:44.523",
+    "severity": {
+      "cvss_v3_score": 8.8,
+      "cvss_v3_severity": "HIGH"
+    },
+    "collected_at": "2025-09-10T16:47:30.892705",
+    "nlp_analysis": {
+      "devices": [
+        "router"
+      ],
+      "attack_types": [
+        "bypass",
+        "execution"
+      ]
+    }
+  },
+  {
+    "cve_id": "CVE-2025-51464",
+    "description": "Cross-site Scripting (XSS) in aimhubio Aim 3.28.0 allows remote attackers to execute arbitrary JavaScript in victims browsers via malicious Python code submitted to the /api/reports endpoint, which is interpreted and executed by Pyodide when the report is viewed. No sanitisation or sandbox restrictions prevent JavaScript execution via pyodide.code.run_js().",
+    "published_date": "2025-07-22T18:15:36.407",
+    "last_modified_date": "2025-07-25T15:29:44.523",
+    "severity": {
+      "cvss_v3_score": 8.8,
+      "cvss_v3_severity": "HIGH"
+    },
+    "collected_at": "2025-09-10T16:47:30.892721",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": [
+        "execution"
+      ]
+    }
+  },
+  {
+    "cve_id": "CVE-2025-51459",
+    "description": "File Upload vulnerability in agent.hub.controller.refresh_plugins in eosphoros-ai DB-GPT 0.7.0 allows remote attackers to execute arbitrary code via a malicious plugin ZIP file uploaded to the /v1/personal/agent/upload endpoint, interacting with plugin_hub._sanitize_filename and plugins_util.scan_plugins.",
+    "published_date": "2025-07-22T19:15:25.133",
+    "last_modified_date": "2025-07-25T15:29:44.523",
+    "severity": {
+      "cvss_v3_score": 6.5,
+      "cvss_v3_severity": "MEDIUM"
+    },
+    "collected_at": "2025-09-10T16:47:30.892725",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-48733",
+    "description": "DuraComm SPM-500 DP-10iN-100-MU\n\n lacks access controls for a function that should require user authentication. This could allow an attacker to repeatedly reboot the device.",
+    "published_date": "2025-07-22T22:15:37.440",
+    "last_modified_date": "2025-07-25T15:29:44.523",
+    "severity": {
+      "cvss_v3_score": 7.5,
+      "cvss_v3_severity": "HIGH"
+    },
+    "collected_at": "2025-09-10T16:47:30.892823",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-54137",
+    "description": "HAX CMS NodeJS allows users to manage their microsite universe with a NodeJS backend. Versions 11.0.9 and below were distributed with hardcoded default credentials for the user and superuser accounts. Additionally, the application has default private keys for JWTs. Users aren't prompted to change credentials or secrets during installation, and there is no way to change them through the UI. An unauthenticated attacker can read the default user credentials and JWT private keys from the public haxtheweb GitHub repositories. These credentials and keys can be used to access unconfigured self-hosted instances of the application, modify sites, and perform further attacks. This is fixed in version 11.0.10.",
+    "published_date": "2025-07-22T22:15:38.097",
+    "last_modified_date": "2025-08-22T15:20:26.940",
+    "severity": {
+      "cvss_v3_score": 7.3,
+      "cvss_v3_severity": "HIGH"
+    },
+    "collected_at": "2025-09-10T16:47:30.892834",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": []
+    }
+  },
+  {
+    "cve_id": "CVE-2025-7766",
+    "description": "Lantronix\u00a0Provisioning Manager is vulnerable to XML external entity attacks in configuration files supplied by network devices, leading to unauthenticated remote code execution on hosts with Provisioning Manager installed.",
+    "published_date": "2025-07-22T22:15:38.683",
+    "last_modified_date": "2025-07-25T15:29:44.523",
+    "severity": {
+      "cvss_v3_score": 8.0,
+      "cvss_v3_severity": "HIGH"
+    },
+    "collected_at": "2025-09-10T16:47:30.892845",
+    "nlp_analysis": {
+      "devices": [],
+      "attack_types": [
+        "execution"
+      ]
+    }
+  }
+]

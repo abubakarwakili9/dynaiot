@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "generation_timestamp": "2025-09-08T19:24:52.879822",
+    "pipeline_version": "1.1.0",
+    "processing_stats": {
+      "total_vulnerabilities": 10,
+      "iot_relevant": 1,
+      "processed_successfully": 1,
+      "errors": 0,
+      "processing_time": 0,
+      "last_run": "2025-09-08T19:23:58.222154"
+    },
+    "configuration": {
+      "component_timeout": 120,
+      "max_processing_errors": 0.1,
+      "enable_fallback": true,
+      "batch_size": 10,
+      "memory_limit_mb": 2048
+    }
+  },
+  "threats": [
+    {
+      "cve_id": "CVE-2025-32100",
+      "description": "An issue was discovered in Samsung Mobile Processor, Wearable Processor, and Modem Exynos 980, 990, 850, 1080, 2100, 1280, 2200, 1330, 1380, 1480, 2400, 1580, 9110, W920, W930, W1000, Modem 5123, Modem 5300, and Modem 5400. A programming mistake for buffer copy leads to out-of-bounds writes via malformed ROHC packets.",
+      "published_date": "2025-09-02T18:15:34.880",
+      "severity": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null
+      },
+      "references": [
+        {
+          "url": "https://semiconductor.samsung.com/support/quality-support/product-security-updates/",
+          "source": "cve@mitre.org",
+          "tags": [
+            "Vendor Advisory"
+          ]
+        },
+        {
+          "url": "https://semiconductor.samsung.com/support/quality-support/product-security-updates/cve-2025-32100/",
+          "source": "cve@mitre.org",
+          "tags": [
+            "Vendor Advisory"
+          ]
+        }
+      ],
+      "iot_classification": {
+        "confidence": 0.711982473731041,
+        "method": "high_confidence",
+        "device_info": {
+          "device_types": [],
+          "manufacturers": [],
+          "protocols": [
+            "ble"
+          ],
+          "models": [
+            "Modem 5123",
+            "Modem 5300",
+            "Exynos 980",
+            "Modem 5400"
+          ]
+        },
+        "entities": {
+          "organizations": [
+            "Modem Exynos",
+            "Modem",
+            "Samsung Mobile Processor",
+            "Wearable Processor"
+          ],
+          "products": [],
+          "versions": [
+            "990",
+            "850",
+            "980"
+          ],
+          "locations": []
+        }
+      },
+      "nlp_analysis": {
+        "devices": [],
+        "attack_types": [],
+        "protocols": [],
+        "entities": {
+          "organizations": [
+            "Modem Exynos",
+            "Modem",
+            "Samsung Mobile Processor",
+            "Wearable Processor"
+          ],
+          "products": [],
+          "versions": [
+            "990",
+            "850",
+            "980"
+          ]
+        },
+        "severity_indicators": "unknown",
+        "processing_method": "full_nlp",
+        "analysis_timestamp": "2025-09-08T19:24:52.878404"
+      },
+      "processing_date": "2025-09-08T19:24:52.879162",
+      "pipeline_version": "1.1.0"
+    }
+  ]
+}

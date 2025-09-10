@@ -1,0 +1,58 @@
+{
+  "dataset_name": "DynaIoT Comprehensive Dataset",
+  "version": "1.0",
+  "samples_total": 5000,
+  "samples_normal": 3767,
+  "samples_attack": 1233,
+  "device_types": [
+    "smart_thermostat",
+    "voice_assistant",
+    "medical_device",
+    "industrial_sensor",
+    "smart_hub",
+    "smart_vehicle",
+    "smart_tv",
+    "smart_lock",
+    "smart_meter",
+    "smart_camera",
+    "security_system",
+    "router"
+  ],
+  "protocols": [
+    "UDP",
+    "HTTP",
+    "HTTPS",
+    "TCP",
+    "Zigbee",
+    "CoAP",
+    "MQTT",
+    "LoRa"
+  ],
+  "attack_types": [
+    "malware",
+    "mitm",
+    "injection",
+    "ddos",
+    "botnet",
+    "replay",
+    "brute_force"
+  ],
+  "features": [
+    "timestamp",
+    "device_type",
+    "src_ip",
+    "dst_ip",
+    "protocol",
+    "src_port",
+    "dst_port",
+    "packet_size",
+    "flow_duration",
+    "bytes_sent",
+    "bytes_received",
+    "attack_type",
+    "is_attack"
+  ],
+  "file_size_mb": 0.58,
+  "generated_date": "2025-09-10T16:30:22.550259",
+  "description": "Comprehensive IoT security dataset covering multiple device types and attack scenarios"
+}

@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "generation_timestamp": "2025-09-08T18:29:04.541098",
+    "pipeline_version": "1.1.0",
+    "processing_stats": {
+      "total_vulnerabilities": 10,
+      "iot_relevant": 1,
+      "processed_successfully": 1,
+      "errors": 0,
+      "processing_time": 71.152706,
+      "last_run": "2025-09-08T18:26:30.911736"
+    },
+    "configuration": {
+      "component_timeout": 120,
+      "max_processing_errors": 0.1,
+      "enable_fallback": true,
+      "batch_size": 10,
+      "memory_limit_mb": 2048
+    }
+  },
+  "threats": [
+    {
+      "cve_id": "CVE-2025-41690",
+      "description": "A low-privileged attacker in bluetooth range may be able to access the password of a higher-privilege user (Maintenance) by viewing the device’s event log. This vulnerability could allow the Operator to authenticate as the Maintenance user, thereby gaining unauthorized access to sensitive configuration settings and the ability to modify device parameters.",
+      "published_date": "2025-09-02T08:15:30.583",
+      "severity": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null
+      },
+      "references": [
+        {
+          "url": "https://certvde.com/en/advisories/VDE-2025-068",
+          "source": "info@cert.vde.com",
+          "tags": []
+        }
+      ],
+      "iot_classification": {
+        "confidence": 0.8496436476707458,
+        "method": "high_confidence",
+        "device_info": {
+          "device_types": [],
+          "manufacturers": [],
+          "protocols": [
+            "bluetooth",
+            "ble"
+          ],
+          "models": []
+        },
+        "entities": {
+          "organizations": [],
+          "products": [],
+          "versions": [],
+          "locations": []
+        }
+      },
+      "nlp_analysis": {
+        "devices": [],
+        "attack_types": [
+          "remote_access"
+        ],
+        "protocols": [
+          "bluetooth"
+        ],
+        "entities": {
+          "organizations": [],
+          "products": [],
+          "versions": []
+        },
+        "severity_indicators": "medium",
+        "processing_method": "full_nlp",
+        "analysis_timestamp": "2025-09-08T18:29:04.539710"
+      },
+      "processing_date": "2025-09-08T18:29:04.540600",
+      "pipeline_version": "1.1.0"
+    }
+  ]
+}
