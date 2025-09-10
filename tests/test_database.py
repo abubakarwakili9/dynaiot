@@ -14,12 +14,12 @@ def test_database():
     
     try:
         # Test 1: Import database module
-        from database import DynaHomeDatabase
+        from database import DynaIoTDatabase
         print("✅ Database module imported successfully")
         
         # Test 2: Create database instance (use temporary file for testing)
         test_db_path = "test_database.db"
-        db = DynaHomeDatabase(test_db_path)
+        db = DynaIoTDatabase(test_db_path)
         print("✅ Database instance created")
         
         # Test 3: Test dataset save

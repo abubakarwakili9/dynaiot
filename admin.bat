@@ -1,6 +1,6 @@
 @echo off
-title DynaHome - Admin Panel
-echo Starting DynaHome Admin Panel...
+title DynaIoT - Admin Panel
+echo Starting DynaIoT Admin Panel...
 echo WARNING: Administrative access only
 python admin_launcher.py
 pause

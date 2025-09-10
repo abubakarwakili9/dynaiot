@@ -1,4 +1,4 @@
-# config.py - Centralized configuration management for DynaHome
+# config.py - Centralized configuration management for DynaIoT
 import os
 import json
 import yaml
@@ -17,7 +17,7 @@ class APIConfiguration:
     max_retries: int = 3
     rate_limit_delay: float = 2.0
     max_delay: int = 60
-    user_agent: str = "DynaHome-ThreatCollector/1.1"
+    user_agent: str = "DynaIoT-ThreatCollector/1.1"
 
 @dataclass
 class AIConfiguration:
@@ -72,7 +72,7 @@ class PerformanceConfiguration:
     async_processing: bool = True
     metrics_collection_interval: int = 300
 
-class DynaHomeConfig:
+class DynaIoTConfig:
     """Centralized configuration management system"""
     
     def __init__(self, config_file: Optional[str] = None, environment: str = "development"):
@@ -97,7 +97,7 @@ class DynaHomeConfig:
         # Setup logging
         self._setup_logging()
         
-        self.logger = logging.getLogger('dynohome.config')
+        self.logger = logging.getLogger('dynaiot.config')
         self.logger.info(f"Configuration loaded for environment: {environment}")
 
     def _find_config_file(self) -> Optional[str]:
@@ -156,36 +156,36 @@ class DynaHomeConfig:
         """Load configuration from environment variables"""
         
         # API Configuration
-        self.api.cve_api_url = os.getenv('DYNOHOME_CVE_API_URL', self.api.cve_api_url)
-        self.api.request_timeout = int(os.getenv('DYNOHOME_REQUEST_TIMEOUT', self.api.request_timeout))
-        self.api.max_retries = int(os.getenv('DYNOHOME_MAX_RETRIES', self.api.max_retries))
-        self.api.rate_limit_delay = float(os.getenv('DYNOHOME_RATE_LIMIT_DELAY', self.api.rate_limit_delay))
+        self.api.cve_api_url = os.getenv('dynaiot_CVE_API_URL', self.api.cve_api_url)
+        self.api.request_timeout = int(os.getenv('dynaiot_REQUEST_TIMEOUT', self.api.request_timeout))
+        self.api.max_retries = int(os.getenv('dynaiot_MAX_RETRIES', self.api.max_retries))
+        self.api.rate_limit_delay = float(os.getenv('dynaiot_RATE_LIMIT_DELAY', self.api.rate_limit_delay))
         
         # AI Configuration
-        self.ai.model_load_timeout = int(os.getenv('DYNOHOME_MODEL_TIMEOUT', self.ai.model_load_timeout))
-        self.ai.classification_threshold = float(os.getenv('DYNOHOME_CLASSIFICATION_THRESHOLD', self.ai.classification_threshold))
-        self.ai.enable_fallback = os.getenv('DYNOHOME_ENABLE_FALLBACK', 'true').lower() == 'true'
-        self.ai.batch_size = int(os.getenv('DYNOHOME_BATCH_SIZE', self.ai.batch_size))
-        self.ai.memory_limit_mb = int(os.getenv('DYNOHOME_MEMORY_LIMIT', self.ai.memory_limit_mb))
+        self.ai.model_load_timeout = int(os.getenv('dynaiot_MODEL_TIMEOUT', self.ai.model_load_timeout))
+        self.ai.classification_threshold = float(os.getenv('dynaiot_CLASSIFICATION_THRESHOLD', self.ai.classification_threshold))
+        self.ai.enable_fallback = os.getenv('dynaiot_ENABLE_FALLBACK', 'true').lower() == 'true'
+        self.ai.batch_size = int(os.getenv('dynaiot_BATCH_SIZE', self.ai.batch_size))
+        self.ai.memory_limit_mb = int(os.getenv('dynaiot_MEMORY_LIMIT', self.ai.memory_limit_mb))
         
         # Data Configuration
-        self.data.data_directory = os.getenv('DYNOHOME_DATA_DIR', self.data.data_directory)
-        self.data.processed_directory = os.getenv('DYNOHOME_PROCESSED_DIR', self.data.processed_directory)
-        self.data.reports_directory = os.getenv('DYNOHOME_REPORTS_DIR', self.data.reports_directory)
-        self.data.logs_directory = os.getenv('DYNOHOME_LOGS_DIR', self.data.logs_directory)
+        self.data.data_directory = os.getenv('dynaiot_DATA_DIR', self.data.data_directory)
+        self.data.processed_directory = os.getenv('dynaiot_PROCESSED_DIR', self.data.processed_directory)
+        self.data.reports_directory = os.getenv('dynaiot_REPORTS_DIR', self.data.reports_directory)
+        self.data.logs_directory = os.getenv('dynaiot_LOGS_DIR', self.data.logs_directory)
         
         # Web App Configuration
-        self.webapp.port = int(os.getenv('DYNOHOME_PORT', self.webapp.port))
-        self.webapp.host = os.getenv('DYNOHOME_HOST', self.webapp.host)
-        self.webapp.enable_debug = os.getenv('DYNOHOME_DEBUG', 'false').lower() == 'true'
+        self.webapp.port = int(os.getenv('dynaiot_PORT', self.webapp.port))
+        self.webapp.host = os.getenv('dynaiot_HOST', self.webapp.host)
+        self.webapp.enable_debug = os.getenv('dynaiot_DEBUG', 'false').lower() == 'true'
         
         # Security Configuration
-        self.security.enable_logging = os.getenv('DYNOHOME_ENABLE_LOGGING', 'true').lower() == 'true'
-        self.security.log_sensitive_data = os.getenv('DYNOHOME_LOG_SENSITIVE', 'false').lower() == 'true'
+        self.security.enable_logging = os.getenv('dynaiot_ENABLE_LOGGING', 'true').lower() == 'true'
+        self.security.log_sensitive_data = os.getenv('dynaiot_LOG_SENSITIVE', 'false').lower() == 'true'
         
         # Performance Configuration
-        self.performance.thread_pool_size = int(os.getenv('DYNOHOME_THREAD_POOL_SIZE', self.performance.thread_pool_size))
-        self.performance.cache_size_mb = int(os.getenv('DYNOHOME_CACHE_SIZE', self.performance.cache_size_mb))
+        self.performance.thread_pool_size = int(os.getenv('dynaiot_THREAD_POOL_SIZE', self.performance.thread_pool_size))
+        self.performance.cache_size_mb = int(os.getenv('dynaiot_CACHE_SIZE', self.performance.cache_size_mb))
 
     def _apply_config_data(self, config_data: Dict[str, Any]):
         """Apply configuration data from file"""
@@ -445,27 +445,27 @@ class DynaHomeConfig:
 # Global configuration instance
 _config_instance = None
 
-def get_config(environment: str = None) -> DynaHomeConfig:
+def get_config(environment: str = None) -> DynaIoTConfig:
     """Get the global configuration instance"""
     global _config_instance
     
     if _config_instance is None:
-        env = environment or os.getenv('DYNOHOME_ENV', 'development')
-        _config_instance = DynaHomeConfig(environment=env)
+        env = environment or os.getenv('dynaiot_ENV', 'development')
+        _config_instance = DynaIoTConfig(environment=env)
     
     return _config_instance
 
-def setup_config(config_file: str = None, environment: str = "development") -> DynaHomeConfig:
+def setup_config(config_file: str = None, environment: str = "development") -> DynaIoTConfig:
     """Setup the global configuration system"""
     global _config_instance
-    _config_instance = DynaHomeConfig(config_file, environment)
+    _config_instance = DynaIoTConfig(config_file, environment)
     return _config_instance
 
 
 # Usage example and testing
 if __name__ == "__main__":
     # Create sample configuration
-    config = DynaHomeConfig()
+    config = DynaIoTConfig()
     config.create_sample_config()
     
     # Test configuration loading
@@ -482,5 +482,5 @@ if __name__ == "__main__":
     print("Configuration backup created")
     
     # Test environment-specific settings
-    prod_config = DynaHomeConfig(environment="production")
+    prod_config = DynaIoTConfig(environment="production")
     print(f"Production debug mode: {prod_config.webapp.enable_debug}")

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-DynaHome Admin Interface Launcher
+DynaIoT Admin Interface Launcher
 Secure administrative access only
 """
 
@@ -16,21 +16,21 @@ sys.path.insert(0, str(project_root))
 def launch_admin_panel():
     """Launch the admin panel with security checks"""
     
-    print("🔐 DynaHome Administration Panel")
+    print("🔐 DynaIoT Administration Panel")
     print("=" * 40)
     
     # Security environment checks
-    if os.getenv('DYNOHOME_ENV') == 'production':
+    if os.getenv('dynaiot_ENV') == 'production':
         print("⚠️  PRODUCTION ENVIRONMENT DETECTED")
         print("Ensure secure network access only")
     
     # Check if admin credentials are set
-    admin_user = os.getenv('DYNOHOME_ADMIN_USER')
-    admin_hash = os.getenv('DYNOHOME_ADMIN_PASS_HASH')
+    admin_user = os.getenv('dynaiot_ADMIN_USER')
+    admin_hash = os.getenv('dynaiot_ADMIN_PASS_HASH')
     
     if not admin_user or not admin_hash:
         print("⚠️  Using default credentials")
-        print("Change DYNOHOME_ADMIN_USER and DYNOHOME_ADMIN_PASS_HASH environment variables")
+        print("Change dynaiot_ADMIN_USER and dynaiot_ADMIN_PASS_HASH environment variables")
     
     print("🚀 Launching admin interface...")
     print("🔗 Admin URL: http://localhost:8502")

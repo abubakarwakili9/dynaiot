@@ -31,7 +31,7 @@ if sys.platform.startswith('win'):
 try:
     from config import get_config, setup_config
     from logging_config import get_logger, setup_logging
-    from database import DynaHomeDatabase
+    from database import DynaIoTDatabase
     CONFIG_SYSTEMS_AVAILABLE = True
 except ImportError as e:
     CONFIG_SYSTEMS_AVAILABLE = False
@@ -57,7 +57,7 @@ except ImportError as e:
     scenario_import_error = e
 
 st.set_page_config(
-    page_title="DynaHome Admin Panel",
+    page_title="DynaIoT Admin Panel",
     page_icon="🔧",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -177,12 +177,12 @@ def initialize_admin_systems():
             logger.warning(f"Config systems not available: {config_import_error}")
             return None, None, logger
         
-        environment = os.getenv('DYNOHOME_ENV', 'development')
+        environment = os.getenv('dynaiot_ENV', 'development')
         config = setup_config(environment=environment)
         logger_system = setup_logging(config.get_configuration_summary())
-        logger = get_logger('dynohome.admin')
+        logger = get_logger('dynaiot.admin')
         
-        logger.info("=== DynaHome Admin Panel Starting ===")
+        logger.info("=== DynaIoT Admin Panel Starting ===")
         logger.info(f"Environment: {environment}")
         
         return config, logger_system, logger
@@ -198,9 +198,9 @@ def check_authentication():
     """Enhanced authentication system with session management"""
     
     # Authentication credentials
-    ADMIN_USERNAME = os.getenv('DYNOHOME_ADMIN_USER', 'admin')
-    ADMIN_PASSWORD_HASH = os.getenv('DYNOHOME_ADMIN_PASS_HASH', 
-                                   hashlib.sha256('dynohome2024'.encode()).hexdigest())
+    ADMIN_USERNAME = os.getenv('dynaiot_ADMIN_USER', 'admin')
+    ADMIN_PASSWORD_HASH = os.getenv('dynaiot_ADMIN_PASS_HASH', 
+                                   hashlib.sha256('dynaiot2024'.encode()).hexdigest())
     
     # Session timeout (30 minutes)
     SESSION_TIMEOUT = 30 * 60
@@ -221,7 +221,7 @@ def check_authentication():
     if not st.session_state.authenticated:
         st.markdown("""
         <div class="login-container">
-            <h2 style="text-align: center; color: #2c3e50;">🔐 DynaHome Administrator</h2>
+            <h2 style="text-align: center; color: #2c3e50;">🔐 DynaIoT Administrator</h2>
             <p style="text-align: center; color: #7f8c8d;">Secure access to system controls</p>
         </div>
         """, unsafe_allow_html=True)
@@ -275,7 +275,7 @@ def check_authentication():
         st.markdown("""
         <div class="security-warning">
             <h4>🔒 Security Notice</h4>
-            <p><strong>Default credentials:</strong> admin / dynohome2024</p>
+            <p><strong>Default credentials:</strong> admin / dynaiot2024</p>
             <p><strong>⚠️ WARNING:</strong> Change default credentials in production!</p>
             <p><strong>Session timeout:</strong> 30 minutes</p>
         </div>
@@ -289,7 +289,7 @@ def check_authentication():
         
         with col2:
             if st.button("🔧 Request Access", use_container_width=True):
-                st.info("Contact administrator at: admin@dynohome.org")
+                st.info("Contact administrator at: admin@dynaiot.org")
         
         return False
     
@@ -306,7 +306,7 @@ def show_admin_header():
     <div class="admin-header">
         <div style="display: flex; justify-content: space-between; align-items: center;">
             <div>
-                <h1 style="margin: 0;">🔧 DynaHome Administration</h1>
+                <h1 style="margin: 0;">🔧 DynaIoT Administration</h1>
                 <p style="margin: 0; opacity: 0.9;">Secure system management and monitoring</p>
             </div>
             <div style="text-align: right;">
@@ -375,7 +375,7 @@ def show_admin_sidebar():
         
         # Database check
         try:
-            db = DynaHomeDatabase()
+            db = DynaIoTDatabase()
             st.write("✅ Database: OK")
         except:
             st.write("❌ Database: FAIL")
@@ -639,8 +639,8 @@ def show_dataset_management():
         col1, col2 = st.columns(2)
         
         with col1:
-            base_name = st.text_input("Dataset Base Name:", value="dynohome_iot_security")
-            title = st.text_input("Dataset Title:", value="DynaHome IoT Security Dataset")
+            base_name = st.text_input("Dataset Base Name:", value="dynaiot_iot_security")
+            title = st.text_input("Dataset Title:", value="DynaIoT IoT Security Dataset")
             description = st.text_area("Description:", 
                 value="Comprehensive IoT security dataset with real-world attack scenarios")
         
@@ -797,7 +797,7 @@ def upload_manual_dataset(uploaded_file, base_name, title, description, quality_
         }
         
         # Save to database with versioning
-        db = DynaHomeDatabase()
+        db = DynaIoTDatabase()
         dataset_id, version = db.save_dataset_with_versioning(dataset_info)
         
         st.success(f"Dataset uploaded successfully!")
@@ -860,15 +860,15 @@ def create_updated_dataset():
         datasets_dir.mkdir(parents=True, exist_ok=True)
         
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        filename = f"dynohome_comprehensive_{timestamp}.csv"
+        filename = f"dynaiot_comprehensive_{timestamp}.csv"
         file_path = datasets_dir / filename
         
         df.to_csv(file_path, index=False)
         
         # Create dataset info
         dataset_info = {
-            'base_name': 'dynohome_comprehensive',
-            'title': 'DynaHome Comprehensive IoT Security Dataset',
+            'base_name': 'dynaiot_comprehensive',
+            'title': 'DynaIoT Comprehensive IoT Security Dataset',
             'description': f'Updated dataset with {len(threats)} threats and {len(scenarios)} attack scenarios',
             'file_path': str(file_path),
             'file_size_mb': file_path.stat().st_size / (1024 * 1024),
@@ -883,7 +883,7 @@ def create_updated_dataset():
         }
         
         # Save with versioning
-        db = DynaHomeDatabase()
+        db = DynaIoTDatabase()
         dataset_id, version = db.save_dataset_with_versioning(dataset_info)
         
         progress.complete(True, f"Created dataset version {version}")
@@ -936,7 +936,7 @@ def display_current_datasets():
     st.subheader("📊 Current Datasets")
     
     try:
-        db = DynaHomeDatabase()
+        db = DynaIoTDatabase()
         datasets = db.get_public_datasets(include_all_versions=True)
         
         if not datasets:
@@ -1022,7 +1022,7 @@ def delete_dataset_version(dataset_id):
             
             # Try to remove from database
             try:
-                db = DynaHomeDatabase()
+                db = DynaIoTDatabase()
                 # Note: This would need a proper delete method in the database class
                 st.warning("Database deletion not implemented - removed from session only")
             except Exception as db_error:
@@ -1463,7 +1463,7 @@ def generate_attack_scenarios_admin(max_scenarios, complexity_level, target_devi
             
             # Save to database with error handling
             try:
-                db = DynaHomeDatabase()
+                db = DynaIoTDatabase()
                 for scenario in scenarios:
                     scenario_record = {
                         'id': scenario['scenario_id'],
@@ -1663,7 +1663,7 @@ def export_system_report():
         st.download_button(
             label="📋 Download System Report",
             data=report_json,
-            file_name=f"dynohome_system_report_{datetime.now().strftime('%Y%m%d_%H%M%S')}.json",
+            file_name=f"dynaiot_system_report_{datetime.now().strftime('%Y%m%d_%H%M%S')}.json",
             mime="application/json"
         )
         
@@ -1703,7 +1703,7 @@ def run_system_health_check():
     
     # Check 3: Database - simplified check without migration call
     try:
-        db = DynaHomeDatabase()
+        db = DynaIoTDatabase()
         
         # Test basic connectivity
         with sqlite3.connect(db.db_path) as conn:
@@ -1749,7 +1749,7 @@ def run_system_health_check():
     if "Database" in health_status:
         with st.expander("Database Details"):
             try:
-                db = DynaHomeDatabase()
+                db = DynaIoTDatabase()
                 with sqlite3.connect(db.db_path) as conn:
                     # Check table structure
                     cursor = conn.execute("PRAGMA table_info(datasets)")
@@ -1799,7 +1799,7 @@ def run_system_health_check():
 def clear_database():
     """Clear all data from database tables"""
     try:
-        db = DynaHomeDatabase()
+        db = DynaIoTDatabase()
         with sqlite3.connect(db.db_path) as conn:
             conn.execute("DELETE FROM datasets")
             conn.execute("DELETE FROM downloads")
@@ -1813,7 +1813,7 @@ def clear_database():
 def recreate_database():
     """Recreate database with fresh schema"""
     try:
-        db = DynaHomeDatabase()
+        db = DynaIoTDatabase()
         
         # Backup existing data first
         backup_data = []
@@ -1829,7 +1829,7 @@ def recreate_database():
             Path(db.db_path).unlink()
         
         # Create new database
-        new_db = DynaHomeDatabase()
+        new_db = DynaIoTDatabase()
         
         st.success(f"Database recreated successfully!")
         if backup_data:
@@ -1843,7 +1843,7 @@ def recreate_database():
 def show_database_schema():
     """Show current database schema"""
     try:
-        db = DynaHomeDatabase()
+        db = DynaIoTDatabase()
         with sqlite3.connect(db.db_path) as conn:
             cursor = conn.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='datasets'")
             schema = cursor.fetchone()

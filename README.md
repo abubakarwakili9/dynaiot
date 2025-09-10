@@ -1,4 +1,4 @@
-# DynaHome: AI-Powered IoT Security Dataset Generation Framework
+# DynaIoT: AI-Powered IoT Security Dataset Generation Framework
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![Streamlit](https://img.shields.io/badge/streamlit-1.28+-red.svg)](https://streamlit.io/)
@@ -6,7 +6,7 @@
 
 ## Overview
 
-DynaHome is an innovative research framework that addresses the critical challenge of outdated datasets in IoT security research. By leveraging artificial intelligence and real-time threat intelligence, the system automatically generates up-to-date security datasets, reducing generation costs from $50,000 to approximately $50 while maintaining research-grade quality.
+DynaIoT is an innovative research framework that addresses the critical challenge of outdated datasets in IoT security research. By leveraging artificial intelligence and real-time threat intelligence, the system automatically generates up-to-date security datasets, reducing generation costs from $50,000 to approximately $50 while maintaining research-grade quality.
 
 ### Key Innovation
 - **87% accuracy** in AI-powered IoT threat classification
@@ -25,8 +25,8 @@ DynaHome is an innovative research framework that addresses the critical challen
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/dynohome.git
-   cd dynohome
+   git clone https://github.com/your-username/dynaiot.git
+   cd dynaiot
    ```
 
 2. **Install dependencies:**
@@ -83,7 +83,7 @@ python main.py --generate-dataset --device-type smart_camera --samples 1000
 ## Project Structure
 
 ```
-DynaHome/
+DynaIoT/
 ├── README.md                 # This file
 ├── requirements.txt          # Python dependencies
 ├── main.py                  # Command-line interface
@@ -125,11 +125,11 @@ DynaHome/
 
 3. **Download and Use Datasets:**
    ```python
-   # Example: Load a downloaded DynaHome dataset
+   # Example: Load a downloaded DynaIoT dataset
    import pandas as pd
    
    # Load the CSV file
-   data = pd.read_csv('dynohome_comprehensive_v2.1.csv')
+   data = pd.read_csv('dynaiot_comprehensive_v2.1.csv')
    
    # Explore the data
    print(f"Dataset shape: {data.shape}")
@@ -152,8 +152,8 @@ from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import classification_report
 
-# Load DynaHome dataset
-data = pd.read_csv('dynohome_dataset.csv')
+# Load DynaIoT dataset
+data = pd.read_csv('dynaiot_dataset.csv')
 
 # Prepare features and labels
 features = ['packet_size', 'port', 'flow_label']  # Adjust based on your dataset
@@ -177,8 +177,8 @@ print(classification_report(y_test, predictions))
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# Load and analyze DynaHome dataset
-data = pd.read_csv('dynohome_dataset.csv')
+# Load and analyze DynaIoT dataset
+data = pd.read_csv('dynaiot_dataset.csv')
 
 # Device type distribution
 device_counts = data['device_type'].value_counts()
@@ -216,7 +216,7 @@ If you have admin access:
 - Download existing datasets for ML model training
 - Analyze IoT attack patterns and device behaviors
 - Compare with other IoT security datasets
-- Cite DynaHome in academic papers
+- Cite DynaIoT in academic papers
 
 **For Students:**
 - Learn about IoT security threats
@@ -245,16 +245,16 @@ If you have admin access:
 
 ## Academic Citation
 
-If you use DynaHome in your research, please cite:
+If you use DynaIoT in your research, please cite:
 
 ```bibtex
-@inproceedings{dynohome2024,
-  title={DynaHome: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence},
+@inproceedings{dynaiot2024,
+  title={DynaIoT: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence},
   author={[Your Name] and [Co-authors]},
   booktitle={Proceedings of ACM Conference on Computer and Communications Security (CCS)},
   year={2024},
   publisher={ACM},
-  url={https://github.com/your-username/dynohome}
+  url={https://github.com/your-username/dynaiot}
 }
 ```
 
@@ -288,17 +288,17 @@ Special thanks to our industry partners: AWS, NVIDIA, Microsoft Research, and th
 
 ## Contact
 
-- **Research Inquiries**: research@dynohome.org
-- **Technical Support**: support@dynohome.org
-- **Collaboration**: partnerships@dynohome.org
+- **Research Inquiries**: research@dynaiot.org
+- **Technical Support**: support@dynaiot.org
+- **Collaboration**: partnerships@dynaiot.org
 - **Project Lead**: [Your Name] - [your.email@university.edu]
 
 ## Links
 
-- **📊 Live Demo**: [https://dynohome.streamlit.app](https://dynohome.streamlit.app)
-- **📖 Documentation**: [https://docs.dynohome.org](https://docs.dynohome.org)
+- **📊 Live Demo**: [https://dynaiot.streamlit.app](https://dynaiot.streamlit.app)
+- **📖 Documentation**: [https://docs.dynaiot.org](https://docs.dynaiot.org)
 - **📰 Research Paper**: [https://arxiv.org/abs/your-paper](https://arxiv.org/abs/your-paper)
-- **💬 Discord Community**: [https://discord.gg/dynohome](https://discord.gg/dynohome)
+- **💬 Discord Community**: [https://discord.gg/dynaiot](https://discord.gg/dynaiot)
 
 ---
 

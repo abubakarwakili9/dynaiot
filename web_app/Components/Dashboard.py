@@ -17,7 +17,7 @@ parent_dir = current_dir.parent
 sys.path.append(str(parent_dir))
 
 st.set_page_config(
-    page_title="DynaHome Dashboard",
+    page_title="DynaIoT Dashboard",
     page_icon="📊",
     layout="wide"
 )
@@ -628,7 +628,7 @@ def show_api_status():
 
 def main():
     """Main dashboard function"""
-    st.title("📊 DynaHome Real-time Dashboard")
+    st.title("📊 DynaIoT Real-time Dashboard")
     
     # Auto-refresh option
     col1, col2, col3 = st.columns([2, 1, 1])

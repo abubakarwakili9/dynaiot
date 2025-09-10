@@ -449,11 +449,11 @@ class CompleteThreatPipeline:
     def _load_default_config(self) -> Dict:
         """Load default configuration with environment variable support"""
         return {
-            'component_timeout': int(os.getenv('DYNOHOME_COMPONENT_TIMEOUT', '120')),
-            'max_processing_errors': float(os.getenv('DYNOHOME_MAX_ERROR_RATE', '0.1')),
-            'enable_fallback': os.getenv('DYNOHOME_ENABLE_FALLBACK', 'true').lower() == 'true',
-            'batch_size': int(os.getenv('DYNOHOME_BATCH_SIZE', '10')),
-            'memory_limit_mb': int(os.getenv('DYNOHOME_MEMORY_LIMIT', '2048'))
+            'component_timeout': int(os.getenv('dynaiot_COMPONENT_TIMEOUT', '120')),
+            'max_processing_errors': float(os.getenv('dynaiot_MAX_ERROR_RATE', '0.1')),
+            'enable_fallback': os.getenv('dynaiot_ENABLE_FALLBACK', 'true').lower() == 'true',
+            'batch_size': int(os.getenv('dynaiot_BATCH_SIZE', '10')),
+            'memory_limit_mb': int(os.getenv('dynaiot_MEMORY_LIMIT', '2048'))
         }
 
     def _initialize_components(self):
@@ -965,7 +965,7 @@ class CompleteThreatPipeline:
 
 # Main execution script
 if __name__ == "__main__":
-    logger.info("DynaHome AI-Enhanced Threat Intelligence Pipeline")
+    logger.info("DynaIoT AI-Enhanced Threat Intelligence Pipeline")
     logger.info("=" * 60)
     
     try:

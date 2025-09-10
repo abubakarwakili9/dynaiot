@@ -27,8 +27,8 @@ def test_logging():
 
 def test_database():
     try:
-        from database import DynaHomeDatabase
-        db = DynaHomeDatabase(":memory:")
+        from database import DynaIoTDatabase
+        db = DynaIoTDatabase(":memory:")
         print("✅ Database system working")
         return True
     except Exception as e:
@@ -46,7 +46,7 @@ def test_core_modules():
         return False
 
 if __name__ == "__main__":
-    print("Testing DynaHome Integration...")
+    print("Testing DynaIoT Integration...")
     print("=" * 40)
     
     tests = [test_config, test_logging, test_database, test_core_modules]

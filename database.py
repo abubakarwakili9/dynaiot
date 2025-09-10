@@ -5,8 +5,8 @@ from pathlib import Path
 from datetime import datetime
 from typing import Dict, List, Optional
 
-class DynaHomeDatabase:
-    def __init__(self, db_path: str = "data/dynohome.db"):
+class DynaIoTDatabase:
+    def __init__(self, db_path: str = "data/dynaiot.db"):
         self.db_path = Path(db_path)
         self.db_path.parent.mkdir(parents=True, exist_ok=True)
         self.init_database()

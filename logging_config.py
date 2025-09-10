@@ -1,4 +1,4 @@
-# logging_config.py - Comprehensive logging system for DynaHome
+# logging_config.py - Comprehensive logging system for DynaIoT
 import logging
 import logging.handlers
 import json
@@ -10,7 +10,7 @@ import threading
 import time
 from collections import defaultdict, deque
 
-class DynaHomeLogger:
+class DynaIoTLogger:
     """Enhanced logging system with metrics tracking and error analysis"""
     
     def __init__(self, config: Optional[Dict] = None):
@@ -31,8 +31,8 @@ class DynaHomeLogger:
         self.metrics_thread = threading.Thread(target=self._metrics_collector, daemon=True)
         self.metrics_thread.start()
         
-        self.logger = logging.getLogger('dynohome.main')
-        self.logger.info("DynaHome logging system initialized")
+        self.logger = logging.getLogger('dynaiot.main')
+        self.logger.info("DynaIoT logging system initialized")
 
     def _load_default_config(self) -> Dict:
         """Load default logging configuration"""
@@ -70,7 +70,7 @@ class DynaHomeLogger:
 
     def _setup_application_logger(self):
         """Set up main application logger"""
-        logger = logging.getLogger('dynohome.main')
+        logger = logging.getLogger('dynaiot.main')
         logger.setLevel(getattr(logging, self.config['log_level']))
         
         # Clear existing handlers
@@ -101,7 +101,7 @@ class DynaHomeLogger:
 
     def _setup_pipeline_logger(self):
         """Set up pipeline operations logger"""
-        logger = logging.getLogger('dynohome.pipeline')
+        logger = logging.getLogger('dynaiot.pipeline')
         logger.setLevel(logging.INFO)
         logger.handlers = []
         
@@ -119,7 +119,7 @@ class DynaHomeLogger:
 
     def _setup_user_logger(self):
         """Set up user interaction logger"""
-        logger = logging.getLogger('dynohome.user')
+        logger = logging.getLogger('dynaiot.user')
         logger.setLevel(logging.INFO)
         logger.handlers = []
         
@@ -137,7 +137,7 @@ class DynaHomeLogger:
 
     def _setup_performance_logger(self):
         """Set up performance metrics logger"""
-        logger = logging.getLogger('dynohome.performance')
+        logger = logging.getLogger('dynaiot.performance')
         logger.setLevel(logging.INFO)
         logger.handlers = []
         
@@ -157,7 +157,7 @@ class DynaHomeLogger:
 
     def _setup_error_logger(self):
         """Set up error tracking logger"""
-        logger = logging.getLogger('dynohome.error')
+        logger = logging.getLogger('dynaiot.error')
         logger.setLevel(logging.ERROR)
         logger.handlers = []
         
@@ -175,7 +175,7 @@ class DynaHomeLogger:
 
     def _setup_security_logger(self):
         """Set up security events logger"""
-        logger = logging.getLogger('dynohome.security')
+        logger = logging.getLogger('dynaiot.security')
         logger.setLevel(logging.WARNING)
         logger.handlers = []
         
@@ -193,7 +193,7 @@ class DynaHomeLogger:
 
     def log_threat_processing(self, cve_count: int, iot_found: int, processing_time: float, errors: int = 0):
         """Log threat processing metrics"""
-        logger = logging.getLogger('dynohome.pipeline')
+        logger = logging.getLogger('dynaiot.pipeline')
         
         metrics = {
             'operation': 'threat_processing',
@@ -221,7 +221,7 @@ class DynaHomeLogger:
 
     def log_dataset_generation(self, config: Dict, quality_score: float, file_size: int, generation_time: float):
         """Log dataset generation metrics"""
-        logger = logging.getLogger('dynohome.pipeline')
+        logger = logging.getLogger('dynaiot.pipeline')
         
         metrics = {
             'operation': 'dataset_generation',
@@ -248,7 +248,7 @@ class DynaHomeLogger:
 
     def log_user_action(self, action: str, details: Dict[str, Any] = None):
         """Log user interactions"""
-        logger = logging.getLogger('dynohome.user')
+        logger = logging.getLogger('dynaiot.user')
         
         log_entry = {
             'action': action,
@@ -264,7 +264,7 @@ class DynaHomeLogger:
 
     def log_error(self, error_type: str, error_message: str, context: Dict[str, Any] = None):
         """Log errors with context"""
-        logger = logging.getLogger('dynohome.error')
+        logger = logging.getLogger('dynaiot.error')
         
         error_entry = {
             'error_type': error_type,
@@ -286,7 +286,7 @@ class DynaHomeLogger:
 
     def log_security_event(self, event_type: str, severity: str, details: Dict[str, Any] = None):
         """Log security-related events"""
-        logger = logging.getLogger('dynohome.security')
+        logger = logging.getLogger('dynaiot.security')
         
         security_entry = {
             'event_type': event_type,
@@ -304,7 +304,7 @@ class DynaHomeLogger:
 
     def log_performance_metric(self, operation: str, duration: float, success: bool, metadata: Dict[str, Any] = None):
         """Log performance metrics"""
-        logger = logging.getLogger('dynohome.performance')
+        logger = logging.getLogger('dynaiot.performance')
         
         perf_entry = {
             'operation': operation,
@@ -322,7 +322,7 @@ class DynaHomeLogger:
 
     def _trigger_error_alert(self, error_type: str, count: int):
         """Trigger alert for high error frequency"""
-        logger = logging.getLogger('dynohome.main')
+        logger = logging.getLogger('dynaiot.main')
         logger.critical(f"Error threshold exceeded: {error_type} occurred {count} times")
         
         # You could extend this to send notifications, emails, etc.
@@ -339,7 +339,7 @@ class DynaHomeLogger:
 
     def _log_periodic_metrics(self):
         """Log periodic system metrics"""
-        logger = logging.getLogger('dynohome.performance')
+        logger = logging.getLogger('dynaiot.performance')
         
         with self.metrics_lock:
             current_metrics = dict(self.metrics)
@@ -437,11 +437,11 @@ class DynaHomeLogger:
 # Global logger instance
 _logger_instance = None
 
-def get_logger_system() -> DynaHomeLogger:
-    """Get the global DynaHomeLogger instance for metrics tracking"""
+def get_logger_system() -> DynaIoTLogger:
+    """Get the global DynaIoTLogger instance for metrics tracking"""
     global _logger_instance
     if _logger_instance is None:
-        _logger_instance = DynaHomeLogger()
+        _logger_instance = DynaIoTLogger()
     return _logger_instance
 
 def get_logger(name: str = None):
@@ -450,7 +450,7 @@ def get_logger(name: str = None):
     This provides compatibility with your web app's expected interface
     """
     if name is None:
-        name = 'dynohome.main'
+        name = 'dynaiot.main'
     
     # Ensure the logger is properly configured
     logger = logging.getLogger(name)
@@ -466,10 +466,10 @@ def get_logger(name: str = None):
     
     return logger
 
-def setup_logging(config_summary: Dict = None) -> DynaHomeLogger:
+def setup_logging(config_summary: Dict = None) -> DynaIoTLogger:
     """
     Setup the comprehensive logging system
-    Returns the DynaHomeLogger instance for metrics tracking
+    Returns the DynaIoTLogger instance for metrics tracking
     """
     global _logger_instance
     
@@ -488,7 +488,7 @@ def setup_logging(config_summary: Dict = None) -> DynaHomeLogger:
     else:
         logging_config = None
     
-    _logger_instance = DynaHomeLogger(logging_config)
+    _logger_instance = DynaIoTLogger(logging_config)
     return _logger_instance
 
 

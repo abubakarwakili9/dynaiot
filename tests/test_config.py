@@ -11,11 +11,11 @@ def test_configuration():
     
     try:
         # Test 1: Import config module
-        from config import DynaHomeConfig, get_config
+        from config import DynaIoTConfig, get_config
         print("✅ Config module imported successfully")
         
         # Test 2: Create config instance
-        config = DynaHomeConfig(environment="development")
+        config = DynaIoTConfig(environment="development")
         print("✅ Config instance created")
         
         # Test 3: Test configuration values

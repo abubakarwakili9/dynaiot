@@ -98,7 +98,7 @@ class GeneratedAttackScenario:
 
 # Configure Streamlit page
 st.set_page_config(
-    page_title="DynaHome: AI-Powered IoT Security Framework",
+    page_title="DynaIoT: AI-Powered IoT Security Framework",
     page_icon="🏠",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -172,14 +172,14 @@ def initialize_app_systems():
             return None, None, logger
         
         # Detect environment
-        environment = os.getenv('DYNOHOME_ENV', 'development')
+        environment = os.getenv('dynaiot_ENV', 'development')
         
         # Initialize config and logging
         config = setup_config(environment=environment)
         logger_system = setup_logging(config.get_configuration_summary())
-        logger = get_logger('dynohome.webapp')
+        logger = get_logger('dynaiot.webapp')
         
-        logger.info("=== DynaHome Web App Starting ===")
+        logger.info("=== DynaIoT Web App Starting ===")
         logger.info(f"Environment: {environment}")
         logger.info("Configuration and logging systems initialized successfully")
         
@@ -885,7 +885,7 @@ def create_dataset_from_scenarios(scenarios):
 
 def show_home_page():
     """Home page with overview and quick actions"""
-    st.title("🏠 DynaHome: AI-Powered IoT Security Framework")
+    st.title("🏠 DynaIoT: AI-Powered IoT Security Framework")
     st.markdown("*Automatically convert threat intelligence into synthetic attack datasets using AI*")
     
     # Show configuration status
@@ -1284,7 +1284,7 @@ def main():
                     return
         
         # Sidebar navigation with status
-        st.sidebar.title("🏠 DynaHome Navigation")
+        st.sidebar.title("🏠 DynaIoT Navigation")
         
         # Show module availability status
         if not MODULES_AVAILABLE:

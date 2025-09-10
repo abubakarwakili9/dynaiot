@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-DynoHome Project - Main Startup Script
+dynaiot Project - Main Startup Script
 AI-Powered IoT Security Framework with Threat Intelligence and Dataset Generation
 """
 
@@ -32,10 +32,10 @@ def initialize_core_systems():
         raise ImportError(f"Required config/logging modules not available: {import_error}")
     
     try:
-        print("🔧 Initializing DynoHome configuration system...")
+        print("🔧 Initializing dynaiot configuration system...")
         
         # Detect environment from env var or default to development
-        environment = os.getenv('DYNOHOME_ENV', 'development')
+        environment = os.getenv('dynaiot_ENV', 'development')
         print(f"📋 Environment: {environment}")
         
         # Setup configuration system
@@ -48,8 +48,8 @@ def initialize_core_systems():
         
         # Get application logger
         import logging
-        logger = logging.getLogger('dynohome.main')
-        logger.info("=== DynoHome Project Starting ===")
+        logger = logging.getLogger('dynaiot.main')
+        logger.info("=== dynaiot Project Starting ===")
         logger.info(f"Project root: {project_root}")
         logger.info(f"Environment: {environment}")
         logger.info("Core systems initialized successfully")
@@ -87,7 +87,7 @@ def ensure_directories(config, logger):
 def import_pipeline_modules(logger):
     """Import and validate pipeline modules"""
     try:
-        logger.info("Importing DynoHome pipeline modules...")
+        logger.info("Importing dynaiot pipeline modules...")
         
         # Import core pipeline modules
         from ai_pipeline import CompleteThreatPipeline, AIModelError
@@ -134,17 +134,17 @@ def initialize_pipeline_components(config, logger_system, logger, modules):
         
         # Initialize threat collector with config
         import logging
-        threat_collector_logger = logging.getLogger('dynohome.pipeline.collector')
+        threat_collector_logger = logging.getLogger('dynaiot.pipeline.collector')
         threat_collector = ThreatCollector()
         logger.info("✅ Threat collector initialized")
         
         # Initialize AI classifier
-        classifier_logger = logging.getLogger('dynohome.pipeline.classifier')
+        classifier_logger = logging.getLogger('dynaiot.pipeline.classifier')
         ai_classifier = IoTThreatClassifier()
         logger.info("✅ AI classifier initialized")
         
         # Initialize complete pipeline
-        pipeline_logger = logging.getLogger('dynohome.pipeline.main')
+        pipeline_logger = logging.getLogger('dynaiot.pipeline.main')
         complete_pipeline = CompleteThreatPipeline()
         logger.info("✅ Complete AI pipeline initialized")
         
@@ -216,9 +216,9 @@ def setup_signal_handlers(logger):
 
 def run_cli_mode(config, logger_system, logger, components):
     """Run in CLI mode for testing/debugging"""
-    logger.info("Starting DynoHome in CLI mode")
+    logger.info("Starting dynaiot in CLI mode")
     
-    print("\n🏠 DynoHome - CLI Mode")
+    print("\n🏠 dynaiot - CLI Mode")
     print("=" * 50)
     print(f"Environment: {config.environment}")
     print(f"Pipeline Status: {components['health_status'].get('status', 'unknown')}")
@@ -278,7 +278,7 @@ def run_cli_mode(config, logger_system, logger, components):
             
             elif choice == "4":
                 print("📄 Exporting logs...")
-                export_file = f"dynohome_logs_export_{int(time.time())}.json"
+                export_file = f"dynaiot_logs_export_{int(time.time())}.json"
                 if logger_system.export_logs(export_file, hours_back=24):
                     print(f"✅ Logs exported to: {export_file}")
                 else:
@@ -328,7 +328,7 @@ def run_cli_mode(config, logger_system, logger, components):
 
 def run_web_mode(config, logger_system, logger, components):
     """Launch the Streamlit web application"""
-    logger.info("Starting DynoHome web application...")
+    logger.info("Starting dynaiot web application...")
     
     try:
         import subprocess
@@ -336,7 +336,7 @@ def run_web_mode(config, logger_system, logger, components):
         
         # Store components in environment for web app access
         # Note: This is a simplified approach - in production you might use a different method
-        os.environ['DYNOHOME_PIPELINE_READY'] = 'true'
+        os.environ['dynaiot_PIPELINE_READY'] = 'true'
         
         print("🌐 Launching web interface...")
         print(f"🔗 URL: http://{config.webapp.host}:{config.webapp.port}")
@@ -367,7 +367,7 @@ def run_web_mode(config, logger_system, logger, components):
 def main():
     """Main application entry point"""
     
-    print("🏠 DynoHome: AI-Powered IoT Security Framework")
+    print("🏠 dynaiot: AI-Powered IoT Security Framework")
     print("=" * 60)
     
     try:
@@ -387,7 +387,7 @@ def main():
         components = initialize_pipeline_components(config, logger_system, logger, modules)
         
         # Log successful initialization
-        logger.info("✅ DynoHome initialized successfully!")
+        logger.info("✅ dynaiot initialized successfully!")
         logger_system.log_user_action("application_startup", {
             "environment": config.environment,
             "components_loaded": list(components.keys()),
@@ -406,7 +406,7 @@ def main():
         
     except Exception as e:
         if 'logger' in locals():
-            logger.critical(f"Failed to initialize DynoHome: {e}")
+            logger.critical(f"Failed to initialize dynaiot: {e}")
             logger.exception("Full initialization error traceback:")
         else:
             print(f"⚠ Critical initialization error: {e}")
@@ -418,7 +418,7 @@ if __name__ == "__main__":
     # Parse command line arguments
     import argparse
     
-    parser = argparse.ArgumentParser(description="DynoHome: AI-Powered IoT Security Framework")
+    parser = argparse.ArgumentParser(description="dynaiot: AI-Powered IoT Security Framework")
     parser.add_argument("--mode", choices=["web", "cli"], default="web", 
                        help="Run mode: web interface or CLI")
     parser.add_argument("--env", default=None,
@@ -430,7 +430,7 @@ if __name__ == "__main__":
     
     # Set environment if specified
     if args.env:
-        os.environ['DYNOHOME_ENV'] = args.env
+        os.environ['dynaiot_ENV'] = args.env
     
     # Initialize application
     app_state = main()

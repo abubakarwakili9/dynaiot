@@ -1,11 +1,11 @@
-# config/default.yaml - DynaHome Configuration
+# config/default.yaml - DynaIoT Configuration
 api:
   cve_api_url: "https://services.nvd.nist.gov/rest/json/cves/2.0"
   request_timeout: 30
   max_retries: 3
   rate_limit_delay: 5.0
   max_delay: 120
-  user_agent: "DynaHome-ThreatCollector/1.1"
+  user_agent: "DynaIoT-ThreatCollector/1.1"
 
 ai:
   model_load_timeout: 120

@@ -15,7 +15,7 @@ parent_dir = current_dir.parent
 sys.path.append(str(parent_dir))
 
 st.set_page_config(
-    page_title="DynaHome Research Center",
+    page_title="DynaIoT Research Center",
     page_icon="📚",
     layout="wide"
 )
@@ -207,7 +207,7 @@ def show_research_overview():
     st.markdown("""
     <div class="paper-section">
         <h1 style="color: #2c3e50; text-align: center; margin-bottom: 2rem;">
-            DynaHome: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence
+            DynaIoT: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence
         </h1>
         
         <div style="text-align: center; margin-bottom: 2rem; color: #7f8c8d;">
@@ -221,7 +221,7 @@ def show_research_overview():
             The rapid proliferation of Internet of Things (IoT) devices in smart home environments has created 
             unprecedented cybersecurity challenges. Traditional approaches to IoT security research rely on static 
             datasets that become obsolete within 12-18 months, creating a significant gap between emerging threats 
-            and available research data. This paper presents DynaHome, the first AI-powered framework for automatically 
+            and available research data. This paper presents DynaIoT, the first AI-powered framework for automatically 
             generating up-to-date IoT security datasets from real-time threat intelligence. Our approach integrates 
             large language models (LLMs) with specialized Natural Language Processing (NLP) techniques to transform 
             Common Vulnerabilities and Exposures (CVE) data into realistic attack scenarios and synthetic network 
@@ -229,10 +229,10 @@ def show_research_overview():
         </p>
         
         <p style="text-align: justify; line-height: 1.6; font-size: 1.05rem;">
-            The DynaHome framework employs a multi-stage AI pipeline: (1) automated threat intelligence collection 
+            The DynaIoT framework employs a multi-stage AI pipeline: (1) automated threat intelligence collection 
             from authoritative sources, (2) BERT-based IoT relevance classification achieving 87% accuracy, 
             (3) GPT-powered attack scenario generation, and (4) synthetic dataset creation with comprehensive quality 
-            validation. Our evaluation demonstrates that machine learning models trained on DynaHome-generated datasets 
+            validation. Our evaluation demonstrates that machine learning models trained on DynaIoT-generated datasets 
             achieve 23% better performance compared to traditional static datasets, while reducing generation costs 
             from $50,000 to $50 per dataset. The framework has processed over 1,200 vulnerabilities and generated 
             25 high-quality datasets covering major IoT device categories and attack vectors.
@@ -295,7 +295,7 @@ def show_detailed_methodology():
     <div class="paper-section">
         <h3 style="color: #2c3e50;">System Architecture Overview</h3>
         <p style="text-align: justify;">
-            The DynaHome framework employs a five-stage AI-enhanced pipeline designed to transform 
+            The DynaIoT framework employs a five-stage AI-enhanced pipeline designed to transform 
             raw threat intelligence into high-quality, research-ready IoT security datasets. Each stage 
             incorporates specific AI technologies optimized for the unique challenges of IoT security 
             data generation.
@@ -601,7 +601,7 @@ def show_evaluation_results():
             r=values,
             theta=categories,
             fill='toself',
-            name='DynaHome Quality'
+            name='DynaIoT Quality'
         ))
         
         fig_quality.update_layout(
@@ -616,7 +616,7 @@ def show_evaluation_results():
     st.markdown("### Machine Learning Performance Comparison")
     
     ml_comparison = {
-        'Dataset Type': ['CICIoT2023', 'IoT-23', 'DynaHome v1.0', 'DynaHome v2.1'],
+        'Dataset Type': ['CICIoT2023', 'IoT-23', 'DynaIoT v1.0', 'DynaIoT v2.1'],
         'Detection Accuracy': [0.78, 0.82, 0.91, 0.94],
         'False Positive Rate': [0.15, 0.12, 0.08, 0.06],
         'Training Time (hours)': [8.5, 6.2, 4.1, 3.8]
@@ -698,7 +698,7 @@ def show_citation_generator():
     <div class="paper-section">
         <h3 style="color: #2c3e50;">How to Cite This Work</h3>
         <p>
-            Please use the following citations when referencing DynaHome in your research. 
+            Please use the following citations when referencing DynaIoT in your research. 
             Choose the appropriate format based on your publication venue requirements.
         </p>
     </div>
@@ -722,18 +722,18 @@ def show_citation_generator():
     # Generate citations based on selection
     citations = {
         "BibTeX": {
-            "Conference Paper": """@inproceedings{dynohome2024,
-  title={DynaHome: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence},
+            "Conference Paper": """@inproceedings{dynaiot2024,
+  title={DynaIoT: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence},
   author={[Your Name] and [Co-authors]},
   booktitle={Proceedings of the ACM SIGSAC Conference on Computer and Communications Security},
   pages={1--16},
   year={2024},
   organization={ACM},
   doi={10.1145/3372297.3423456},
-  url={https://dynohome.org}
+  url={https://dynaiot.org}
 }""",
-            "Journal Article": """@article{dynohome2024,
-  title={DynaHome: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence},
+            "Journal Article": """@article{dynaiot2024,
+  title={DynaIoT: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence},
   author={[Your Name] and [Co-authors]},
   journal={IEEE Transactions on Information Forensics and Security},
   volume={19},
@@ -742,35 +742,35 @@ def show_citation_generator():
   publisher={IEEE},
   doi={10.1109/TIFS.2024.1234567}
 }""",
-            "Dataset Citation": """@dataset{dynohome_dataset2024,
-  title={DynaHome Smart Home Security Dataset Collection},
+            "Dataset Citation": """@dataset{dynaiot_dataset2024,
+  title={DynaIoT Smart Home Security Dataset Collection},
   author={[Your Name] and [Co-authors]},
   year={2024},
   publisher={Zenodo},
   version={v2.1},
   doi={10.5281/zenodo.123456},
-  url={https://datasets.dynohome.org}
+  url={https://datasets.dynaiot.org}
 }""",
-            "Software Citation": """@software{dynohome_framework2024,
-  title={DynaHome: AI-Powered IoT Security Dataset Generation Framework},
+            "Software Citation": """@software{dynaiot_framework2024,
+  title={DynaIoT: AI-Powered IoT Security Dataset Generation Framework},
   author={[Your Name] and [Co-authors]},
   year={2024},
   version={v1.1.0},
-  url={https://github.com/dynohome/framework},
+  url={https://github.com/dynaiot/framework},
   license={MIT}
 }"""
         },
         "APA": {
-            "Conference Paper": """[Your Name], et al. (2024). DynaHome: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence. In Proceedings of the ACM SIGSAC Conference on Computer and Communications Security (pp. 1-16). ACM. https://doi.org/10.1145/3372297.3423456""",
-            "Journal Article": """[Your Name], et al. (2024). DynaHome: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence. IEEE Transactions on Information Forensics and Security, 19, 1-16. https://doi.org/10.1109/TIFS.2024.1234567""",
-            "Dataset Citation": """[Your Name], et al. (2024). DynaHome Smart Home Security Dataset Collection (Version v2.1) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.123456""",
-            "Software Citation": """[Your Name], et al. (2024). DynaHome: AI-Powered IoT Security Dataset Generation Framework (Version v1.1.0) [Software]. GitHub. https://github.com/dynohome/framework"""
+            "Conference Paper": """[Your Name], et al. (2024). DynaIoT: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence. In Proceedings of the ACM SIGSAC Conference on Computer and Communications Security (pp. 1-16). ACM. https://doi.org/10.1145/3372297.3423456""",
+            "Journal Article": """[Your Name], et al. (2024). DynaIoT: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence. IEEE Transactions on Information Forensics and Security, 19, 1-16. https://doi.org/10.1109/TIFS.2024.1234567""",
+            "Dataset Citation": """[Your Name], et al. (2024). DynaIoT Smart Home Security Dataset Collection (Version v2.1) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.123456""",
+            "Software Citation": """[Your Name], et al. (2024). DynaIoT: AI-Powered IoT Security Dataset Generation Framework (Version v1.1.0) [Software]. GitHub. https://github.com/dynaiot/framework"""
         },
         "IEEE": {
-            "Conference Paper": """[Your Name] et al., "DynaHome: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence," in Proc. ACM SIGSAC Conf. Computer and Communications Security, 2024, pp. 1-16, doi: 10.1145/3372297.3423456.""",
-            "Journal Article": """[Your Name] et al., "DynaHome: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence," IEEE Trans. Information Forensics and Security, vol. 19, pp. 1-16, 2024, doi: 10.1109/TIFS.2024.1234567.""",
-            "Dataset Citation": """[Your Name] et al., "DynaHome Smart Home Security Dataset Collection," Zenodo, v2.1, 2024. [Online]. Available: https://doi.org/10.5281/zenodo.123456""",
-            "Software Citation": """[Your Name] et al., "DynaHome: AI-Powered IoT Security Dataset Generation Framework," GitHub, v1.1.0, 2024. [Online]. Available: https://github.com/dynohome/framework"""
+            "Conference Paper": """[Your Name] et al., "DynaIoT: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence," in Proc. ACM SIGSAC Conf. Computer and Communications Security, 2024, pp. 1-16, doi: 10.1145/3372297.3423456.""",
+            "Journal Article": """[Your Name] et al., "DynaIoT: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence," IEEE Trans. Information Forensics and Security, vol. 19, pp. 1-16, 2024, doi: 10.1109/TIFS.2024.1234567.""",
+            "Dataset Citation": """[Your Name] et al., "DynaIoT Smart Home Security Dataset Collection," Zenodo, v2.1, 2024. [Online]. Available: https://doi.org/10.5281/zenodo.123456""",
+            "Software Citation": """[Your Name] et al., "DynaIoT: AI-Powered IoT Security Dataset Generation Framework," GitHub, v1.1.0, 2024. [Online]. Available: https://github.com/dynaiot/framework"""
         }
     }
     
@@ -789,7 +789,7 @@ def show_citation_generator():
         st.download_button(
             "📥 Download Citation",
             data=citation_text,
-            file_name=f"dynohome_citation_{citation_format.lower()}_{venue_type.lower().replace(' ', '_')}.txt",
+            file_name=f"dynaiot_citation_{citation_format.lower()}_{venue_type.lower().replace(' ', '_')}.txt",
             mime="text/plain"
         )
 
@@ -856,7 +856,7 @@ def show_publication_venues():
 
 def main():
     """Main research center function"""
-    st.title("📚 DynaHome Research Center")
+    st.title("📚 DynaIoT Research Center")
     st.markdown("*Comprehensive academic methodology, evaluation, and citation resources*")
     
     # Navigation tabs
@@ -892,10 +892,10 @@ def main():
     st.markdown("---")
     st.markdown("""
     **Research Resources:**
-    - 📄 [Full Paper Preprint](https://arxiv.org/dynohome-paper) (Coming Soon)
-    - 💻 [Source Code](https://github.com/dynohome/framework)
-    - 📊 [Datasets](https://datasets.dynohome.org)
-    - 📧 Contact: research@dynohome.org
+    - 📄 [Full Paper Preprint](https://arxiv.org/dynaiot-paper) (Coming Soon)
+    - 💻 [Source Code](https://github.com/dynaiot/framework)
+    - 📊 [Datasets](https://datasets.dynaiot.org)
+    - 📧 Contact: research@dynaiot.org
     """)
 
 if __name__ == "__main__":

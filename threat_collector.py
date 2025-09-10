@@ -61,7 +61,7 @@ class ThreatCollector:
             self.session = requests.Session()
             self.session.timeout = self.request_timeout
             self.session.headers.update({
-                'User-Agent': self.config.get('user_agent', 'DynaHome-ThreatCollector/1.1'),
+                'User-Agent': self.config.get('user_agent', 'DynaIoT-ThreatCollector/1.1'),
                 'Accept': 'application/json',
                 'Accept-Encoding': 'gzip, deflate'
             })
@@ -88,7 +88,7 @@ class ThreatCollector:
             'data_dir': 'data',
             'max_results_per_request': 2000,
             'validate_data': True,
-            'user_agent': 'DynaHome-ThreatCollector/1.1'
+            'user_agent': 'DynaIoT-ThreatCollector/1.1'
         }
 
     def _create_robust_session(self):
@@ -131,7 +131,7 @@ class ThreatCollector:
             # Configure session settings
             session.timeout = self.request_timeout
             session.headers.update({
-                'User-Agent': self.config.get('user_agent', 'DynaHome-ThreatCollector/1.1'),
+                'User-Agent': self.config.get('user_agent', 'DynaIoT-ThreatCollector/1.1'),
                 'Accept': 'application/json',
                 'Accept-Encoding': 'gzip, deflate',
                 'Connection': 'keep-alive'

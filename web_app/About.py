@@ -1,4 +1,4 @@
-# web_app/pages/06_ℹ️_About.py - About Us page for DynaHome project
+# web_app/pages/06_ℹ️_About.py - About Us page for DynaIoT project
 import streamlit as st
 import pandas as pd
 from datetime import datetime
@@ -9,7 +9,7 @@ from pathlib import Path
 
 # Configure page
 st.set_page_config(
-    page_title="About DynaHome - AI-Powered IoT Security Research",
+    page_title="About DynaIoT - AI-Powered IoT Security Research",
     page_icon="ℹ️",
     layout="wide",
     initial_sidebar_state="collapsed"
@@ -258,7 +258,7 @@ st.markdown("""
 
 def setup_navigation():
     """Setup sidebar navigation matching the home page"""
-    st.sidebar.markdown("## ℹ️ DynaHome")
+    st.sidebar.markdown("## ℹ️ DynaIoT")
     st.sidebar.markdown("AI-Powered IoT Security Research")
     st.sidebar.markdown("---")
     
@@ -312,21 +312,21 @@ def setup_navigation():
     
     # External links
     st.sidebar.markdown("### 🔗 Resources")
-    st.sidebar.markdown("📧 [Contact](mailto:contact@dynohome.org)")
+    st.sidebar.markdown("📧 [Contact](mailto:contact@dynaiot.org)")
     st.sidebar.markdown("📰 [Research Paper](https://arxiv.org/your-paper)")
     st.sidebar.markdown("💻 [GitHub](https://github.com/your-repo)")
-    st.sidebar.markdown("📄 [Documentation](https://docs.dynohome.org)")
+    st.sidebar.markdown("📄 [Documentation](https://docs.dynaiot.org)")
 
 def show_hero_section():
     """Display the hero section for about page"""
     st.markdown("""
     <div class="about-hero">
-        <div class="about-title">About DynaHome</div>
+        <div class="about-title">About DynaIoT</div>
         <div class="about-subtitle">
             Revolutionizing IoT Security Research Through AI-Powered Dataset Generation
         </div>
         <p style="font-size: 1rem; margin: 1rem 0; opacity: 0.9; max-width: 800px; margin-left: auto; margin-right: auto;">
-            DynaHome addresses the critical challenge of outdated security datasets in IoT research by automatically 
+            DynaIoT addresses the critical challenge of outdated security datasets in IoT research by automatically 
             generating current, high-quality datasets from real-time threat intelligence using advanced AI techniques.
         </p>
     </div>
@@ -369,7 +369,7 @@ def show_mission_statement():
 def show_team_section():
     """Display research team profiles"""
     st.markdown("## Research Team")
-    st.markdown("### Meet the researchers behind DynaHome")
+    st.markdown("### Meet the researchers behind DynaIoT")
     
     # Team data - customize these with your actual team information
     team_members = [
@@ -403,7 +403,7 @@ def show_team_section():
             "affiliation": "Graduate Research Assistant, University Name",
             "expertise": "Software Engineering, IoT Systems, Data Science",
             "initials": "AT",
-            "bio": "Lead developer of the DynaHome framework. Specializes in scalable system architecture and IoT protocol analysis."
+            "bio": "Lead developer of the DynaIoT framework. Specializes in scalable system architecture and IoT protocol analysis."
         },
         {
             "name": "Dr. Priya Patel",
@@ -449,7 +449,7 @@ def show_institution_background():
         <div class="institution-logo">UNI</div>
         <h3 style="color: #667eea; margin-bottom: 1rem;">University Name</h3>
         <p style="font-size: 1.1rem; line-height: 1.6; color: #555; margin-bottom: 1rem;">
-            DynaHome is developed at the prestigious University Name, a leading research institution 
+            DynaIoT is developed at the prestigious University Name, a leading research institution 
             with a strong focus on cybersecurity and artificial intelligence research.
         </p>
         <p style="color: #666;">
@@ -636,7 +636,7 @@ def show_academic_partnerships():
     
     st.markdown("### Research Consortium")
     st.markdown("""
-    DynaHome is part of the **Global IoT Security Research Consortium**, a collaborative initiative 
+    DynaIoT is part of the **Global IoT Security Research Consortium**, a collaborative initiative 
     involving 15 universities and 8 industry partners across North America, Europe, and Asia. The 
     consortium aims to establish standardized methodologies for IoT security research and facilitate 
     knowledge sharing across institutions.
@@ -686,7 +686,7 @@ def show_impact_statistics():
         st.markdown("### Community Impact")
         st.markdown("""
         - **Open Source Contributions:** 15K+ GitHub stars
-        - **Academic Citations:** 50+ papers citing DynaHome
+        - **Academic Citations:** 50+ papers citing DynaIoT
         - **Industry Adoption:** 8 companies using framework
         - **Educational Use:** 25+ courses incorporating datasets
         - **Global Reach:** Used in 30+ countries
@@ -709,9 +709,9 @@ def main():
     st.markdown("---")
     st.markdown("""
     <div style="text-align: center; color: #666; padding: 2rem 0;">
-        <p>DynaHome Research Project • University Name • 
-        <a href="mailto:contact@dynohome.org">Contact Us</a> • 
-        <a href="https://github.com/dynohome">GitHub</a> • 
+        <p>DynaIoT Research Project • University Name • 
+        <a href="mailto:contact@dynaiot.org">Contact Us</a> • 
+        <a href="https://github.com/dynaiot">GitHub</a> • 
         <a href="https://arxiv.org/your-paper">Research Paper</a></p>
         <p><em>Advancing IoT Security Research Through AI Innovation</em></p>
     </div>
