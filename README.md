@@ -250,11 +250,11 @@ If you use DynaIoT in your research, please cite:
 ```bibtex
 @inproceedings{dynaiot2024,
   title={DynaIoT: An AI-Powered Framework for Automated Smart Home Security Dataset Generation Using Multi-Modal Threat Intelligence},
-  author={[Your Name] and [Co-authors]},
+  author={Abubakar Wakili},
   booktitle={Proceedings of ACM Conference on Computer and Communications Security (CCS)},
-  year={2024},
+  year={2026},
   publisher={ACM},
-  url={https://github.com/your-username/dynaiot}
+  url={https://github.com/abubakarwakili9/dynaiot}
 }
 ```
 
@@ -291,7 +291,7 @@ Special thanks to our industry partners: AWS, NVIDIA, Microsoft Research, and th
 - **Research Inquiries**: research@dynaiot.org
 - **Technical Support**: support@dynaiot.org
 - **Collaboration**: partnerships@dynaiot.org
-- **Project Lead**: [Your Name] - [your.email@university.edu]
+- **Project Lead**: Abubakar Wakili - a.wakili@ueuromed.org
 
 ## Links
 
